@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0c2340;
+  --color-navy-soft: #16365c;
+  --color-ink: #1b2836;
+  --color-muted: #5c6b7a;
+  --color-line: #e3e8ee;
+  --color-paper: #f4f7f8;
+  --color-orange: #c47d32;
+  --color-orange-ink: #9a6324;
+  --color-mark: #2483ba;
+  --color-mark-green: #3ea791;
+  --font-sans: var(--font-body), "Segoe UI", sans-serif;
+  --font-display: var(--font-display), var(--font-body), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: #fff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+.page-shell {
+  margin-inline: auto;
+  width: min(100% - 2.5rem, 72rem);
+}
+
+@media (min-width: 640px) {
+  .page-shell {
+    width: min(100% - 4rem, 72rem);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.rise {
+  animation: rise 0.7s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 3px;
+}

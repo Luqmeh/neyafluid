@@ -1,0 +1,42 @@
+node_modules
+.next
+out
+.vercel
+*.tsbuildinfo
+*.log
+.DS_Store
+
+# Secrets and local environment
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Commercial documents, archives, and the validation workbook
+*.pdf
+*.xlsx
+*.rar
+*.zip
+assets/source/company-documents/
+assets/source/*.rar
+
+# Original picture archive. Only the four files imported by the site are kept.
+assets/source/BANK OF PICTURE/*
+!assets/source/BANK OF PICTURE/LOGOS/
+assets/source/BANK OF PICTURE/LOGOS/*
+!assets/source/BANK OF PICTURE/LOGOS/UNMAK LOGO.png
+!assets/source/BANK OF PICTURE/LOGOS/LOGO FERCO.webp
+!assets/source/BANK OF PICTURE/POMPES/
+assets/source/BANK OF PICTURE/POMPES/*
+!assets/source/BANK OF PICTURE/POMPES/POMPE RELEVAGE BAICO- DRAFEX.jpg
+!assets/source/BANK OF PICTURE/CHAUFFAGE/
+assets/source/BANK OF PICTURE/CHAUFFAGE/*
+!assets/source/BANK OF PICTURE/CHAUFFAGE/CHAUDIERE ELECTRIQUE UNMAK.jpg
+
+# Internal notes that still contain unpublished email addresses
+docs/BRANDING_CONFIRMATION.md
+docs/COMPANY_BRANDING.md
+
+# Contact sheets made from the source archive
+docs/audit/

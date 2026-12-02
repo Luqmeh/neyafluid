@@ -1,0 +1,4485 @@
+{
+  "project": "NeyaFluid",
+  "quotationOnly": true,
+  "pricingStored": false,
+  "pricingNote": "Les documents sources contiennent des montants commerciaux. Aucun montant n'est repris ici. Les demandes de chiffrage passent par NeyaFluid.",
+  "generatedFrom": [
+    "assets/source/company-documents/TARIF NF HEAT.pdf",
+    "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+    "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+    "assets/source/company-documents/Cayalogue Neyafluid 25-25cm ok.pdf"
+  ],
+  "categories": [
+    {
+      "id": "chaudieres-electriques",
+      "name": "Chaudières électriques",
+      "productCount": 1
+    },
+    {
+      "id": "ballons-preparateurs-ecs",
+      "name": "Ballons et préparateurs ECS",
+      "productCount": 4
+    },
+    {
+      "id": "vases-expansion-pressomats",
+      "name": "Vases d'expansion et pressomats",
+      "productCount": 6
+    },
+    {
+      "id": "pompes-circulateurs",
+      "name": "Pompes et circulateurs",
+      "productCount": 11
+    },
+    {
+      "id": "pompes-relevage",
+      "name": "Pompes de relevage",
+      "productCount": 9
+    },
+    {
+      "id": "tubes-raccords-ppr",
+      "name": "Tubes et raccords PPR",
+      "productCount": 34
+    },
+    {
+      "id": "chauffage",
+      "name": "Chauffage",
+      "productCount": 8
+    },
+    {
+      "id": "climatisation",
+      "name": "Climatisation",
+      "note": "Aucun produit dans les quatre documents fournis.",
+      "productCount": 0
+    },
+    {
+      "id": "pompes-a-chaleur",
+      "name": "Pompes à chaleur",
+      "note": "Aucun produit dans les quatre documents fournis.",
+      "productCount": 0
+    },
+    {
+      "id": "meubles-salle-de-bain",
+      "name": "Meubles de salle de bain",
+      "note": "Famille distincte. Ne pas la fusionner avec le chauffage ou la plomberie.",
+      "productCount": 3
+    }
+  ],
+  "products": [
+    {
+      "id": "unmak-uek",
+      "slug": "chaudiere-electrique-unmak-uek",
+      "name": "Chaudière électrique Ünmak série ÜEK",
+      "categoryId": "chaudieres-electriques",
+      "brandId": "unmak",
+      "series": "ÜEK",
+      "summary": "Chaudière électrique pour le chauffage et, selon la configuration, l'eau chaude sanitaire. Régulation électronique à 9 étages, programmation horaire, circuit fermé anticorrosion et sécurités de pression, surchauffe, manque d'eau et antigel.",
+      "highlights": [
+        "Régulation selon la température d'eau et programmation horaire",
+        "Contrôle à distance par télécommande ou thermostat d'ambiance",
+        "Relais différentiel",
+        "Fonctionnement décrit comme silencieux et format compact"
+      ],
+      "specs": {
+        "servicePressureBar": 2,
+        "maxHotWaterC": 55,
+        "dimensionsMm": {
+          "length": 401,
+          "depth": 350,
+          "height": 765
+        },
+        "weightKg": "42 – 46",
+        "heatingConnection": "3/4\"",
+        "hotWaterConnection": "1/2\"",
+        "note": "Ces valeurs sont données une seule fois pour toute la série, pas modèle par modèle."
+      },
+      "variants": [
+        {
+          "model": "ÜEK-9",
+          "powerKw": 9,
+          "powerKcalPerH": 7740,
+          "domesticHotWaterLPerH": 350,
+          "supply": "230 V – 50 Hz",
+          "configurations": [
+            "Monophasé, chauffage seul"
+          ]
+        },
+        {
+          "model": "ÜEK-12",
+          "powerKw": 12,
+          "powerKcalPerH": 10320,
+          "domesticHotWaterLPerH": 450,
+          "supply": "400 V – 50 Hz",
+          "configurations": [
+            "Triphasé, chauffage et sanitaire"
+          ]
+        },
+        {
+          "model": "ÜEK-18",
+          "powerKw": 18,
+          "powerKcalPerH": 15480,
+          "domesticHotWaterLPerH": 600,
+          "supply": "400 V – 50 Hz",
+          "configurations": [
+            "Triphasé, chauffage seul"
+          ]
+        },
+        {
+          "model": "ÜEK-24",
+          "powerKw": 24,
+          "powerKcalPerH": 20640,
+          "domesticHotWaterLPerH": 600,
+          "supply": "400 V – 50 Hz",
+          "configurations": [
+            "Triphasé, chauffage seul",
+            "Triphasé, chauffage et sanitaire"
+          ]
+        },
+        {
+          "model": "ÜEK-30",
+          "powerKw": 30,
+          "powerKcalPerH": 25800,
+          "domesticHotWaterLPerH": 720,
+          "supply": "400 V – 50 Hz",
+          "configurations": [
+            "Triphasé, chauffage seul"
+          ]
+        },
+        {
+          "model": "ÜEK-36",
+          "powerKw": 36,
+          "powerKcalPerH": 30960,
+          "domesticHotWaterLPerH": 720,
+          "supply": "400 V – 50 Hz",
+          "configurations": [
+            "Triphasé, chauffage seul",
+            "Triphasé, chauffage et sanitaire"
+          ]
+        }
+      ],
+      "image": {
+        "status": "probable",
+        "archivePath": "assets/source/BANK OF PICTURE/CHAUFFAGE/CHAUDIERE ELECTRIQUE UNMAK.jpg",
+        "originalFilename": "CHAUDIERE ELECTRIQUE UNMAK.jpg",
+        "note": "Photo autonome d'une chaudière murale Ünmak. Ce n'est pas le même fichier que le visuel du document, et aucun kW n'est lisible sur la photo. À utiliser comme visuel de série, pas comme preuve d'un modèle précis."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Le tableau technique donne un débit d'eau chaude pour tous les modèles, y compris ceux désignés « chauffage seul ».",
+        "La ligne commerciale ÜEK-18 figure dans TARIF NF HEAT et pas dans TARIF NF 27 MSJ.",
+        "ÜEK-12 n'a pas de ligne « chauffage seul » dans les désignations lues."
+      ],
+      "crossReferences": []
+    },
+    {
+      "id": "kodsan-preparateur-simple",
+      "slug": "ballon-preparateur-kodsan-simple-serpentin",
+      "name": "Préparateur d'eau chaude sanitaire Kodsan à simple serpentin",
+      "categoryId": "ballons-preparateurs-ecs",
+      "brandId": "kodsan",
+      "summary": "Ballon préparateur émaillé à un serpentin, avec anode magnésium.",
+      "specs": {
+        "standard": "DIN 4753-3 pour les cuves émaillées",
+        "manufacture": "Directive 2014/68/UE, TS EN 13445-3, TS 736 et TS EN 12897, d'après la documentation KODSAN citée",
+        "dimensionsNote": "H est la hauteur, H inclinée est la hauteur pour le passage de porte. Raccords filetés femelles. Valeurs indiquées comme indicatives.",
+        "innerCoating": "Émaillé (DIN 4753-3)",
+        "maxSanitaryPressureBar": 10,
+        "maxSanitaryTemperatureC": 95,
+        "exchanger": "1 serpentin, 110 °C",
+        "protection": "Anode magnésium",
+        "equipment": {
+          "upTo500L": {
+            "insulation": "Polyuréthane rigide 50 mm",
+            "jacket": "Enveloppe polyéthylène",
+            "visitFlangeMm": 100,
+            "thermometerMm": 63,
+            "sensorPockets": "Ø 9 mm × 2"
+          },
+          "from800L": {
+            "insulation": "Polyuréthane souple 80 mm",
+            "jacket": "Simili cuir (vinyle)",
+            "visitFlangeMm": 125,
+            "thermometerMm": 100,
+            "sensorPockets": "Ø 9 mm × 2"
+          },
+          "electricBackup": "Appoint électrique possible en option : 1½\" jusqu'à 500 L, 2\" à partir de 800 L.",
+          "installationNotes": [
+            "Soupape de sécurité à membrane montée plus haut que le haut du ballon.",
+            "Anode magnésium à contrôler et à remplacer lorsqu'elle est usée.",
+            "Vérifier la hauteur inclinée avant livraison."
+          ]
+        }
+      },
+      "variants": [
+        {
+          "volumeL": 300,
+          "diameterMm": 580,
+          "heightMm": 1860,
+          "inclinedHeightMm": 1950,
+          "weightKg": 98,
+          "connection": "1¼\" serpentin"
+        },
+        {
+          "volumeL": 500,
+          "diameterMm": 740,
+          "heightMm": 1845,
+          "inclinedHeightMm": 1990,
+          "weightKg": 150,
+          "connection": "1¼\" serpentin"
+        },
+        {
+          "volumeL": 800,
+          "diameterMm": 910,
+          "heightMm": 2110,
+          "inclinedHeightMm": 2300,
+          "weightKg": 245,
+          "connection": "1¼\" serpentin"
+        },
+        {
+          "volumeL": 1000,
+          "diameterMm": 1010,
+          "heightMm": 2070,
+          "inclinedHeightMm": 2305,
+          "weightKg": 260,
+          "connection": "1¼\" serpentin"
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Les photos de ballons Ünmak de l'archive ne sont pas des photos Kodsan et ne doivent pas illustrer ces produits."
+      ],
+      "highlights": [],
+      "crossReferences": []
+    },
+    {
+      "id": "kodsan-preparateur-double",
+      "slug": "ballon-preparateur-kodsan-double-serpentin",
+      "name": "Préparateur d'eau chaude sanitaire Kodsan à double serpentin",
+      "categoryId": "ballons-preparateurs-ecs",
+      "brandId": "kodsan",
+      "summary": "Ballon préparateur émaillé à deux serpentins, avec anode magnésium.",
+      "specs": {
+        "standard": "DIN 4753-3 pour les cuves émaillées",
+        "manufacture": "Directive 2014/68/UE, TS EN 13445-3, TS 736 et TS EN 12897, d'après la documentation KODSAN citée",
+        "dimensionsNote": "H est la hauteur, H inclinée est la hauteur pour le passage de porte. Raccords filetés femelles. Valeurs indiquées comme indicatives.",
+        "innerCoating": "Émaillé (DIN 4753-3)",
+        "maxSanitaryPressureBar": 10,
+        "maxSanitaryTemperatureC": 95,
+        "exchanger": "2 serpentins, 110 °C",
+        "protection": "Anode magnésium",
+        "equipment": {
+          "upTo500L": {
+            "insulation": "Polyuréthane rigide 50 mm",
+            "jacket": "Enveloppe polyéthylène",
+            "visitFlangeMm": 100,
+            "thermometerMm": 63,
+            "sensorPockets": "Ø 9 mm × 2"
+          },
+          "from800L": {
+            "insulation": "Polyuréthane souple 80 mm",
+            "jacket": "Simili cuir (vinyle)",
+            "visitFlangeMm": 125,
+            "thermometerMm": 100,
+            "sensorPockets": "Ø 9 mm × 2"
+          },
+          "electricBackup": "Appoint électrique possible en option : 1½\" jusqu'à 500 L, 2\" à partir de 800 L.",
+          "installationNotes": [
+            "Soupape de sécurité à membrane montée plus haut que le haut du ballon.",
+            "Anode magnésium à contrôler et à remplacer lorsqu'elle est usée.",
+            "Vérifier la hauteur inclinée avant livraison."
+          ]
+        }
+      },
+      "variants": [
+        {
+          "volumeL": 300,
+          "diameterMm": 580,
+          "heightMm": 1860,
+          "inclinedHeightMm": 1950,
+          "weightKg": 104,
+          "connection": "1¼\" serpentins"
+        },
+        {
+          "volumeL": 500,
+          "diameterMm": 740,
+          "heightMm": 1845,
+          "inclinedHeightMm": 1990,
+          "weightKg": 178,
+          "connection": "1¼\" serpentins"
+        },
+        {
+          "volumeL": 800,
+          "diameterMm": 910,
+          "heightMm": 2110,
+          "inclinedHeightMm": 2300,
+          "weightKg": 275,
+          "connection": "1¼\" serpentins"
+        },
+        {
+          "volumeL": 1000,
+          "diameterMm": 1010,
+          "heightMm": 2070,
+          "inclinedHeightMm": 2305,
+          "weightKg": 290,
+          "connection": "1¼\" serpentins"
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Même réserve que pour le préparateur simple : ne pas utiliser les photos de ballons Ünmak."
+      ],
+      "highlights": [],
+      "crossReferences": []
+    },
+    {
+      "id": "kodsan-stockage",
+      "slug": "ballon-stockage-kodsan",
+      "name": "Ballon de stockage Kodsan",
+      "categoryId": "ballons-preparateurs-ecs",
+      "brandId": "kodsan",
+      "summary": "Ballon de stockage émaillé, sans serpentin, avec anode magnésium.",
+      "specs": {
+        "standard": "DIN 4753-3 pour les cuves émaillées",
+        "manufacture": "Directive 2014/68/UE, TS EN 13445-3, TS 736 et TS EN 12897, d'après la documentation KODSAN citée",
+        "dimensionsNote": "H est la hauteur, H inclinée est la hauteur pour le passage de porte. Raccords filetés femelles. Valeurs indiquées comme indicatives.",
+        "innerCoating": "Émaillé (DIN 4753-3)",
+        "maxSanitaryPressureBar": 10,
+        "maxSanitaryTemperatureC": 95,
+        "exchanger": "Sans serpentin",
+        "protection": "Anode magnésium",
+        "equipment": {
+          "upTo500L": {
+            "insulation": "Polyuréthane rigide 50 mm",
+            "jacket": "Enveloppe polyéthylène",
+            "visitFlangeMm": 100,
+            "thermometerMm": 63,
+            "sensorPockets": "Ø 9 mm × 2"
+          },
+          "from800L": {
+            "insulation": "Polyuréthane souple 80 mm",
+            "jacket": "Simili cuir (vinyle)",
+            "visitFlangeMm": 125,
+            "thermometerMm": 100,
+            "sensorPockets": "Ø 9 mm × 2"
+          },
+          "electricBackup": "Appoint électrique possible en option : 1½\" jusqu'à 500 L, 2\" à partir de 800 L.",
+          "installationNotes": [
+            "Soupape de sécurité à membrane montée plus haut que le haut du ballon.",
+            "Anode magnésium à contrôler et à remplacer lorsqu'elle est usée.",
+            "Vérifier la hauteur inclinée avant livraison."
+          ]
+        }
+      },
+      "variants": [
+        {
+          "volumeL": 500,
+          "diameterMm": 740,
+          "heightMm": 1845,
+          "inclinedHeightMm": 1990,
+          "weightKg": 113,
+          "connection": "1¼\" énergie"
+        },
+        {
+          "volumeL": 1000,
+          "diameterMm": 1010,
+          "heightMm": 2070,
+          "inclinedHeightMm": 2305,
+          "weightKg": 205,
+          "connection": "1½\" énergie"
+        },
+        {
+          "volumeL": 1500,
+          "diameterMm": 1120,
+          "heightMm": 2375,
+          "inclinedHeightMm": 2625,
+          "weightKg": 295,
+          "connection": "1½\" énergie"
+        },
+        {
+          "volumeL": 2000,
+          "diameterMm": 1310,
+          "heightMm": 2280,
+          "inclinedHeightMm": 2630,
+          "weightKg": 370,
+          "connection": "1½\" énergie"
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "highlights": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "kodsan-tampon",
+      "slug": "ballon-tampon-kodsan",
+      "name": "Ballon tampon Kodsan",
+      "categoryId": "ballons-preparateurs-ecs",
+      "brandId": "kodsan",
+      "summary": "Ballon tampon en acier pour circuit fermé, sans serpentin.",
+      "specs": {
+        "standard": "DIN 4753-3 pour les cuves émaillées",
+        "manufacture": "Directive 2014/68/UE, TS EN 13445-3, TS 736 et TS EN 12897, d'après la documentation KODSAN citée",
+        "dimensionsNote": "H est la hauteur, H inclinée est la hauteur pour le passage de porte. Raccords filetés femelles. Valeurs indiquées comme indicatives.",
+        "innerCoating": "Acier (circuit fermé)",
+        "maxPressureBar": 6,
+        "maxTemperatureC": 95,
+        "exchanger": "Sans serpentin",
+        "protection": null,
+        "visitFlange": "En option. De série sur les préparateurs et le ballon de stockage.",
+        "equipment": {
+          "upTo500L": {
+            "insulation": "Polyuréthane rigide 50 mm",
+            "jacket": "Enveloppe polyéthylène",
+            "visitFlangeMm": 100,
+            "thermometerMm": 63,
+            "sensorPockets": "Ø 9 mm × 2"
+          },
+          "from800L": {
+            "insulation": "Polyuréthane souple 80 mm",
+            "jacket": "Simili cuir (vinyle)",
+            "visitFlangeMm": 125,
+            "thermometerMm": 100,
+            "sensorPockets": "Ø 9 mm × 2"
+          },
+          "electricBackup": "Appoint électrique possible en option : 1½\" jusqu'à 500 L, 2\" à partir de 800 L.",
+          "installationNotes": [
+            "Soupape de sécurité à membrane montée plus haut que le haut du ballon.",
+            "Anode magnésium à contrôler et à remplacer lorsqu'elle est usée.",
+            "Vérifier la hauteur inclinée avant livraison."
+          ]
+        }
+      },
+      "variants": [
+        {
+          "volumeL": 100,
+          "diameterMm": 480,
+          "heightMm": 1110,
+          "inclinedHeightMm": 1210,
+          "weightKg": 36,
+          "connection": "1\" énergie"
+        },
+        {
+          "volumeL": 200,
+          "diameterMm": 580,
+          "heightMm": 1340,
+          "inclinedHeightMm": 1460,
+          "weightKg": 60,
+          "connection": "1¼\" énergie"
+        },
+        {
+          "volumeL": 300,
+          "diameterMm": 700,
+          "heightMm": 1220,
+          "inclinedHeightMm": 1410,
+          "weightKg": 70,
+          "connection": "1¼\" énergie"
+        },
+        {
+          "volumeL": 500,
+          "diameterMm": 740,
+          "heightMm": 1845,
+          "inclinedHeightMm": 1990,
+          "weightKg": 106,
+          "connection": "1¼\" énergie"
+        },
+        {
+          "volumeL": 1000,
+          "diameterMm": 1010,
+          "heightMm": 2070,
+          "inclinedHeightMm": 2305,
+          "weightKg": 197,
+          "connection": "1½\" énergie"
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "BALLON TAMPON UNMAK.jpg est une photo Ünmak, pas une photo Kodsan."
+      ],
+      "highlights": [],
+      "crossReferences": []
+    },
+    {
+      "id": "imera-pressomat",
+      "slug": "pressomat-imera-ef-av",
+      "name": "Pressomat Imera EF AV",
+      "categoryId": "vases-expansion-pressomats",
+      "brandId": "imera",
+      "series": "EF AV",
+      "summary": "Réservoir à membrane interchangeable pour pompe de puits et surpresseur. Fabrication Imera, Italie.",
+      "specs": {
+        "maxPressureBar": 10,
+        "prechargeBar": 1.5,
+        "temperatureRangeC": "-10 à +100",
+        "membrane": "EPDM interchangeable",
+        "origin": "Italie"
+      },
+      "variants": [
+        {
+          "model": "EF AV 50",
+          "volumeL": 50,
+          "diameterMm": 365,
+          "heightMm": 656,
+          "connection": "1\""
+        },
+        {
+          "model": "EF AV 60",
+          "volumeL": 60,
+          "diameterMm": 365,
+          "heightMm": 761,
+          "connection": "1\""
+        },
+        {
+          "model": "EF AV 80",
+          "volumeL": 80,
+          "diameterMm": 410,
+          "heightMm": 790,
+          "connection": "1\""
+        },
+        {
+          "model": "EF AV 100",
+          "volumeL": 100,
+          "diameterMm": 495,
+          "heightMm": 774,
+          "connection": "1\""
+        },
+        {
+          "model": "EF AV 200",
+          "volumeL": 200,
+          "diameterMm": 600,
+          "heightMm": 1020,
+          "connection": "1\"1/4"
+        },
+        {
+          "model": "EF AV 300",
+          "volumeL": 300,
+          "diameterMm": 650,
+          "heightMm": 1243,
+          "connection": "1\"1/4"
+        },
+        {
+          "model": "EF AV 500",
+          "volumeL": 500,
+          "diameterMm": 750,
+          "heightMm": 1493,
+          "connection": "1\"1/4"
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Les fichiers Reflex de l'archive, dont PRESSOMAT REFLEX.png, montrent des vases Reflex. Ce ne sont pas des pressomats Imera.",
+        "PRESSOMAT REFLEX.JPG est un fichier vide."
+      ],
+      "highlights": [],
+      "crossReferences": []
+    },
+    {
+      "id": "imera-membrane",
+      "slug": "membrane-imera-av",
+      "name": "Membrane de rechange Imera AV",
+      "categoryId": "vases-expansion-pressomats",
+      "brandId": "imera",
+      "summary": "Membrane de rechange pour les réservoirs Imera AV. Aucune autre caractéristique n'est donnée.",
+      "variants": [
+        {
+          "model": "AV50"
+        },
+        {
+          "model": "AV60"
+        },
+        {
+          "model": "AV80"
+        },
+        {
+          "model": "AV100"
+        },
+        {
+          "model": "AV200"
+        },
+        {
+          "model": "AV300"
+        },
+        {
+          "model": "AV500"
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "imera-vase-chauffage",
+      "slug": "vase-expansion-chauffage-imera",
+      "name": "Vase d'expansion chauffage Imera",
+      "categoryId": "vases-expansion-pressomats",
+      "brandId": "imera",
+      "summary": "Réservoir à membrane interchangeable pour circuit de chauffage. Marquage CE cité (PED 97/23/CE).",
+      "specs": {
+        "maxPressureBar": 5,
+        "prechargeBar": 1.5,
+        "temperatureRangeC": "-10 à +100",
+        "membrane": "EPDM interchangeable",
+        "origin": "Italie",
+        "marking": "CE (PED 97/23/CE)"
+      },
+      "variants": [
+        {
+          "volumeL": 24,
+          "diameterMm": 280,
+          "heightMm": 492,
+          "connection": "3/4\""
+        },
+        {
+          "volumeL": 35,
+          "diameterMm": 365,
+          "heightMm": 450,
+          "connection": "3/4\""
+        },
+        {
+          "volumeL": 50,
+          "diameterMm": 365,
+          "heightMm": 564,
+          "connection": "3/4\""
+        },
+        {
+          "volumeL": 80,
+          "diameterMm": 410,
+          "heightMm": 687,
+          "connection": "1\""
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "VASE D'EXPANSION REFLEX.png est un vase Reflex, pas un vase Imera."
+      ],
+      "highlights": [],
+      "crossReferences": []
+    },
+    {
+      "id": "imera-pressostat",
+      "slug": "pressostat",
+      "name": "Pressostat",
+      "categoryId": "vases-expansion-pressomats",
+      "brandId": "imera",
+      "summary": "Accessoire cité avec les vases d'expansion Imera. Aucune caractéristique technique supplémentaire n'est donnée.",
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Le document ne précise pas le fabricant de cet accessoire au-delà de sa place sur la page Imera."
+      ],
+      "highlights": [],
+      "specs": {},
+      "variants": [],
+      "crossReferences": []
+    },
+    {
+      "id": "imera-manometre",
+      "slug": "manometre",
+      "name": "Manomètre",
+      "categoryId": "vases-expansion-pressomats",
+      "brandId": "imera",
+      "summary": "Accessoire cité avec les vases d'expansion Imera. Aucune caractéristique technique supplémentaire n'est donnée.",
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Le document ne précise pas le fabricant de cet accessoire au-delà de sa place sur la page Imera."
+      ],
+      "highlights": [],
+      "specs": {},
+      "variants": [],
+      "crossReferences": []
+    },
+    {
+      "id": "imera-raccord-5-voies",
+      "slug": "raccord-5-voies",
+      "name": "Raccord 5 voies",
+      "categoryId": "vases-expansion-pressomats",
+      "brandId": "imera",
+      "summary": "Accessoire cité avec les vases d'expansion Imera. Aucune caractéristique technique supplémentaire n'est donnée.",
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Le document ne précise pas le fabricant de cet accessoire au-delà de sa place sur la page Imera."
+      ],
+      "highlights": [],
+      "specs": {},
+      "variants": [],
+      "crossReferences": []
+    },
+    {
+      "id": "baico-cpd-25-60-180",
+      "slug": "circulateur-baico-cpd-25-60-180",
+      "name": "Circulateur Baico CPD 25-60-180",
+      "categoryId": "pompes-circulateurs",
+      "brandId": "baico",
+      "series": "CPD",
+      "summary": "Circulateur trois vitesses. Version chauffage et version sanitaire bronze.",
+      "specs": {
+        "nominalDiameter": "G1\"1/2",
+        "powerP1W": [
+          100,
+          70,
+          55
+        ],
+        "currentA": [
+          0.45,
+          0.35,
+          0.25
+        ],
+        "dimensionsMm": {
+          "H": 130,
+          "H1": 105,
+          "L": 180,
+          "B": 130
+        },
+        "weightKg": 3.34,
+        "speeds": 3
+      },
+      "variants": [
+        {
+          "execution": "Chauffage"
+        },
+        {
+          "execution": "Sanitaire bronze"
+        }
+      ],
+      "crossReferences": [
+        {
+          "context": "Équivalence indiquée dans le document",
+          "baico": "CPD25/60/180",
+          "wilo": "STAR RS 25/6",
+          "dab": "VA 55/180",
+          "imp": "GHN 25/40",
+          "grundfos": "UPS 25-40"
+        },
+        {
+          "context": "Ligne marquée sanitaire",
+          "baico": "CPD25/60/180 bronze",
+          "wilo": "STAR-Z 25/6",
+          "dab": "VS 65/180",
+          "imp": "SAN 25-6",
+          "grundfos": "UPS 25-60 B"
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Les photos DAB et Wilo de l'archive sont d'autres marques. Le tableau ne les présente que comme équivalences."
+      ],
+      "highlights": []
+    },
+    {
+      "id": "baico-cpd-25-60-130",
+      "slug": "circulateur-baico-cpd-25-60-130",
+      "name": "Circulateur Baico CPD 25-60-130",
+      "categoryId": "pompes-circulateurs",
+      "brandId": "baico",
+      "series": "CPD",
+      "summary": "Circulateur trois vitesses, entraxe 130 mm. Présent dans le tableau technique.",
+      "specs": {
+        "nominalDiameter": "G1\"1/2",
+        "powerP1W": [
+          100,
+          70,
+          55
+        ],
+        "currentA": [
+          0.45,
+          0.35,
+          0.25
+        ],
+        "dimensionsMm": {
+          "H": 130,
+          "H1": 105,
+          "L": 130,
+          "B": 130
+        },
+        "weightKg": 3.0,
+        "speeds": 3
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            7
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Ce modèle est dans le tableau technique des deux documents et n'apparaît pas dans la liste des désignations."
+      ],
+      "highlights": [],
+      "variants": [],
+      "crossReferences": []
+    },
+    {
+      "id": "baico-cpd-32-80",
+      "slug": "circulateur-baico-cpd-32-80",
+      "name": "Circulateur Baico CPD 32-80",
+      "categoryId": "pompes-circulateurs",
+      "brandId": "baico",
+      "series": "CPD",
+      "summary": "Circulateur trois vitesses. TARIF NF HEAT le désigne CPD 32/80/180, en chauffage et en sanitaire bronze.",
+      "specs": {
+        "nominalDiameter": "G2\"",
+        "powerP1W": [
+          245,
+          190,
+          135
+        ],
+        "currentA": [
+          1.1,
+          0.85,
+          0.6
+        ],
+        "dimensionsMm": {
+          "H": 160,
+          "H1": 130,
+          "L": 180,
+          "B": 150
+        },
+        "weightKg": 6.0,
+        "speeds": 3
+      },
+      "variants": [
+        {
+          "execution": "Chauffage"
+        },
+        {
+          "execution": "Sanitaire bronze"
+        }
+      ],
+      "crossReferences": [
+        {
+          "context": "Équivalence indiquée dans le document",
+          "baico": "CPD32/80/180",
+          "wilo": "STAR RS 30/6",
+          "dab": "VA 65/180 X",
+          "imp": "GHN 32/65",
+          "grundfos": "UPS 25-60"
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "TARIF NF 27 MSJ écrit « CPD 32/60/180 » dans la liste des désignations, alors que son tableau technique et TARIF NF HEAT indiquent CPD 32-80."
+      ],
+      "highlights": []
+    },
+    {
+      "id": "baico-scps-25-60-180",
+      "slug": "circulateur-baico-scps-25-60-180",
+      "name": "Circulateur Baico SCPS 25-60-180",
+      "categoryId": "pompes-circulateurs",
+      "brandId": "baico",
+      "series": "SCPS",
+      "summary": "Circulateur trois vitesses en exécution inox, cité seulement dans TARIF NF HEAT.",
+      "specs": {
+        "nominalDiameter": "G1\"1/2",
+        "powerP1W": [
+          100,
+          70,
+          55
+        ],
+        "currentA": [
+          0.45,
+          0.35,
+          0.25
+        ],
+        "dimensionsMm": {
+          "H": 130,
+          "H1": 105,
+          "L": 180,
+          "B": 130
+        },
+        "weightKg": 3.34,
+        "execution": "Inox",
+        "speeds": 3
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "baico-bbg-32-10",
+      "slug": "circulateur-baico-bbg-32-10",
+      "name": "Circulateur Baico BBG 32-10",
+      "categoryId": "pompes-circulateurs",
+      "brandId": "baico",
+      "series": "BBG",
+      "summary": "Circulateur monophasé Baico série BBG.",
+      "specs": {
+        "model": "BBG 32-10",
+        "powerW": 370,
+        "voltageV": 220,
+        "maxFlowM3PerH": 10,
+        "maxHeadM": 10,
+        "nominalDiameterMm": 32,
+        "lengthMm": 220,
+        "heightMm": 190
+      },
+      "crossReferences": [
+        {
+          "baico": "BBG 32-10",
+          "wilo": "TOP-S 30/7",
+          "dab": "A 50/180 XM",
+          "imp": "GHN 32/70",
+          "grundfos": "UPS 32-80"
+        },
+        {
+          "baico": "BBG 32-10",
+          "wilo": "TOP-S 30/10",
+          "dab": "A 110/180 M",
+          "imp": "GHN 32/12",
+          "grundfos": null
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "TARIF NF 27 MSJ indique un DN « 50 à 32 ». TARIF NF HEAT indique DN 32.",
+        "Les équivalences Wilo, DAB, IMP et Grundfos ne sont pas des photos de la pompe Baico."
+      ],
+      "highlights": [],
+      "variants": []
+    },
+    {
+      "id": "baico-bbg-32-12",
+      "slug": "circulateur-baico-bbg-32-12",
+      "name": "Circulateur Baico BBG 32-12",
+      "categoryId": "pompes-circulateurs",
+      "brandId": "baico",
+      "series": "BBG",
+      "summary": "Circulateur monophasé Baico série BBG.",
+      "specs": {
+        "model": "BBG 32-12",
+        "powerW": 550,
+        "voltageV": 220,
+        "maxFlowM3PerH": 13,
+        "maxHeadM": 12,
+        "nominalDiameterMm": 32,
+        "lengthMm": 220,
+        "heightMm": 190
+      },
+      "crossReferences": [],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            7
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "highlights": [],
+      "variants": []
+    },
+    {
+      "id": "baico-bbg-40-16",
+      "slug": "circulateur-baico-bbg-40-16",
+      "name": "Circulateur Baico BBG 40-16",
+      "categoryId": "pompes-circulateurs",
+      "brandId": "baico",
+      "series": "BBG",
+      "summary": "Circulateur monophasé Baico série BBG.",
+      "specs": {
+        "model": "BBG 40-16",
+        "powerW": 1100,
+        "voltageV": 220,
+        "maxFlowM3PerH": 14.4,
+        "maxHeadM": 16,
+        "nominalDiameterMm": 40,
+        "lengthMm": 250,
+        "heightMm": 230,
+        "execution": "Bride"
+      },
+      "crossReferences": [],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            7
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "highlights": [],
+      "variants": []
+    },
+    {
+      "id": "baico-bbg-50-16",
+      "slug": "circulateur-baico-bbg-50-16",
+      "name": "Circulateur Baico BBG 50-16",
+      "categoryId": "pompes-circulateurs",
+      "brandId": "baico",
+      "series": "BBG",
+      "summary": "Circulateur monophasé Baico série BBG.",
+      "specs": {
+        "model": "BBG 50-16",
+        "powerW": 1500,
+        "voltageV": 220,
+        "maxFlowM3PerH": 19,
+        "maxHeadM": 16,
+        "nominalDiameterMm": 50,
+        "lengthMm": 280,
+        "heightMm": 230,
+        "execution": "Bride"
+      },
+      "crossReferences": [],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Présent dans TARIF NF HEAT seulement."
+      ],
+      "highlights": [],
+      "variants": []
+    },
+    {
+      "id": "baico-bt-50-17-7",
+      "slug": "circulateur-en-ligne-baico-bt-50-17-7",
+      "name": "Circulateur en ligne Baico BT 50-17-7",
+      "categoryId": "pompes-circulateurs",
+      "brandId": "baico",
+      "series": "BT",
+      "summary": "Circulateur en ligne à brides, triphasé 400 V. Corps et roue en fonte GG25.",
+      "specs": {
+        "model": "BT 50-17-7",
+        "nominalDiameterMm": 50,
+        "powerP2Kw": 0.75,
+        "supply": "400 V triphasé",
+        "maxFlowM3PerH": 12,
+        "maxHeadM": 17,
+        "bodyAndImpeller": "Fonte GG25",
+        "fluidTemperatureC": "-15 à 120",
+        "maxServicePressure": "PN 12",
+        "speedRpm": 2900,
+        "motor": "IP55, IE3",
+        "seal": "Joint NBR, garniture mécanique",
+        "performanceNote": "Débit et HMT maximum relevés sur les courbes constructeur Baico."
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "baico-bt-50-22-11",
+      "slug": "circulateur-en-ligne-baico-bt-50-22-11",
+      "name": "Circulateur en ligne Baico BT 50-22-11",
+      "categoryId": "pompes-circulateurs",
+      "brandId": "baico",
+      "series": "BT",
+      "summary": "Circulateur en ligne à brides, triphasé 400 V. Corps et roue en fonte GG25.",
+      "specs": {
+        "model": "BT 50-22-11",
+        "nominalDiameterMm": 50,
+        "powerP2Kw": 1.1,
+        "supply": "400 V triphasé",
+        "maxFlowM3PerH": 18,
+        "maxHeadM": 19,
+        "bodyAndImpeller": "Fonte GG25",
+        "fluidTemperatureC": "-15 à 120",
+        "maxServicePressure": "PN 12",
+        "speedRpm": 2900,
+        "motor": "IP55, IE3",
+        "seal": "Joint NBR, garniture mécanique",
+        "performanceNote": "Débit et HMT maximum relevés sur les courbes constructeur Baico."
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "baico-bt-65-24-22",
+      "slug": "circulateur-en-ligne-baico-bt-65-24-22",
+      "name": "Circulateur en ligne Baico BT 65-24-22",
+      "categoryId": "pompes-circulateurs",
+      "brandId": "baico",
+      "series": "BT",
+      "summary": "Circulateur en ligne à brides, triphasé 400 V. Corps et roue en fonte GG25.",
+      "specs": {
+        "model": "BT 65-24-22",
+        "nominalDiameterMm": 65,
+        "powerP2Kw": 2.2,
+        "supply": "400 V triphasé",
+        "maxFlowM3PerH": 45,
+        "maxHeadM": 24.5,
+        "bodyAndImpeller": "Fonte GG25",
+        "fluidTemperatureC": "-15 à 120",
+        "maxServicePressure": "PN 12",
+        "speedRpm": 2900,
+        "motor": "IP55, IE3",
+        "seal": "Joint NBR, garniture mécanique",
+        "performanceNote": "Débit et HMT maximum relevés sur les courbes constructeur Baico."
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "baico-drafex-148",
+      "slug": "pompe-relevage-baico-drafex-14-8",
+      "name": "Pompe de relevage Baico Drafex 14-8",
+      "categoryId": "pompes-relevage",
+      "subcategory": "relevage-submersible",
+      "brandId": "baico",
+      "series": "DRAFEX",
+      "summary": "Pompe de relevage submersible Baico, série Drafex.",
+      "specs": {
+        "maxImmersionM": 5,
+        "speedRpm": 2900,
+        "supplyCableType": "H05 RNF",
+        "solidsPassageNote": "La page annonce un passage de solides de 30 à 40 mm pour la série. Le tableau donne une valeur par modèle."
+      },
+      "variants": [
+        {
+          "phase": "MA",
+          "supply": "230 V monophasé",
+          "powerInputP1Kw": 0.58,
+          "powerP2Kw": 0.55,
+          "powerHp": 0.75,
+          "currentA": 2.8,
+          "maxFlowM3PerH": 14,
+          "maxHeadM": 8.2,
+          "outlet": "1\"1/4",
+          "cableM": 6,
+          "weightKg": 5.5,
+          "solidsMm": 30
+        }
+      ],
+      "image": {
+        "status": "probable",
+        "archivePath": "assets/source/BANK OF PICTURE/POMPES/POMPE RELEVAGE BAICO- DRAFEX.jpg",
+        "originalFilename": "POMPE RELEVAGE BAICO- DRAFEX.jpg",
+        "note": "La photo autonome et le visuel du document montrent le même type de pompe, mais ce ne sont pas les mêmes fichiers. Le modèle n'est pas lisible sur la photo. Une seule photo pour toute la série."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            9
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Confirmer quel modèle est photographié avant de réutiliser l'image sur une fiche précise."
+      ],
+      "highlights": [],
+      "crossReferences": []
+    },
+    {
+      "id": "baico-drafex-2611",
+      "slug": "pompe-relevage-baico-drafex-26-11",
+      "name": "Pompe de relevage Baico Drafex 26-11",
+      "categoryId": "pompes-relevage",
+      "subcategory": "relevage-submersible",
+      "brandId": "baico",
+      "series": "DRAFEX",
+      "summary": "Pompe de relevage submersible Baico, série Drafex.",
+      "specs": {
+        "maxImmersionM": 5,
+        "speedRpm": 2900,
+        "supplyCableType": "H05 RNF",
+        "solidsPassageNote": "La page annonce un passage de solides de 30 à 40 mm pour la série. Le tableau donne une valeur par modèle."
+      },
+      "variants": [
+        {
+          "phase": "MA",
+          "supply": "230 V monophasé",
+          "powerInputP1Kw": 1.1,
+          "powerP2Kw": 0.75,
+          "powerHp": 1,
+          "currentA": 5.4,
+          "maxFlowM3PerH": 27.2,
+          "maxHeadM": 11.7,
+          "outlet": "2\"",
+          "cableM": 8,
+          "weightKg": 17.5,
+          "solidsMm": 40
+        }
+      ],
+      "image": {
+        "status": "probable",
+        "archivePath": "assets/source/BANK OF PICTURE/POMPES/POMPE RELEVAGE BAICO- DRAFEX.jpg",
+        "originalFilename": "POMPE RELEVAGE BAICO- DRAFEX.jpg",
+        "note": "La photo autonome et le visuel du document montrent le même type de pompe, mais ce ne sont pas les mêmes fichiers. Le modèle n'est pas lisible sur la photo. Une seule photo pour toute la série."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            9
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Confirmer quel modèle est photographié avant de réutiliser l'image sur une fiche précise."
+      ],
+      "highlights": [],
+      "crossReferences": []
+    },
+    {
+      "id": "baico-drafex-3214",
+      "slug": "pompe-relevage-baico-drafex-32-14",
+      "name": "Pompe de relevage Baico Drafex 32-14",
+      "categoryId": "pompes-relevage",
+      "subcategory": "relevage-submersible",
+      "brandId": "baico",
+      "series": "DRAFEX",
+      "summary": "Pompe de relevage submersible Baico, série Drafex.",
+      "specs": {
+        "maxImmersionM": 5,
+        "speedRpm": 2900,
+        "supplyCableType": "H05 RNF",
+        "solidsPassageNote": "La page annonce un passage de solides de 30 à 40 mm pour la série. Le tableau donne une valeur par modèle."
+      },
+      "variants": [
+        {
+          "phase": "MA",
+          "supply": "230 V monophasé",
+          "powerInputP1Kw": 1.8,
+          "powerP2Kw": 1.1,
+          "powerHp": 1.5,
+          "currentA": 7.5,
+          "maxFlowM3PerH": 27.9,
+          "maxHeadM": 13.7,
+          "outlet": "2\"",
+          "cableM": 8,
+          "weightKg": 19,
+          "solidsMm": 40
+        },
+        {
+          "phase": "tri",
+          "supply": "400 V triphasé",
+          "powerInputP1Kw": 1.8,
+          "powerP2Kw": 1.1,
+          "powerHp": 1.5,
+          "currentA": 3.2,
+          "maxFlowM3PerH": 27.9,
+          "maxHeadM": 13.7,
+          "outlet": "2\"",
+          "cableM": 8,
+          "weightKg": 19,
+          "solidsMm": 40
+        }
+      ],
+      "image": {
+        "status": "probable",
+        "archivePath": "assets/source/BANK OF PICTURE/POMPES/POMPE RELEVAGE BAICO- DRAFEX.jpg",
+        "originalFilename": "POMPE RELEVAGE BAICO- DRAFEX.jpg",
+        "note": "La photo autonome et le visuel du document montrent le même type de pompe, mais ce ne sont pas les mêmes fichiers. Le modèle n'est pas lisible sur la photo. Une seule photo pour toute la série."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            9
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "La version triphasée est dans le tableau technique de TARIF NF HEAT et pas dans la liste des désignations. TARIF NF 27 MSJ écrit « DRAFEX 1 32-14 ».",
+        "Confirmer quel modèle est photographié avant de réutiliser l'image sur une fiche précise."
+      ],
+      "highlights": [],
+      "crossReferences": []
+    },
+    {
+      "id": "baico-drafex-4015",
+      "slug": "pompe-relevage-baico-drafex-40-15",
+      "name": "Pompe de relevage Baico Drafex 40-15",
+      "categoryId": "pompes-relevage",
+      "subcategory": "relevage-submersible",
+      "brandId": "baico",
+      "series": "DRAFEX",
+      "summary": "Pompe de relevage submersible Baico, série Drafex.",
+      "specs": {
+        "maxImmersionM": 5,
+        "speedRpm": 2900,
+        "supplyCableType": "H05 RNF",
+        "solidsPassageNote": "La page annonce un passage de solides de 30 à 40 mm pour la série. Le tableau donne une valeur par modèle."
+      },
+      "variants": [
+        {
+          "phase": "MA",
+          "supply": "230 V monophasé",
+          "powerInputP1Kw": 2.1,
+          "powerP2Kw": 1.5,
+          "powerHp": 2,
+          "currentA": 9.0,
+          "maxFlowM3PerH": 39.1,
+          "maxHeadM": 16.3,
+          "outlet": "2\"",
+          "cableM": 8,
+          "weightKg": 21.5,
+          "solidsMm": 40
+        },
+        {
+          "phase": "tri",
+          "supply": "400 V triphasé",
+          "powerInputP1Kw": 2.0,
+          "powerP2Kw": 1.5,
+          "powerHp": 2,
+          "currentA": 4.8,
+          "maxFlowM3PerH": 39.1,
+          "maxHeadM": 16.3,
+          "outlet": "2\"",
+          "cableM": 8,
+          "weightKg": 21.5,
+          "solidsMm": 40
+        }
+      ],
+      "image": {
+        "status": "probable",
+        "archivePath": "assets/source/BANK OF PICTURE/POMPES/POMPE RELEVAGE BAICO- DRAFEX.jpg",
+        "originalFilename": "POMPE RELEVAGE BAICO- DRAFEX.jpg",
+        "note": "La photo autonome et le visuel du document montrent le même type de pompe, mais ce ne sont pas les mêmes fichiers. Le modèle n'est pas lisible sur la photo. Une seule photo pour toute la série."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            9
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "La désignation commerciale indique 1,55 kW. Le tableau technique indique P2 = 1,5 kW (2 HP).",
+        "Confirmer quel modèle est photographié avant de réutiliser l'image sur une fiche précise."
+      ],
+      "highlights": [],
+      "crossReferences": []
+    },
+    {
+      "id": "baico-drafex-4819",
+      "slug": "pompe-relevage-baico-drafex-48-19",
+      "name": "Pompe de relevage Baico Drafex 48-19",
+      "categoryId": "pompes-relevage",
+      "subcategory": "relevage-submersible",
+      "brandId": "baico",
+      "series": "DRAFEX",
+      "summary": "Pompe de relevage submersible Baico, série Drafex.",
+      "specs": {
+        "maxImmersionM": 5,
+        "speedRpm": 2900,
+        "supplyCableType": "H05 RNF",
+        "solidsPassageNote": "La page annonce un passage de solides de 30 à 40 mm pour la série. Le tableau donne une valeur par modèle."
+      },
+      "variants": [
+        {
+          "phase": "tri",
+          "supply": "400 V triphasé",
+          "powerInputP1Kw": null,
+          "powerP2Kw": 2.2,
+          "powerHp": 3,
+          "currentA": null,
+          "maxFlowM3PerH": 48,
+          "maxHeadM": 19.5,
+          "outlet": "2\"/3\"",
+          "cableM": 10,
+          "weightKg": 35,
+          "solidsMm": 35
+        }
+      ],
+      "image": {
+        "status": "probable",
+        "archivePath": "assets/source/BANK OF PICTURE/POMPES/POMPE RELEVAGE BAICO- DRAFEX.jpg",
+        "originalFilename": "POMPE RELEVAGE BAICO- DRAFEX.jpg",
+        "note": "La photo autonome et le visuel du document montrent le même type de pompe, mais ce ne sont pas les mêmes fichiers. Le modèle n'est pas lisible sur la photo. Une seule photo pour toute la série."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            9
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "P1 et l'intensité ne sont pas chiffrés dans le tableau technique.",
+        "Confirmer quel modèle est photographié avant de réutiliser l'image sur une fiche précise."
+      ],
+      "highlights": [],
+      "crossReferences": []
+    },
+    {
+      "id": "baico-drafex-6620",
+      "slug": "pompe-relevage-baico-drafex-66-20",
+      "name": "Pompe de relevage Baico Drafex 66-20",
+      "categoryId": "pompes-relevage",
+      "subcategory": "relevage-submersible",
+      "brandId": "baico",
+      "series": "DRAFEX",
+      "summary": "Pompe de relevage submersible Baico, série Drafex.",
+      "specs": {
+        "maxImmersionM": 5,
+        "speedRpm": 2900,
+        "supplyCableType": "H05 RNF",
+        "solidsPassageNote": "La page annonce un passage de solides de 30 à 40 mm pour la série. Le tableau donne une valeur par modèle."
+      },
+      "variants": [
+        {
+          "phase": "tri",
+          "supply": "400 V triphasé",
+          "powerInputP1Kw": null,
+          "powerP2Kw": 3.7,
+          "powerHp": 5,
+          "currentA": null,
+          "maxFlowM3PerH": 60,
+          "maxHeadM": 20,
+          "outlet": "3\"/4\"",
+          "cableM": 10,
+          "weightKg": 57,
+          "solidsMm": 50
+        }
+      ],
+      "image": {
+        "status": "probable",
+        "archivePath": "assets/source/BANK OF PICTURE/POMPES/POMPE RELEVAGE BAICO- DRAFEX.jpg",
+        "originalFilename": "POMPE RELEVAGE BAICO- DRAFEX.jpg",
+        "note": "La photo autonome et le visuel du document montrent le même type de pompe, mais ce ne sont pas les mêmes fichiers. Le modèle n'est pas lisible sur la photo. Une seule photo pour toute la série."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            9
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "P1 et l'intensité ne sont pas chiffrés dans le tableau technique.",
+        "Confirmer quel modèle est photographié avant de réutiliser l'image sur une fiche précise."
+      ],
+      "highlights": [],
+      "crossReferences": []
+    },
+    {
+      "id": "baico-drafex-7828",
+      "slug": "pompe-relevage-baico-drafex-78-28",
+      "name": "Pompe de relevage Baico Drafex 78-28",
+      "categoryId": "pompes-relevage",
+      "subcategory": "relevage-submersible",
+      "brandId": "baico",
+      "series": "DRAFEX",
+      "summary": "Pompe de relevage submersible Baico, série Drafex.",
+      "specs": {
+        "maxImmersionM": 5,
+        "speedRpm": 2900,
+        "supplyCableType": "H05 RNF",
+        "solidsPassageNote": "La page annonce un passage de solides de 30 à 40 mm pour la série. Le tableau donne une valeur par modèle."
+      },
+      "variants": [
+        {
+          "phase": "tri",
+          "supply": "400 V triphasé",
+          "powerInputP1Kw": null,
+          "powerP2Kw": 5.5,
+          "powerHp": 7.5,
+          "currentA": null,
+          "maxFlowM3PerH": 77,
+          "maxHeadM": 27.8,
+          "outlet": "3\"/4\"",
+          "cableM": 10,
+          "weightKg": 63,
+          "solidsMm": 50
+        }
+      ],
+      "image": {
+        "status": "probable",
+        "archivePath": "assets/source/BANK OF PICTURE/POMPES/POMPE RELEVAGE BAICO- DRAFEX.jpg",
+        "originalFilename": "POMPE RELEVAGE BAICO- DRAFEX.jpg",
+        "note": "La photo autonome et le visuel du document montrent le même type de pompe, mais ce ne sont pas les mêmes fichiers. Le modèle n'est pas lisible sur la photo. Une seule photo pour toute la série."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            9
+          ]
+        },
+        {
+          "document": "assets/source/company-documents/TARIF NF 27 MSJ.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "P1 et l'intensité ne sont pas chiffrés dans le tableau technique.",
+        "Confirmer quel modèle est photographié avant de réutiliser l'image sur une fiche précise."
+      ],
+      "highlights": [],
+      "crossReferences": []
+    },
+    {
+      "id": "baico-grincor-18-18",
+      "slug": "pompe-broyeur-baico-grincor-18-18",
+      "name": "Pompe broyeur Baico Grincor 18-18",
+      "categoryId": "pompes-relevage",
+      "subcategory": "pompe-broyeur",
+      "brandId": "baico",
+      "series": "GRINCOR",
+      "summary": "Pompe broyeur submersible pour eaux chargées, monophasée.",
+      "specs": {
+        "model": "GRINCOR 18-18 MA",
+        "supply": "230 V monophasé",
+        "powerInputP1Kw": 2.2,
+        "powerP2Kw": 1.5,
+        "powerHp": 2,
+        "currentA": 10,
+        "maxFlowM3PerH": 23,
+        "maxHeadM": 23.9,
+        "outlet": "2\"",
+        "cableM": 6,
+        "weightKg": 31.5,
+        "solids": "Broyeur",
+        "maxImmersionM": 5,
+        "speedRpm": 2900
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "drenex-wqv",
+      "slug": "pompe-vide-cave-drenex-wqv",
+      "name": "Pompe vide-cave Drenex WQV",
+      "categoryId": "pompes-relevage",
+      "subcategory": "vide-cave",
+      "brandId": "drenex",
+      "series": "WQV",
+      "summary": "Pompe submersible de vide-cave à flotteur, corps décrit en inox et fonte, câble avec prise.",
+      "specs": {
+        "supply": "220 V monophasé",
+        "frequencyHz": 50,
+        "control": "Flotteur",
+        "cable": "Avec prise",
+        "applications": [
+          "Caves et sous-sols",
+          "Parkings",
+          "Fosses de relevage",
+          "Eaux chargées",
+          "Vidange de bassins et regards"
+        ]
+      },
+      "variants": [
+        {
+          "model": "WQV450F",
+          "powerKw": 0.45,
+          "powerHp": 0.6
+        },
+        {
+          "model": "WQV750F",
+          "powerKw": 0.75,
+          "powerHp": 1
+        },
+        {
+          "model": "WQV1100F-2",
+          "powerKw": 1.1,
+          "powerHp": 1.5
+        },
+        {
+          "model": "WQV1500F",
+          "powerKw": 1.5,
+          "powerHp": 2
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            10
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Le document ne donne ni débit ni hauteur de refoulement pour cette série."
+      ],
+      "highlights": [],
+      "crossReferences": []
+    },
+    {
+      "id": "stcmost-steambath",
+      "slug": "generateur-vapeur-stcmost-steambath",
+      "name": "Générateur de vapeur STCMOST Steambath",
+      "categoryId": "chauffage",
+      "subcategory": "generateur-de-vapeur",
+      "brandId": "stcmost",
+      "series": "STEAMBATH",
+      "summary": "Générateur de vapeur pour hammam et spa, avec boîtier digital déporté, buse, sonde et câbles.",
+      "variants": [
+        {
+          "powerKw": 4.5,
+          "supply": "220 V – 50 Hz monophasé",
+          "steamKgPerH": 6.0,
+          "recommendedVolumeM3": "3,5 – 5,5",
+          "connection": "1/2\""
+        },
+        {
+          "powerKw": 6,
+          "supply": "220 V monophasé",
+          "steamKgPerH": 8.5,
+          "recommendedVolumeM3": "5,5 – 7,5",
+          "connection": "1/2\""
+        },
+        {
+          "powerKw": 6,
+          "supply": "380 V triphasé",
+          "steamKgPerH": 8.5,
+          "recommendedVolumeM3": "5,5 – 7,5",
+          "connection": "1/2\""
+        },
+        {
+          "powerKw": 9,
+          "supply": "220 V monophasé",
+          "steamKgPerH": 12.8,
+          "recommendedVolumeM3": "8 – 11",
+          "connection": "3/4\""
+        },
+        {
+          "powerKw": 9,
+          "supply": "380 V triphasé",
+          "steamKgPerH": 12.8,
+          "recommendedVolumeM3": "8 – 11",
+          "connection": "3/4\""
+        },
+        {
+          "powerKw": 12,
+          "supply": "380 V – 50 Hz triphasé",
+          "steamKgPerH": 17.0,
+          "recommendedVolumeM3": "12 – 16",
+          "connection": "3/4\""
+        },
+        {
+          "powerKw": 15,
+          "supply": "380 V – 50 Hz triphasé",
+          "steamKgPerH": 21.3,
+          "recommendedVolumeM3": "16 – 20",
+          "connection": "3/4\"",
+          "valuesMarkedToConfirm": true
+        }
+      ],
+      "image": {
+        "status": "ambiguous",
+        "archivePath": "assets/source/BANK OF PICTURE/CHAUFFAGE/GENERATEUR A VAPEUR STEAM.jpg",
+        "originalFilename": "GENERATEUR A VAPEUR STEAM.jpg",
+        "note": "L'archive contient une autre photo de générateur de vapeur. La marque STCMOST n'y est pas lisible. Ne pas la publier comme visuel confirmé de cette série."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Le débit de vapeur et le volume conseillé du modèle 15 kW sont marqués comme à confirmer selon la cabine.",
+        "GENERATEUR A VAPEUR HARVIA.jpg est une autre marque, absente de ces documents."
+      ],
+      "highlights": [],
+      "specs": {},
+      "crossReferences": []
+    },
+    {
+      "id": "reco-thermoplongeur",
+      "slug": "resistance-electrique-reco",
+      "name": "Résistance thermoplongeur Reco",
+      "categoryId": "chauffage",
+      "subcategory": "resistance-electrique",
+      "brandId": "reco",
+      "summary": "Résistance blindée sur bouchon laiton 1\"1/4, boîtier thermoplastique et thermostat réglable.",
+      "specs": {
+        "thread": "1\"1/4 gaz, mâle",
+        "plugMaterial": "Laiton UNI 338",
+        "enclosure": "IP55 / IP65",
+        "thermostatC": "30 – 110",
+        "materials": "Incoloy / laiton"
+      },
+      "variants": [
+        {
+          "powerKw": 3,
+          "supply": "220 V monophasé / 380 V triphasé"
+        },
+        {
+          "powerKw": 6,
+          "supply": "380 V triphasé"
+        },
+        {
+          "powerKw": 9,
+          "supply": "380 V triphasé"
+        },
+        {
+          "powerKw": 12,
+          "supply": "380 V triphasé"
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            12
+          ]
+        }
+      ],
+      "highlights": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "ferco-spider",
+      "slug": "plaque-isolante-ferco-spider",
+      "name": "Plaque isolante à plots Ferco Spider",
+      "categoryId": "chauffage",
+      "subcategory": "plancher-chauffant",
+      "brandId": "ferco",
+      "series": "SPIDER",
+      "summary": "Plaque isolante à plots pour plancher chauffant, tube de 16 mm, pose sans agrafes. Fabrication indiquée en Espagne.",
+      "specs": {
+        "model": "SPIDER 27/19",
+        "dimensionsMm": "1380 × 700",
+        "usefulAreaM2": 0.97,
+        "thicknessBaseMm": 19,
+        "thicknessTotalMm": 41,
+        "densityKgPerM3": 27,
+        "lambdaWPerMK": 0.032,
+        "thermalResistanceM2KPerW": 0.81,
+        "fireReaction": "Euroclasse E",
+        "tubeMm": 16,
+        "layingPitch": "Pas de pose multiple de 5 cm",
+        "screed": "Chape conseillée de 3 cm au-dessus du tube, entraxe 15 cm",
+        "standards": [
+          "UNE EN 12667",
+          "UNE EN 13501",
+          "Marquage CE"
+        ],
+        "quantityNote": "Nombre de plaques = surface à chauffer ÷ 0,97."
+      },
+      "image": {
+        "status": "ambiguous",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "PLAQUE ISOLANTE.jpg et PLAQUE ISOLANTE 2.jpg montrent un plancher chauffant, sans marque Ferco lisible. Ce ne sont pas le schéma Spider du document. Le logo Ferco existe à part : LOGOS/LOGO FERCO.webp."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "Ne pas associer les photos de plaques de l'archive à la référence Spider sans confirmation."
+      ],
+      "highlights": [],
+      "variants": [],
+      "crossReferences": []
+    },
+    {
+      "id": "ferco-bande-peripherique",
+      "slug": "bande-peripherique-ferco",
+      "name": "Bande périphérique auto-adhésive",
+      "categoryId": "chauffage",
+      "subcategory": "plancher-chauffant",
+      "brandId": "ferco",
+      "summary": "Mousse polyéthylène auto-adhésive posée au pied des murs pour absorber la dilatation de la chape. Le document la relie à la norme EN 1264.",
+      "variants": [
+        {
+          "lengthM": 25
+        },
+        {
+          "lengthM": 50
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "La marque n'est pas répétée sur la ligne d'accessoire. Elle figure sur la page Ferco Spider."
+      ],
+      "highlights": [],
+      "specs": {},
+      "crossReferences": []
+    },
+    {
+      "id": "ferco-coude-cintrage",
+      "slug": "coude-cintrage-tube-16",
+      "name": "Coude de cintrage pour tube Ø16",
+      "categoryId": "chauffage",
+      "subcategory": "plancher-chauffant",
+      "brandId": "ferco",
+      "summary": "Guide le tube en arc entre la chape et le collecteur. Le document indique deux coudes par circuit.",
+      "specs": {
+        "tubeMm": 16,
+        "quantityPerCircuit": 2
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "ferco-agrafe",
+      "slug": "agrafe-nylon-40",
+      "name": "Agrafe nylon 40 mm",
+      "categoryId": "chauffage",
+      "subcategory": "plancher-chauffant",
+      "brandId": "ferco",
+      "summary": "Fixation du tube de 16 mm sur isolant plat, aux raccords, seuils de porte et zones sans plaque à plots.",
+      "specs": {
+        "lengthMm": 40,
+        "tubeMm": 16
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "astral-antigel",
+      "slug": "antigel-caloporteur-mpg",
+      "name": "Antigel caloporteur MPG inhibé",
+      "categoryId": "chauffage",
+      "subcategory": "liquide-technique",
+      "brandId": "astral-chemical",
+      "summary": "Antigel concentré à diluer à l'eau déminéralisée, pour chauffage, solaire, géothermie et climatisation. Protection anticorrosion de l'acier, du cuivre et de l'aluminium.",
+      "specs": {
+        "base": "Monopropylène glycol inhibé",
+        "densityAt20C": "1,05 – 1,10",
+        "phAt20C": "8,0 – 9,5",
+        "boilingPointC": "> 160",
+        "serviceTemperatureC": "-25 à +120",
+        "frostProtection": "–23 °C selon le dosage indiqué",
+        "dilutionExamples": [
+          {
+            "concentrationPercent": 35,
+            "concentrateL": 35,
+            "demineralisedWaterL": 65,
+            "circuitL": 100
+          },
+          {
+            "concentrationPercent": 40,
+            "concentrateL": 40,
+            "demineralisedWaterL": 60,
+            "circuitL": 100
+          }
+        ]
+      },
+      "variants": [
+        {
+          "packaging": "Bouteille 1 L"
+        },
+        {
+          "packaging": "Bidon 5 L"
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            14
+          ]
+        }
+      ],
+      "highlights": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "astral-antitartre",
+      "slug": "liquide-anti-tartre",
+      "name": "Liquide anti-tartre pour circuits frigorifiques",
+      "categoryId": "chauffage",
+      "subcategory": "liquide-technique",
+      "brandId": "astral-chemical",
+      "summary": "Produit de traitement décrit pour prévenir et éliminer les dépôts de tartre dans les circuits frigorifiques.",
+      "specs": {
+        "packaging": "Bidon 5 L"
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/TARIF NF HEAT.pdf",
+          "pages": [
+            14
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "La page le range avec les liquides techniques. L'usage indiqué est le circuit frigorifique, pas le chauffage."
+      ],
+      "highlights": [],
+      "variants": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-tube-pn20",
+      "slug": "tube-ppr-niron-pn20",
+      "name": "Tube PPR Niron PN 20",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Tube en polypropylène copolymère random, bleu ciel, PN 20 (SDR 6, S 2,5), assemblé par polyfusion. Vendu au mètre.",
+      "specs": {
+        "material": "PP-R",
+        "colour": "Bleu ciel",
+        "pn": 20,
+        "sdr": 6,
+        "s": 2.5,
+        "joint": "Polyfusion",
+        "pressureByTemperature": [
+          {
+            "temperatureC": 20,
+            "serviceYears": 50,
+            "admissiblePressureBar": 30.9
+          },
+          {
+            "temperatureC": 40,
+            "serviceYears": 50,
+            "admissiblePressureBar": 22.0
+          },
+          {
+            "temperatureC": 60,
+            "serviceYears": 50,
+            "admissiblePressureBar": 15.5
+          },
+          {
+            "temperatureC": 70,
+            "serviceYears": 50,
+            "admissiblePressureBar": 10.2
+          },
+          {
+            "temperatureC": 80,
+            "serviceYears": 25,
+            "admissiblePressureBar": 7.8
+          },
+          {
+            "temperatureC": 95,
+            "serviceYears": 5,
+            "admissiblePressureBar": 6.2
+          }
+        ],
+        "pressureNote": "Eau, coefficient de sécurité 1,25. Valeurs indiquées comme indicatives.",
+        "standards": [
+          "UNI EN ISO 15874",
+          "DIN 8077 / DIN 8078",
+          "ASTM F 2389",
+          "CSA B 137.11",
+          "UNI EN ISO 15494",
+          "RP 01.72 / RP 01.78",
+          "DM 174/2004 (Italie), matériau atoxique"
+        ],
+        "manufacturerCertifications": [
+          "ISO 9001",
+          "ISO 14001",
+          "ISO 45001",
+          "EPD (ISO 14025)",
+          "ISCC PLUS"
+        ],
+        "applications": "Eau chaude et froide sanitaire, chauffage, climatisation, circuits hydroniques, immeubles, hôtels, hôpitaux et installations industrielles.",
+        "sourceNote": "Fiche attribuée au catalogue Nupi Industrie Italiane (Niron) 2026."
+      },
+      "highlights": [
+        "Dilatation thermique réduite",
+        "Installation silencieuse",
+        "Résistance à l'abrasion",
+        "Résistance au gel et aux hautes températures",
+        "Aucune toxicité"
+      ],
+      "variants": [
+        {
+          "diameterMm": 20,
+          "packQuantity": 100,
+          "wallThicknessMm": 3.4,
+          "innerDiameterMm": 13.2,
+          "weightKgPerM": 0.17,
+          "volumeLPerM": 0.16
+        },
+        {
+          "diameterMm": 25,
+          "packQuantity": 100,
+          "wallThicknessMm": 4.2,
+          "innerDiameterMm": 16.6,
+          "weightKgPerM": 0.27,
+          "volumeLPerM": 0.25
+        },
+        {
+          "diameterMm": 32,
+          "packQuantity": 60,
+          "wallThicknessMm": 5.4,
+          "innerDiameterMm": 21.2,
+          "weightKgPerM": 0.43,
+          "volumeLPerM": 0.42
+        },
+        {
+          "diameterMm": 40,
+          "packQuantity": 40,
+          "wallThicknessMm": 6.7,
+          "innerDiameterMm": 26.6,
+          "weightKgPerM": 0.66,
+          "volumeLPerM": 0.56
+        },
+        {
+          "diameterMm": 50,
+          "packQuantity": 20,
+          "wallThicknessMm": 8.4,
+          "innerDiameterMm": 33.2,
+          "weightKgPerM": 1.03,
+          "volumeLPerM": 0.87
+        },
+        {
+          "diameterMm": 63,
+          "packQuantity": 16,
+          "wallThicknessMm": 10.5,
+          "innerDiameterMm": 42.0,
+          "weightKgPerM": 1.64,
+          "volumeLPerM": 1.38
+        },
+        {
+          "diameterMm": 75,
+          "packQuantity": 12,
+          "wallThicknessMm": 12.5,
+          "innerDiameterMm": 50.0,
+          "weightKgPerM": 2.32,
+          "volumeLPerM": 1.96
+        },
+        {
+          "diameterMm": 90,
+          "packQuantity": 8,
+          "wallThicknessMm": 15.0,
+          "innerDiameterMm": 60.0,
+          "weightKgPerM": 3.33,
+          "volumeLPerM": 2.83
+        },
+        {
+          "diameterMm": 110,
+          "packQuantity": 8,
+          "wallThicknessMm": 18.4,
+          "innerDiameterMm": 73.2,
+          "weightKgPerM": 4.95,
+          "volumeLPerM": 4.21
+        },
+        {
+          "diameterMm": 125,
+          "packQuantity": 8,
+          "wallThicknessMm": 20.8,
+          "innerDiameterMm": 83.4,
+          "weightKgPerM": 6.37,
+          "volumeLPerM": 5.46
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            2,
+            6
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "TUBE CUIVRE.jpg et RETUBE PLANCHER.jpg ne sont pas des tubes Niron bleu ciel."
+      ],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-coude-90",
+      "slug": "coude-ppr-niron-90",
+      "name": "Coude PPR Niron 90°",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Coude quart de tour.",
+      "variants": [
+        {
+          "diameterMm": 20,
+          "packQuantity": 200
+        },
+        {
+          "diameterMm": 25,
+          "packQuantity": 100
+        },
+        {
+          "diameterMm": 32,
+          "packQuantity": 60
+        },
+        {
+          "diameterMm": 40,
+          "packQuantity": 100
+        },
+        {
+          "diameterMm": 50,
+          "packQuantity": 50
+        },
+        {
+          "diameterMm": 63,
+          "packQuantity": 25
+        },
+        {
+          "diameterMm": 75,
+          "packQuantity": 15
+        },
+        {
+          "diameterMm": 90,
+          "packQuantity": 10
+        },
+        {
+          "diameterMm": 110,
+          "packQuantity": 12
+        },
+        {
+          "diameterMm": 125,
+          "packQuantity": 2
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-coude-45",
+      "slug": "coude-ppr-niron-45",
+      "name": "Coude PPR Niron 45°",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Coude huitième de tour.",
+      "variants": [
+        {
+          "diameterMm": 20,
+          "packQuantity": 200
+        },
+        {
+          "diameterMm": 25,
+          "packQuantity": 150
+        },
+        {
+          "diameterMm": 32,
+          "packQuantity": 40
+        },
+        {
+          "diameterMm": 40,
+          "packQuantity": 140
+        },
+        {
+          "diameterMm": 50,
+          "packQuantity": 70
+        },
+        {
+          "diameterMm": 63,
+          "packQuantity": 35
+        },
+        {
+          "diameterMm": 75,
+          "packQuantity": 16
+        },
+        {
+          "diameterMm": 90,
+          "packQuantity": 12
+        },
+        {
+          "diameterMm": 110,
+          "packQuantity": 14
+        },
+        {
+          "diameterMm": 125,
+          "packQuantity": 2
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-manchon",
+      "slug": "manchon-ppr-niron",
+      "name": "Manchon simple PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Manchon simple.",
+      "variants": [
+        {
+          "diameterMm": 20,
+          "packQuantity": 200
+        },
+        {
+          "diameterMm": 25,
+          "packQuantity": 150
+        },
+        {
+          "diameterMm": 32,
+          "packQuantity": 40
+        },
+        {
+          "diameterMm": 40,
+          "packQuantity": 160
+        },
+        {
+          "diameterMm": 50,
+          "packQuantity": 90
+        },
+        {
+          "diameterMm": 63,
+          "packQuantity": 50
+        },
+        {
+          "diameterMm": 75,
+          "packQuantity": 35
+        },
+        {
+          "diameterMm": 90,
+          "packQuantity": 24
+        },
+        {
+          "diameterMm": 110,
+          "packQuantity": 12
+        },
+        {
+          "diameterMm": 125,
+          "packQuantity": 4
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-te",
+      "slug": "te-ppr-niron",
+      "name": "Té simple PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Té simple.",
+      "variants": [
+        {
+          "diameterMm": 20,
+          "packQuantity": 150
+        },
+        {
+          "diameterMm": 25,
+          "packQuantity": 80
+        },
+        {
+          "diameterMm": 32,
+          "packQuantity": 40
+        },
+        {
+          "diameterMm": 40,
+          "packQuantity": 65
+        },
+        {
+          "diameterMm": 50,
+          "packQuantity": 35
+        },
+        {
+          "diameterMm": 63,
+          "packQuantity": 24
+        },
+        {
+          "diameterMm": 75,
+          "packQuantity": 16
+        },
+        {
+          "diameterMm": 90,
+          "packQuantity": 8
+        },
+        {
+          "diameterMm": 110,
+          "packQuantity": 4
+        },
+        {
+          "diameterMm": 125,
+          "packQuantity": 2
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-bouchon",
+      "slug": "bouchon-ppr-niron",
+      "name": "Bouchon PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Bouchon. Le diamètre 125 est disponible ; la quantité par emballage n'est pas lisible clairement.",
+      "variants": [
+        {
+          "diameterMm": 20,
+          "packQuantity": 100
+        },
+        {
+          "diameterMm": 25,
+          "packQuantity": 100
+        },
+        {
+          "diameterMm": 32,
+          "packQuantity": 50
+        },
+        {
+          "diameterMm": 40,
+          "packQuantity": 40
+        },
+        {
+          "diameterMm": 50,
+          "packQuantity": 35
+        },
+        {
+          "diameterMm": 63,
+          "packQuantity": 30
+        },
+        {
+          "diameterMm": 75,
+          "packQuantity": 12
+        },
+        {
+          "diameterMm": 90,
+          "packQuantity": 30
+        },
+        {
+          "diameterMm": 110,
+          "packQuantity": 20
+        },
+        {
+          "diameterMm": 125
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-union",
+      "slug": "raccord-union-ppr-niron",
+      "name": "Raccord union PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Raccord union. Diamètres 20 à 63 mm.",
+      "variants": [
+        {
+          "diameterMm": 20,
+          "packQuantity": 50
+        },
+        {
+          "diameterMm": 25,
+          "packQuantity": 25
+        },
+        {
+          "diameterMm": 32,
+          "packQuantity": 15
+        },
+        {
+          "diameterMm": 40,
+          "packQuantity": 9
+        },
+        {
+          "diameterMm": 50,
+          "packQuantity": 5
+        },
+        {
+          "diameterMm": 63,
+          "packQuantity": 4
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-bride",
+      "slug": "bride-ppr-niron",
+      "name": "Bride PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Bride. Diamètres 63 à 125 mm.",
+      "variants": [
+        {
+          "diameterMm": 63,
+          "packQuantity": 20
+        },
+        {
+          "diameterMm": 75,
+          "packQuantity": 12
+        },
+        {
+          "diameterMm": 90,
+          "packQuantity": 10
+        },
+        {
+          "diameterMm": 110,
+          "packQuantity": 10
+        },
+        {
+          "diameterMm": 125,
+          "packQuantity": 10
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-collet",
+      "slug": "collet-ppr-niron",
+      "name": "Collet PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Collet. Diamètres 63 à 125 mm.",
+      "variants": [
+        {
+          "diameterMm": 63,
+          "packQuantity": 12
+        },
+        {
+          "diameterMm": 75,
+          "packQuantity": 12
+        },
+        {
+          "diameterMm": 90,
+          "packQuantity": 10
+        },
+        {
+          "diameterMm": 110,
+          "packQuantity": 10
+        },
+        {
+          "diameterMm": 125,
+          "packQuantity": 10
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-vanne",
+      "slug": "vanne-ppr-niron",
+      "name": "Vanne PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Vanne. Diamètres 20 à 110 mm.",
+      "variants": [
+        {
+          "diameterMm": 20,
+          "packQuantity": 50
+        },
+        {
+          "diameterMm": 25,
+          "packQuantity": 25
+        },
+        {
+          "diameterMm": 32,
+          "packQuantity": 15
+        },
+        {
+          "diameterMm": 40,
+          "packQuantity": 10
+        },
+        {
+          "diameterMm": 50,
+          "packQuantity": 6
+        },
+        {
+          "diameterMm": 63,
+          "packQuantity": 5
+        },
+        {
+          "diameterMm": 75,
+          "packQuantity": 4
+        },
+        {
+          "diameterMm": 90,
+          "packQuantity": 2
+        },
+        {
+          "diameterMm": 110,
+          "packQuantity": 2
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-raccord-femelle",
+      "slug": "raccord-filete-femelle-niron",
+      "name": "Raccord fileté femelle PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Raccord fileté Niron. La taille indique le diamètre du tube en mm et le filetage en pouces.",
+      "variants": [
+        {
+          "size": "20 × 1/2"
+        },
+        {
+          "size": "25 × 1/2"
+        },
+        {
+          "size": "25 × 3/4"
+        },
+        {
+          "size": "32 × 3/4"
+        },
+        {
+          "size": "32 × 1\""
+        },
+        {
+          "size": "40 × 1\""
+        },
+        {
+          "size": "40 × 1\"1/4"
+        },
+        {
+          "size": "50 × 1\"1/4"
+        },
+        {
+          "size": "50 × 1\"1/2"
+        },
+        {
+          "size": "63 × 1\"1/2"
+        },
+        {
+          "size": "63 × 2\""
+        },
+        {
+          "size": "75 × 2\"1/2"
+        },
+        {
+          "size": "90 × 3\""
+        },
+        {
+          "size": "110 × 4\""
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-raccord-male",
+      "slug": "raccord-filete-male-niron",
+      "name": "Raccord fileté mâle PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Raccord fileté Niron. La taille indique le diamètre du tube en mm et le filetage en pouces.",
+      "variants": [
+        {
+          "size": "20 × 1/2"
+        },
+        {
+          "size": "25 × 1/2"
+        },
+        {
+          "size": "25 × 3/4"
+        },
+        {
+          "size": "32 × 3/4"
+        },
+        {
+          "size": "32 × 1\""
+        },
+        {
+          "size": "40 × 1\""
+        },
+        {
+          "size": "40 × 1\"1/4"
+        },
+        {
+          "size": "50 × 1\"1/4"
+        },
+        {
+          "size": "50 × 1\"1/2"
+        },
+        {
+          "size": "63 × 1\"1/2"
+        },
+        {
+          "size": "63 × 2\""
+        },
+        {
+          "size": "75 × 2\"1/2"
+        },
+        {
+          "size": "90 × 3\""
+        },
+        {
+          "size": "110 × 4\""
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-coude-femelle",
+      "slug": "coude-filete-femelle-niron",
+      "name": "Coude fileté femelle PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Raccord fileté Niron. La taille indique le diamètre du tube en mm et le filetage en pouces.",
+      "variants": [
+        {
+          "size": "20 × 1/2"
+        },
+        {
+          "size": "25 × 1/2"
+        },
+        {
+          "size": "25 × 3/4"
+        },
+        {
+          "size": "32 × 3/4"
+        },
+        {
+          "size": "32 × 1\""
+        },
+        {
+          "size": "40 × 1\""
+        },
+        {
+          "size": "50 × 1\"1/2"
+        },
+        {
+          "size": "63 × 2\""
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-te-femelle",
+      "slug": "te-filete-femelle-niron",
+      "name": "Té fileté femelle PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Raccord fileté Niron. La taille indique le diamètre du tube en mm et le filetage en pouces.",
+      "variants": [
+        {
+          "size": "20 × 1/2"
+        },
+        {
+          "size": "25 × 1/2"
+        },
+        {
+          "size": "25 × 3/4"
+        },
+        {
+          "size": "32 × 3/4"
+        },
+        {
+          "size": "32 × 1\""
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-manchon-union-f",
+      "slug": "manchon-union-femelle-niron",
+      "name": "Manchon union femelle PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Raccord fileté Niron. La taille indique le diamètre du tube en mm et le filetage en pouces.",
+      "variants": [
+        {
+          "size": "20 × 1/2"
+        },
+        {
+          "size": "25 × 3/4"
+        },
+        {
+          "size": "32 × 1\""
+        },
+        {
+          "size": "40 × 1\"1/4"
+        },
+        {
+          "size": "50 × 1\"1/2"
+        },
+        {
+          "size": "63 × 2\""
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-manchon-union-m",
+      "slug": "manchon-union-male-niron",
+      "name": "Manchon union mâle PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Raccord fileté Niron. La taille indique le diamètre du tube en mm et le filetage en pouces.",
+      "variants": [
+        {
+          "size": "20 × 1/2"
+        },
+        {
+          "size": "25 × 3/4"
+        },
+        {
+          "size": "32 × 1\""
+        },
+        {
+          "size": "40 × 1\"1/4"
+        },
+        {
+          "size": "50 × 1\"1/2"
+        },
+        {
+          "size": "63 × 2\""
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-raccord-el",
+      "slug": "raccord-el-niron",
+      "name": "Raccord EL PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Raccord fileté Niron. La taille indique le diamètre du tube en mm et le filetage en pouces.",
+      "variants": [
+        {
+          "size": "20 × 3/4"
+        },
+        {
+          "size": "25 × 3/4"
+        },
+        {
+          "size": "25 × 1\""
+        },
+        {
+          "size": "32 × 1\""
+        },
+        {
+          "size": "32 × 1\"1/4"
+        },
+        {
+          "size": "40 × 1\"1/4"
+        },
+        {
+          "size": "40 × 1\"1/2"
+        },
+        {
+          "size": "50 × 1\"1/2"
+        },
+        {
+          "size": "50 × 2\""
+        },
+        {
+          "size": "63 × 2\""
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-coude-el",
+      "slug": "coude-el-niron",
+      "name": "Coude EL PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Raccord fileté Niron. La taille indique le diamètre du tube en mm et le filetage en pouces.",
+      "variants": [
+        {
+          "size": "20 × 3/4"
+        },
+        {
+          "size": "25 × 1\""
+        },
+        {
+          "size": "32 × 1\"1/4"
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-reduction",
+      "slug": "reduction-ppr-niron",
+      "name": "Réduction PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "summary": "Réduction. Chaque variante donne le grand diamètre puis le petit, en mm.",
+      "variants": [
+        {
+          "largeDiameterMm": 25,
+          "smallDiameterMm": 20
+        },
+        {
+          "largeDiameterMm": 32,
+          "smallDiameterMm": 20
+        },
+        {
+          "largeDiameterMm": 32,
+          "smallDiameterMm": 25
+        },
+        {
+          "largeDiameterMm": 40,
+          "smallDiameterMm": 20
+        },
+        {
+          "largeDiameterMm": 40,
+          "smallDiameterMm": 25
+        },
+        {
+          "largeDiameterMm": 40,
+          "smallDiameterMm": 32
+        },
+        {
+          "largeDiameterMm": 50,
+          "smallDiameterMm": 20
+        },
+        {
+          "largeDiameterMm": 50,
+          "smallDiameterMm": 25
+        },
+        {
+          "largeDiameterMm": 50,
+          "smallDiameterMm": 32
+        },
+        {
+          "largeDiameterMm": 50,
+          "smallDiameterMm": 40
+        },
+        {
+          "largeDiameterMm": 63,
+          "smallDiameterMm": 25
+        },
+        {
+          "largeDiameterMm": 63,
+          "smallDiameterMm": 32
+        },
+        {
+          "largeDiameterMm": 63,
+          "smallDiameterMm": 40
+        },
+        {
+          "largeDiameterMm": 63,
+          "smallDiameterMm": 50
+        },
+        {
+          "largeDiameterMm": 75,
+          "smallDiameterMm": 32
+        },
+        {
+          "largeDiameterMm": 75,
+          "smallDiameterMm": 40
+        },
+        {
+          "largeDiameterMm": 75,
+          "smallDiameterMm": 50
+        },
+        {
+          "largeDiameterMm": 75,
+          "smallDiameterMm": 63
+        },
+        {
+          "largeDiameterMm": 90,
+          "smallDiameterMm": 50
+        },
+        {
+          "largeDiameterMm": 90,
+          "smallDiameterMm": 63
+        },
+        {
+          "largeDiameterMm": 90,
+          "smallDiameterMm": 75
+        },
+        {
+          "largeDiameterMm": 110,
+          "smallDiameterMm": 63
+        },
+        {
+          "largeDiameterMm": 110,
+          "smallDiameterMm": 75
+        },
+        {
+          "largeDiameterMm": 110,
+          "smallDiameterMm": 90
+        },
+        {
+          "largeDiameterMm": 125,
+          "smallDiameterMm": 110
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "highlights": [],
+      "specs": {},
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-te-reduit",
+      "slug": "te-reduit-ppr-niron",
+      "name": "Té réduit PPR Niron",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "summary": "Té réduit. Le grand diamètre est celui de l'entrée et de la sortie ; l'autre est la dérivation.",
+      "variants": [
+        {
+          "mainDiameterMm": 25,
+          "branchDiameterMm": 20
+        },
+        {
+          "mainDiameterMm": 32,
+          "branchDiameterMm": 20
+        },
+        {
+          "mainDiameterMm": 32,
+          "branchDiameterMm": 25
+        },
+        {
+          "mainDiameterMm": 40,
+          "branchDiameterMm": 20
+        },
+        {
+          "mainDiameterMm": 40,
+          "branchDiameterMm": 25
+        },
+        {
+          "mainDiameterMm": 40,
+          "branchDiameterMm": 32
+        },
+        {
+          "mainDiameterMm": 50,
+          "branchDiameterMm": 20
+        },
+        {
+          "mainDiameterMm": 50,
+          "branchDiameterMm": 25
+        },
+        {
+          "mainDiameterMm": 50,
+          "branchDiameterMm": 32
+        },
+        {
+          "mainDiameterMm": 50,
+          "branchDiameterMm": 40
+        },
+        {
+          "mainDiameterMm": 63,
+          "branchDiameterMm": 25
+        },
+        {
+          "mainDiameterMm": 63,
+          "branchDiameterMm": 32
+        },
+        {
+          "mainDiameterMm": 63,
+          "branchDiameterMm": 40
+        },
+        {
+          "mainDiameterMm": 63,
+          "branchDiameterMm": 50
+        },
+        {
+          "mainDiameterMm": 75,
+          "branchDiameterMm": 32
+        },
+        {
+          "mainDiameterMm": 75,
+          "branchDiameterMm": 40
+        },
+        {
+          "mainDiameterMm": 75,
+          "branchDiameterMm": 50
+        },
+        {
+          "mainDiameterMm": 75,
+          "branchDiameterMm": 63
+        },
+        {
+          "mainDiameterMm": 90,
+          "branchDiameterMm": 50
+        },
+        {
+          "mainDiameterMm": 90,
+          "branchDiameterMm": 63
+        },
+        {
+          "mainDiameterMm": 90,
+          "branchDiameterMm": 75
+        },
+        {
+          "mainDiameterMm": 110,
+          "branchDiameterMm": 63
+        },
+        {
+          "mainDiameterMm": 110,
+          "branchDiameterMm": 75
+        },
+        {
+          "mainDiameterMm": 110,
+          "branchDiameterMm": 90
+        },
+        {
+          "mainDiameterMm": 125,
+          "branchDiameterMm": 75
+        },
+        {
+          "mainDiameterMm": 125,
+          "branchDiameterMm": 90
+        },
+        {
+          "mainDiameterMm": 125,
+          "branchDiameterMm": 110
+        }
+      ],
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "La case 90 × 50 est présente dans le tableau, avec une mise en page moins alignée que les autres. La combinaison est à revérifier sur le document."
+      ],
+      "highlights": [],
+      "specs": {},
+      "crossReferences": []
+    },
+    {
+      "id": "niron-asell",
+      "slug": "raccord-asell-niron-63-75",
+      "name": "Raccord ASELL Niron 63-75 × 3/4",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Raccord ASELL 63-75 × 3/4.",
+      "specs": {},
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-dos-ane-20",
+      "slug": "coude-dos-dane-niron-20",
+      "name": "Coude dos d'âne Niron 20",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Coude dos d'âne diamètre 20.",
+      "specs": {
+        "packQuantity": 50
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-dos-ane-20-ff",
+      "slug": "coude-dos-dane-niron-20-ff",
+      "name": "Coude dos d'âne Niron 20 FF, 2 pièces",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Coude dos d'âne 20 femelle-femelle, vendu par 2 pièces.",
+      "specs": {
+        "packQuantity": 60
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-dos-ane-25",
+      "slug": "coude-dos-dane-niron-25",
+      "name": "Coude dos d'âne Niron 25",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Coude dos d'âne diamètre 25.",
+      "specs": {
+        "packQuantity": 35
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-dos-ane-25-ff",
+      "slug": "coude-dos-dane-niron-25-ff",
+      "name": "Coude dos d'âne Niron 25 FF, 2 pièces",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Coude dos d'âne 25 femelle-femelle, vendu par 2 pièces.",
+      "specs": {
+        "packQuantity": 30
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-dos-ane-32",
+      "slug": "coude-dos-dane-niron-32",
+      "name": "Coude dos d'âne Niron 32",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Coude dos d'âne diamètre 32.",
+      "specs": {
+        "packQuantity": 20
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-coude-applique",
+      "slug": "coude-applique-niron-20",
+      "name": "Coude appliqué Niron 20 × 1/2",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Coude appliqué 20 × 1/2.",
+      "specs": {
+        "packQuantity": 50
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-coude-reglage-20",
+      "slug": "coude-reglage-niron-20",
+      "name": "Coude de réglage Niron 20 × 1/2",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Coude de réglage 20 × 1/2.",
+      "specs": {
+        "packQuantity": 12
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-coude-reglage-25",
+      "slug": "coude-reglage-niron-25",
+      "name": "Coude de réglage Niron 25 × 1/2",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Coude de réglage 25 × 1/2.",
+      "specs": {
+        "packQuantity": 12
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-robinet-tc-20",
+      "slug": "robinet-arret-niron-tc-20",
+      "name": "Robinet d'arrêt Niron T-C 20 NRA",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Robinet d'arrêt T-C 20, référence NRA.",
+      "specs": {
+        "reference": "NRA",
+        "packQuantity": 10
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-robinet-tc-25",
+      "slug": "robinet-arret-niron-tc-25",
+      "name": "Robinet d'arrêt Niron T-C 25 NRA",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Robinet d'arrêt T-C 25, référence NRA.",
+      "specs": {
+        "reference": "NRA",
+        "packQuantity": 10
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-robinet-tm-20",
+      "slug": "robinet-arret-niron-tm-20",
+      "name": "Robinet d'arrêt Niron T-M 20",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Robinet d'arrêt T-M 20.",
+      "specs": {
+        "reference": "NRAPR020",
+        "packQuantity": 10
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-robinet-tm-25",
+      "slug": "robinet-arret-niron-tm-25",
+      "name": "Robinet d'arrêt Niron T-M 25",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Robinet d'arrêt T-M 25.",
+      "specs": {
+        "reference": "NRAPR025",
+        "packQuantity": 10
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "niron-robinet-tm-32",
+      "slug": "robinet-arret-niron-tm-32",
+      "name": "Robinet d'arrêt Niron T-M 32",
+      "categoryId": "tubes-raccords-ppr",
+      "brandId": "niron",
+      "manufacturer": "Nupi Industrie Italiane",
+      "summary": "Robinet d'arrêt T-M 32.",
+      "specs": {
+        "reference": "NRS",
+        "packQuantity": 10
+      },
+      "image": {
+        "status": "missing",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Aucune photo autonome correspondante dans BANK OF PICTURE. Le document contient un visuel ou un schéma, qui n'a pas été recopié."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Tarif_Revendeur_PPR_NIRON_Compact.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "highlights": [],
+      "variants": [],
+      "needsConfirmation": false,
+      "confirmationNotes": [],
+      "crossReferences": []
+    },
+    {
+      "id": "nuva",
+      "slug": "meuble-salle-de-bain-nuva",
+      "name": "Meuble de salle de bain Nüva",
+      "categoryId": "meubles-salle-de-bain",
+      "family": "NÜVA",
+      "brandId": "neyafluid",
+      "summary": "Meuble de salle de bain aux lignes décrites comme épurées, avec miroir LED intégré et tiroirs à fermeture douce.",
+      "highlights": [
+        "Fermeture douce (soft close)",
+        "Miroir LED avec armoire intégrée",
+        "Tiroir avec compartiments de rangement",
+        "Installation facile"
+      ],
+      "specs": {
+        "dimensionUnit": "Non indiquée dans le document. Les cotes sont reprises telles qu'imprimées."
+      },
+      "variants": [
+        {
+          "reference": "2305G-80",
+          "finish": "Gris mat",
+          "widthLabel": "80",
+          "mirrorCabinet": "75*60",
+          "cabinet": "80*50*44"
+        },
+        {
+          "reference": "2305G-60",
+          "finish": "Gris mat",
+          "widthLabel": "60",
+          "mirrorCabinet": "55*60",
+          "cabinet": "60*50*44"
+        },
+        {
+          "reference": "2305B-80",
+          "finish": "Noir mat",
+          "widthLabel": "80",
+          "mirrorCabinet": "75*60",
+          "cabinet": "80*50*44"
+        },
+        {
+          "reference": "2305B-60",
+          "finish": "Noir mat",
+          "widthLabel": "60",
+          "mirrorCabinet": "55*60",
+          "cabinet": "60*50*44"
+        }
+      ],
+      "image": {
+        "status": "pdf_only",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Photos uniquement dans le catalogue salle de bain, pages PDF 4 à 7. Aucun fichier autonome dans l'archive."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Cayalogue Neyafluid 25-25cm ok.pdf",
+          "pages": [
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "L'unité des cotes n'est pas écrite. Ne pas les convertir en cm ou en mm sans confirmation."
+      ],
+      "crossReferences": []
+    },
+    {
+      "id": "neyo",
+      "slug": "meuble-salle-de-bain-neyo",
+      "name": "Meuble de salle de bain Neyo",
+      "categoryId": "meubles-salle-de-bain",
+      "family": "NEYO",
+      "brandId": "neyafluid",
+      "summary": "Meuble suspendu décrit comme sobre, avec miroir lumineux et rangements.",
+      "highlights": [
+        "Fermeture douce (soft close)",
+        "Miroir LED avec armoire intégrée",
+        "Tiroir avec compartiments de rangement",
+        "Installation facile"
+      ],
+      "specs": {
+        "dimensionUnit": "Non indiquée dans le document. Les cotes sont reprises telles qu'imprimées."
+      },
+      "variants": [
+        {
+          "reference": "02B-80",
+          "finish": "Noir mat",
+          "widthLabel": "80",
+          "mirrorCabinet": "77*70",
+          "cabinet": "80*47*44"
+        },
+        {
+          "reference": "02B-60",
+          "finish": "Noir mat",
+          "widthLabel": "60",
+          "mirrorCabinet": "56*70",
+          "cabinet": "60*47*44"
+        },
+        {
+          "reference": "02W-80",
+          "finish": "Blanc mat",
+          "widthLabel": "80",
+          "mirrorCabinet": "77*70",
+          "cabinet": "80*47*44"
+        },
+        {
+          "reference": "02W-60",
+          "finish": "Blanc mat",
+          "widthLabel": "60",
+          "mirrorCabinet": "56*70",
+          "cabinet": "60*47*44"
+        }
+      ],
+      "image": {
+        "status": "pdf_only",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Photos uniquement dans le catalogue salle de bain, pages PDF 8 à 11."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Cayalogue Neyafluid 25-25cm ok.pdf",
+          "pages": [
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "L'unité des cotes n'est pas écrite."
+      ],
+      "crossReferences": []
+    },
+    {
+      "id": "lumea",
+      "slug": "meuble-salle-de-bain-lumea",
+      "name": "Meuble de salle de bain Luméa",
+      "categoryId": "meubles-salle-de-bain",
+      "family": "LUMÉA",
+      "brandId": "neyafluid",
+      "summary": "Meuble suspendu couleur crème, avec éclairage LED intégré et rangements.",
+      "highlights": [
+        "Fermeture douce (soft close)",
+        "Miroir LED avec armoire intégrée",
+        "Tiroir avec compartiments de rangement",
+        "Installation facile"
+      ],
+      "specs": {
+        "dimensionUnit": "Non indiquée dans le document. Les cotes sont reprises telles qu'imprimées."
+      },
+      "variants": [
+        {
+          "reference": "6605-80",
+          "finish": "Crème",
+          "widthLabel": "80",
+          "mirrorCabinet": "75*68",
+          "cabinet": "80*47*44"
+        },
+        {
+          "reference": "6605-60",
+          "finish": "Crème",
+          "widthLabel": "60",
+          "mirrorCabinet": "55*68",
+          "cabinet": "60*47*44"
+        }
+      ],
+      "image": {
+        "status": "pdf_only",
+        "archivePath": null,
+        "originalFilename": null,
+        "note": "Photos uniquement dans le catalogue salle de bain, pages PDF 12 et 13."
+      },
+      "sources": [
+        {
+          "document": "assets/source/company-documents/Cayalogue Neyafluid 25-25cm ok.pdf",
+          "pages": [
+            12,
+            13
+          ]
+        }
+      ],
+      "needsConfirmation": true,
+      "confirmationNotes": [
+        "L'unité des cotes n'est pas écrite. Une seule finition est décrite : crème."
+      ],
+      "crossReferences": []
+    }
+  ]
+}

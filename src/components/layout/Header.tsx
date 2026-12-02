@@ -1,0 +1,102 @@
+"use client";
+
+import { Menu, X } from "lucide-react";
+import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
+import { navigation } from "@/lib/site";
+import { Logo } from "./Logo";
+
+export function Header() {
+  const [open, setOpen] = useState(false);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const panelRef = useRef<HTMLElement>(null);
+  const wasOpen = useRef(false);
+
+  useEffect(() => {
+    function onKey(event: KeyboardEvent) {
+      if (event.key === "Escape") setOpen(false);
+    }
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, []);
+
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [open]);
+
+  useEffect(() => {
+    if (open) {
+      panelRef.current?.querySelector<HTMLElement>("a")?.focus();
+    } else if (wasOpen.current) {
+      buttonRef.current?.focus();
+    }
+    wasOpen.current = open;
+  }, [open]);
+
+  return (
+    <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
+      <div className="page-shell flex h-20 items-center gap-6">
+        <Link href="/#accueil" className="shrink-0" onClick={() => setOpen(false)}>
+          <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-11 w-auto sm:h-12" />
+        </Link>
+
+        <nav className="ml-auto hidden items-center gap-4 lg:flex xl:gap-6" aria-label="Navigation principale">
+          {navigation.map((item) => (
+            <Link key={item.href} href={item.href} className="whitespace-nowrap text-sm font-medium text-ink transition hover:text-navy">
+              {item.label}
+            </Link>
+          ))}
+          <Link
+            href="/contact"
+            className="whitespace-nowrap rounded-full bg-orange px-4 py-2.5 text-sm font-semibold text-navy transition hover:bg-[#cc8a3d]"
+          >
+            Demander un devis
+          </Link>
+        </nav>
+
+        <button
+          type="button"
+          ref={buttonRef}
+          className="ml-auto inline-flex h-11 w-11 items-center justify-center rounded-full border border-line text-navy lg:hidden"
+          aria-expanded={open}
+          aria-controls="navigation-mobile"
+          onClick={() => setOpen((value) => !value)}
+        >
+          <span className="sr-only">{open ? "Fermer le menu" : "Ouvrir le menu"}</span>
+          {open ? <X aria-hidden="true" size={20} /> : <Menu aria-hidden="true" size={20} />}
+        </button>
+      </div>
+
+      <nav
+        id="navigation-mobile"
+        ref={panelRef}
+        hidden={!open}
+        className="max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-line bg-white lg:hidden"
+        aria-label="Navigation mobile"
+      >
+          <div className="page-shell flex flex-col py-3">
+            {navigation.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="border-b border-line py-3 text-base font-medium text-ink"
+                onClick={() => setOpen(false)}
+              >
+                {item.label}
+              </Link>
+            ))}
+            <Link
+              href="/contact"
+              className="mt-4 rounded-full bg-orange px-4 py-3 text-center text-sm font-semibold text-navy hover:bg-[#cc8a3d]"
+              onClick={() => setOpen(false)}
+            >
+              Demander un devis
+            </Link>
+          </div>
+        </nav>
+    </header>
+  );
+}

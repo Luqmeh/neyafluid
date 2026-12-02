@@ -1,0 +1,93 @@
+{
+  "brands": [
+    {
+      "id": "neyafluid",
+      "name": "NeyaFluid",
+      "role": "company",
+      "logo": "assets/branding/neyafluid-logo.png",
+      "tagline": "Industriel & Bâtiment"
+    },
+    {
+      "id": "unmak",
+      "name": "Ünmak",
+      "role": "manufacturer",
+      "archiveLogo": "assets/source/BANK OF PICTURE/LOGOS/UNMAK LOGO.png",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "kodsan",
+      "name": "Kodsan",
+      "role": "manufacturer",
+      "archiveLogo": null,
+      "alsoInDocuments": true
+    },
+    {
+      "id": "imera",
+      "name": "Imera",
+      "role": "manufacturer",
+      "origin": "Italie",
+      "archiveLogo": null,
+      "alsoInDocuments": true
+    },
+    {
+      "id": "baico",
+      "name": "Baico",
+      "role": "manufacturer",
+      "series": [
+        "CPD",
+        "BBG",
+        "SCPS",
+        "BT",
+        "DRAFEX",
+        "GRINCOR"
+      ],
+      "archiveLogo": null,
+      "alsoInDocuments": true
+    },
+    {
+      "id": "drenex",
+      "name": "Drenex",
+      "role": "manufacturer",
+      "archiveLogo": null,
+      "alsoInDocuments": true
+    },
+    {
+      "id": "stcmost",
+      "name": "STCMOST",
+      "role": "manufacturer",
+      "archiveLogo": null,
+      "alsoInDocuments": true
+    },
+    {
+      "id": "reco",
+      "name": "Reco",
+      "role": "manufacturer",
+      "archiveLogo": null,
+      "alsoInDocuments": true
+    },
+    {
+      "id": "ferco",
+      "name": "Ferco",
+      "role": "manufacturer",
+      "archiveLogo": "assets/source/BANK OF PICTURE/LOGOS/LOGO FERCO.webp",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "astral-chemical",
+      "name": "Astral Chemical",
+      "role": "manufacturer",
+      "archiveLogo": null,
+      "alsoInDocuments": true,
+      "note": "La page produit écrit Astral Chemical. La couverture du tarif chauffage montre un sigle Astral."
+    },
+    {
+      "id": "niron",
+      "name": "Niron",
+      "role": "manufacturer",
+      "manufacturer": "Nupi Industrie Italiane",
+      "archiveLogo": null,
+      "alsoInDocuments": true,
+      "note": "La couverture PPR montre aussi le sigle Nupi."
+    }
+  ]
+}
