@@ -15,7 +15,7 @@ export function ProductCard({ product }: { product: CatalogueProduct }) {
         className="flex h-44 items-center justify-center rounded-t-2xl bg-paper px-6"
       >
         {product.image ? (
-          <SeriesPhoto kind={product.image} width={220} />
+          <SeriesPhoto image={product.image} width={220} />
         ) : (
           <p className="text-center text-xs font-medium uppercase tracking-[0.16em] text-muted">Photo non disponible</p>
         )}
@@ -27,7 +27,7 @@ export function ProductCard({ product }: { product: CatalogueProduct }) {
             {product.name}
           </Link>
         </h2>
-        {product.image ? <p className="mt-2 text-xs text-muted">{seriesDisclaimer}</p> : null}
+        {product.image?.series ? <p className="mt-2 text-xs text-muted">{seriesDisclaimer}</p> : null}
         {product.detail ? <p className="mt-3 text-sm leading-relaxed text-muted">{product.detail}</p> : null}
         {product.references ? <p className="mt-3 text-sm text-ink">{product.references}</p> : null}
         <Link href={href} className="mt-5 text-sm font-semibold text-navy underline decoration-line underline-offset-4">

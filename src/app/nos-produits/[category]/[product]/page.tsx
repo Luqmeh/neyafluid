@@ -46,12 +46,13 @@ export default async function ProductPage({ params }: ProductPageProps) {
           <article>
             <div className="flex min-h-56 items-center justify-center rounded-3xl bg-white px-8 py-10">
               {product.image ? (
-                <SeriesPhoto kind={product.image} width={360} />
+                <SeriesPhoto image={product.image} width={360} />
               ) : (
                 <p className="text-center text-xs font-medium uppercase tracking-[0.16em] text-muted">Photo non disponible</p>
               )}
             </div>
-            {product.image ? <p className="mt-3 text-xs text-muted">{seriesDisclaimer}</p> : null}
+            {product.image?.series ? <p className="mt-3 text-xs text-muted">{seriesDisclaimer}</p> : null}
+            {product.image?.credit ? <p className="mt-1 text-xs text-muted">Source : {product.image.credit}</p> : null}
             <p className="mt-6 text-xs font-semibold uppercase tracking-[0.14em] text-orange-ink">{product.brand}</p>
             {product.brandDetail ? <p className="mt-1 text-sm text-muted">{product.brandDetail}</p> : null}
             <h1 className="mt-3 break-words font-display text-3xl font-semibold leading-tight text-navy sm:text-4xl">

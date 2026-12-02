@@ -1,5 +1,6 @@
 import brandsJson from "../../data/brands.json";
 import productsJson from "../../data/products.json";
+import { imageForProduct, type CatalogueImage } from "./product-images";
 
 export type CategoryCard = {
   id: string;
@@ -89,7 +90,7 @@ export type CatalogueProduct = {
   brand: string;
   detail: string | null;
   references: string | null;
-  image: "unmak" | "drafex" | null;
+  image: CatalogueImage | null;
 };
 
 export type ProductDetail = CatalogueProduct & {
@@ -176,10 +177,8 @@ function referenceLine(labels: string[]): string | null {
 }
 
 function seriesImage(product: RawProduct): CatalogueProduct["image"] {
-  if (product.image?.status !== "probable" || typeof product.image.archivePath !== "string") return null;
-  if (product.image.archivePath.endsWith("CHAUDIERE ELECTRIQUE UNMAK.jpg")) return "unmak";
-  if (product.image.archivePath.endsWith("POMPE RELEVAGE BAICO- DRAFEX.jpg")) return "drafex";
-  return null;
+  if (typeof product.id !== "string") return null;
+  return imageForProduct(product.id);
 }
 
 export function getCategory(categoryId: string): CategoryCard | null {
