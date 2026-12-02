@@ -8,11 +8,12 @@ export type CategoryCard = {
   count: number;
 };
 
-export type ManufacturerCard = {
+export type BrandCard = {
   id: string;
   name: string;
-  detail?: string;
-  logo: "unmak" | "ferco" | null;
+  detail: string | null;
+  logo: "unmak" | "ferco" | "neyafluid" | null;
+  count: number;
 };
 
 type CategoryRecord = {
@@ -30,6 +31,7 @@ type BrandRecord = {
   role?: string;
   origin?: string;
   manufacturer?: string;
+  tagline?: string;
   archiveLogo?: string | null;
   alsoInDocuments?: boolean;
 };
@@ -37,6 +39,7 @@ type BrandRecord = {
 const logoByBrandId = {
   unmak: "unmak",
   ferco: "ferco",
+  neyafluid: "neyafluid",
 } as const;
 
 function categoriesFrom(value: unknown): CategoryRecord[] {
@@ -87,7 +90,9 @@ export type CatalogueProduct = {
   slug: string;
   categoryId: string;
   name: string;
+  brandId: string;
   brand: string;
+  categoryName: string;
   detail: string | null;
   references: string | null;
   image: CatalogueImage | null;
@@ -202,7 +207,9 @@ function toCatalogueProduct(product: RawProduct): CatalogueProduct | null {
     slug: product.slug,
     categoryId: product.categoryId,
     name: product.name,
+    brandId: product.brandId,
     brand: brandName(product.brandId),
+    categoryName: categoryName(product.categoryId),
     detail: confirmed && typeof product.summary === "string" ? product.summary : null,
     references: referenceLine(labels),
     image: seriesImage(product),
@@ -239,12 +246,36 @@ export function getProduct(categoryId: string, slug: string): ProductDetail | nu
   };
 }
 
-export function getManufacturers(): ManufacturerCard[] {
-  return brandsFrom(brandsJson).flatMap((brand) => {
-    if (brand.role !== "manufacturer" || brand.alsoInDocuments === false) return [];
-    if (typeof brand.id !== "string" || typeof brand.name !== "string") return [];
-    const detail = brand.manufacturer ?? brand.origin;
-    const logo = brand.archiveLogo ? (logoByBrandId[brand.id as keyof typeof logoByBrandId] ?? null) : null;
-    return [{ id: brand.id, name: brand.name, detail, logo }];
+export function getAllProducts(): CatalogueProduct[] {
+  return rawProducts(productsJson).flatMap((product) => {
+    if (typeof product.categoryId !== "string" || !getCategory(product.categoryId)) return [];
+    const card = toCatalogueProduct(product);
+    return card ? [card] : [];
   });
+}
+
+export function getBrands(): BrandCard[] {
+  const products = rawProducts(productsJson);
+  return brandsFrom(brandsJson).flatMap((brand) => {
+    if (typeof brand.id !== "string" || typeof brand.name !== "string") return [];
+    const listed = brand.role === "company" || (brand.role === "manufacturer" && brand.alsoInDocuments !== false);
+    if (!listed) return [];
+    const count = products.filter((product) => product.brandId === brand.id).length;
+    if (count === 0) return [];
+    const detail = brand.manufacturer ?? brand.origin ?? brand.tagline ?? null;
+    const logo = logoByBrandId[brand.id as keyof typeof logoByBrandId] ?? null;
+    return [{ id: brand.id, name: brand.name, detail, logo, count }];
+  });
+}
+
+export function getBrand(brandId: string): BrandCard | null {
+  return getBrands().find((brand) => brand.id === brandId) ?? null;
+}
+
+export function getProductsForBrand(brandId: string): CatalogueProduct[] {
+  return getAllProducts().filter((product) => product.brandId === brandId);
+}
+
+export function articleLabel(count: number): string {
+  return `${count} ${count > 1 ? "articles" : "article"}`;
 }

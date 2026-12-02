@@ -3,7 +3,8 @@ import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProductCard } from "@/components/catalogue/ProductCard";
-import { getCategories, getCategory, getProductsForCategory } from "@/lib/catalogue";
+import { articleLabel, getCategories, getCategory, getProductsForCategory } from "@/lib/catalogue";
+import { sectorForCategory } from "@/lib/sectors";
 import { pageMetadata } from "@/lib/site";
 
 type CategoryPageProps = {
@@ -20,7 +21,7 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
   if (!category) return { title: "Catalogue" };
   return pageMetadata(
     category.name,
-    `${category.name} : ${category.count} ${category.count > 1 ? "articles" : "article"} au catalogue NeyaFluid. Devis sur demande.`,
+    `${category.name} : ${articleLabel(category.count)} au catalogue NeyaFluid. Devis sur demande.`,
     `/nos-produits/${category.id}`,
   );
 }
@@ -30,22 +31,48 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   const category = getCategory(categoryId);
   if (!category) notFound();
   const products = getProductsForCategory(category.id);
+  const sector = sectorForCategory(category.id);
 
   return (
     <section className="bg-paper py-16 sm:py-20">
       <div className="page-shell">
-        <Link href="/nos-produits" className="inline-flex items-center gap-2 text-sm font-semibold text-navy hover:underline">
-          <ArrowLeft aria-hidden="true" size={16} />
-          Retour au catalogue
-        </Link>
-        <p className="mt-8 text-xs font-semibold uppercase tracking-[0.22em] text-orange-ink">Famille</p>
-        <h1 className="mt-3 max-w-3xl break-words font-display text-4xl font-semibold text-navy sm:text-5xl">
+        <nav aria-label="Fil d'Ariane" className="text-sm text-muted">
+          <Link href="/nos-produits" className="inline-flex items-center gap-2 font-semibold text-navy hover:underline">
+            <ArrowLeft aria-hidden="true" size={16} />
+            Catalogue
+          </Link>
+          {sector ? (
+            <>
+              <span aria-hidden="true"> · </span>
+              <Link href={`/solutions#${sector.id}`} className="hover:text-navy hover:underline">
+                {sector.name}
+              </Link>
+            </>
+          ) : null}
+        </nav>
+        <h1 className="mt-8 max-w-3xl break-words font-display text-4xl font-semibold tracking-tight text-navy sm:text-5xl">
           {category.name}
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">
-          {products.length} {products.length > 1 ? "articles" : "article"}. Le chiffrage se demande pour chaque
-          référence.
+          {articleLabel(products.length)}. Le chiffrage se demande pour chaque référence.
         </p>
+        {sector && sector.categories.length > 1 ? (
+          <ul className="mt-6 flex flex-wrap gap-2">
+            {sector.categories.map((item) => (
+              <li key={item.id}>
+                <Link
+                  href={`/nos-produits/${item.id}`}
+                  aria-current={item.id === category.id ? "page" : undefined}
+                  className={`inline-flex border px-3 py-1.5 text-sm ${
+                    item.id === category.id ? "border-navy bg-navy text-white" : "border-line bg-white text-navy"
+                  }`}
+                >
+                  {item.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        ) : null}
         <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {products.map((product) => (
             <li key={product.id}>

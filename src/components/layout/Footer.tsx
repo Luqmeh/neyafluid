@@ -1,24 +1,32 @@
 import { MapPin, MessageCircle, Phone } from "lucide-react";
 import Link from "next/link";
 import { getCategories } from "@/lib/catalogue";
+import { getSectors } from "@/lib/sectors";
 import { navigation, site } from "@/lib/site";
 import { Logo } from "./Logo";
 
 export function Footer() {
   const categories = getCategories();
+  const sectors = getSectors();
 
   return (
     <footer className="border-t border-line bg-paper">
       <div className="page-shell grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-4">
         <div className="space-y-4">
           <Logo alt="" height={44} />
-          <p className="font-display text-lg font-semibold tracking-wide text-navy">{site.name}</p>
-          <p className="text-sm text-muted">{site.tagline}</p>
+          <p className="max-w-xs text-sm leading-relaxed text-muted">
+            {site.name} — {site.tagline}. Catalogue pour les professionnels, devis sur demande, sans vente en ligne.
+          </p>
         </div>
 
         <div>
-          <h2 className="text-sm font-semibold uppercase tracking-[0.16em] text-navy">Navigation</h2>
+          <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-navy">Navigation</h2>
           <ul className="mt-4 space-y-2">
+            <li>
+              <Link href="/" className="text-sm text-ink hover:text-navy">
+                Accueil
+              </Link>
+            </li>
             {navigation.map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className="text-sm text-ink hover:text-navy">
@@ -30,7 +38,17 @@ export function Footer() {
         </div>
 
         <div>
-          <h2 className="text-sm font-semibold uppercase tracking-[0.16em] text-navy">Produits</h2>
+          <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-navy">Solutions</h2>
+          <ul className="mt-4 space-y-2">
+            {sectors.map((sector) => (
+              <li key={sector.id}>
+                <Link href={`/solutions#${sector.id}`} className="text-sm text-ink hover:text-navy">
+                  {sector.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <h2 className="mt-8 text-xs font-semibold uppercase tracking-[0.16em] text-navy">Familles</h2>
           <ul className="mt-4 space-y-2">
             {categories.map((category) => (
               <li key={category.id}>
@@ -43,7 +61,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h2 className="text-sm font-semibold uppercase tracking-[0.16em] text-navy">Contact</h2>
+          <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-navy">Contact</h2>
           <ul className="mt-4 space-y-3 text-sm text-ink">
             <li>
               <a href={`tel:${site.phoneTel}`} className="inline-flex items-start gap-2 hover:text-navy">

@@ -18,17 +18,11 @@ export default function NotFound() {
           devis.
         </p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <Link
-            href="/"
-            className="inline-flex items-center justify-center rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white"
-          >
+          <Link href="/" className="btn btn-orange">
             Retour à l&apos;accueil
           </Link>
-          <Link
-            href="/nos-produits"
-            className="inline-flex items-center justify-center rounded-full border border-navy px-5 py-3 text-sm font-semibold text-navy"
-          >
-            Voir le catalogue
+          <Link href="/solutions" className="btn btn-line">
+            Voir les solutions
           </Link>
         </div>
       </div>

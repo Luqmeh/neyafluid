@@ -1,36 +1,42 @@
-# Photographie produit — revue des 76 fiches
+# Refonte du site
 
-Date : 2 décembre 2026. Travail local uniquement. Aucun commit, push ni déploiement.
+Date : 2 décembre 2026. Travail local. Aucun commit, push ni déploiement.
 
-## Revue
+## Pages
 
-Les 76 produits de `data/products.json` ont été revus un par un. Vingt ont une photographie. Cinquante-six restent sur « Photo non disponible ».
+Le site reprend une navigation par secteurs, un catalogue filtrable, un annuaire de marques et un parcours de devis. Les adresses produit existantes sont inchangées.
 
-Une nouvelle photographie a été téléchargée : `public/images/products/baico-cpd-25-60-180.jpg`. La plaque lit `CPD25-60-180`. C'est l'unique photographie de modèle exact. Les dix-neuf autres fiches illustrées gardent un visuel de série, dont les deux photos d'archive NeyaFluid et les onze visuels fabricant déjà en place.
+- `/` — accueil : titre NEYAFLUID — Industriel & Bâtiment, secteurs, huit familles, photographies vérifiées, marques, présentation, formulaire de devis.
+- `/solutions` — quatre secteurs réels : chauffage et eau chaude, pompage, réseaux, salle de bain.
+- `/nos-produits` — 76 articles, recherche, filtre par famille et par marque.
+- `/nos-produits/[category]` — les huit familles, avec les familles voisines du même secteur.
+- `/nos-produits/[category]/[product]` — fiche, photo ou mention compacte, légende de série conservée, devis.
+- `/nos-marques` et `/nos-marques/[brand]` — marques de `data/brands.json` qui ont des articles. Logos seulement pour NeyaFluid, Ünmak et Ferco.
+- `/a-propos` — faits déjà établis : activité, magasin de Bernoussi, devis sur demande.
+- `/contact` — coordonnées et même formulaire WhatsApp.
 
-Fichiers dans `public/images/products/` : 14. Tous sont référencés. Aucun doublon de fichier, aucun fichier orphelin. Les chemins répondent, y compris la nouvelle image.
+La climatisation et les pompes à chaleur restent hors catalogue. Aucun prix, aucune spécification non confirmée, aucun partenariat inventé.
 
-## Sans photographie, et pourquoi
+## Fichiers
 
-- Baico CPD 25-60-130 : la seule plaque lisible est celle du 25-60-180, ou celle du 25-40 sur le site Baico.
-- Baico CPD 32-80 : pas de photo de ce diamètre.
-- Baico SCPS, quatre BBG et trois BT : absents du site actuel. Les catalogues généraux sont des liens Drive qui n'ont pas renvoyé de fichier.
-- Imera pressostat : le visuel officiel est marqué Aquasystem. Raccord 5 voies : aucun visuel nommé.
-- 33 raccords Niron : icônes d'environ 155 px, photo de groupe électrosoudable, ou raccords PP-RCT gris. Autre famille que les pièces bleu ciel.
-- Ferco bande et coude Ø16 : photos présentes dans le catalogue 2023, mais trop petites et pixellisées. Agrafe : dessin, pas une photo.
-- Drenex WQV, STCMOST Steambath, thermoplongeur Reco, deux fluides Astral Chemical : aucune photo fiable. Les homonymes trouvés sont d'autres produits.
-- Meubles Nüva, Neyo, Luméa : visuels seulement dans les tarifs commerciaux, non extraits.
+Nouveaux : `src/app/solutions/page.tsx`, `src/app/a-propos/page.tsx`, `src/app/nos-marques/page.tsx`, `src/app/nos-marques/[brand]/page.tsx`, `src/components/catalogue/CatalogueExplorer.tsx`, `src/components/brands/BrandMark.tsx`, `src/lib/sectors.ts`.
 
-Le détail des URL, des types de visuel et des écarts est dans `docs/IMAGE_SOURCES.md`.
+Modifiés : accueil, catalogue, fiches, contact, en-tête, pied de page, carte produit, formulaire, `src/lib/catalogue.ts`, `src/lib/site.ts`, `src/app/globals.css`, `src/app/sitemap.ts`, page 404.
 
-## Sources et réutilisation
+Retirés, car remplacés : `Hero`, `About`, `Brands`, `Categories`, `ContactCta`, `FamilyGrid`.
 
-Fabricants et distributeurs utilisés : Kodsan, Imera, Baico, NUPI / Niron, Ferco, Hidraulicart pour le CPD 25-60-180, et l'archive NeyaFluid pour Ünmak et Drafex. Les mentions ordinaires de droits d'auteur ne bloquent pas ces visuels promotionnels. Un modèle imprimé contradictoire, une autre marque, un filigrane, un dessin ou une image trop petite restent exclus.
+`data/products.json`, `data/brands.json`, les 14 images et `docs/IMAGE_SOURCES.md` n'ont pas été modifiés.
 
 ## Validation
 
-`npm run typecheck`, `npm run lint` et `npm run build` réussissent. Le build produit 94 pages. Contrôle visuel : la fiche CPD 25-60-180 affiche la photo et « Source : Baico », sans la légende de série, y compris en largeur mobile. La fiche CPD 25-60-130 reste sur « Photo non disponible ». La légende de série Kodsan et celle de Drafex, sans ligne de source, sont inchangées.
+`npm run typecheck`, `npm run lint` et `npm run build` réussissent. Le build produit 108 pages. Le plan du site inclut les nouvelles adresses. `robots.txt` reste en place.
 
-## Reste à faire
+Contrôle visuel à 390, 768, 1 024 et 1 440 px : accueil, solutions, catalogue, fiche avec photo, fiche sans photo, marques, à propos et contact. Pas de débordement. La légende « Visuel de série, sans modèle lisible sur la photo. » apparaît sur les visuels de série. Le CPD 25-60-180 n'a pas cette légende. Le formulaire indique toujours qu'il n'envoie rien.
 
-Trouver une photographie nette pour les 56 fiches encore vides, en particulier les catalogues Baico qui n'ont pas pu être ouverts et des photos Niron bleu ciel de taille suffisante. Rien n'est publié sur GitHub tant que ce n'est pas demandé.
+## Limites
+
+Cinquante-six articles restent sans photographie, avec une mention courte. La recherche du catalogue ne s'inscrit pas dans l'adresse. Les noms de famille longs passent à la ligne dans les cartes.
+
+## Suite
+
+Relire le site en local, puis publier seulement sur demande.

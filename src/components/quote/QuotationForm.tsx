@@ -105,13 +105,13 @@ export function QuotationForm({ productName, heading }: { productName?: string; 
   }
 
   function fieldClass(field: Field) {
-    return `w-full rounded-xl border bg-white px-4 py-3 text-sm text-ink outline-none ${
+    return `mt-2 w-full border bg-white px-3 py-3 text-sm font-normal text-ink outline-none focus-visible:border-navy ${
       errors[field] ? "border-orange" : "border-line"
     }`;
   }
 
   return (
-    <form ref={formRef} onSubmit={onSubmit} noValidate className="rounded-3xl border border-line bg-white p-6 sm:p-8">
+    <form ref={formRef} onSubmit={onSubmit} noValidate className="border border-line bg-white p-6 sm:p-8">
       <h2 className="font-display text-2xl font-semibold text-navy">{heading}</h2>
       <p className="mt-3 text-sm leading-relaxed text-muted">
         Le formulaire n&apos;envoie rien. Il prépare le texte dans WhatsApp, et vous l&apos;envoyez vous-même.
@@ -137,7 +137,7 @@ export function QuotationForm({ productName, heading }: { productName?: string; 
               onChange={(event) => update(field, event.target.value)}
               aria-invalid={errors[field] ? true : undefined}
               aria-describedby={errors[field] ? `${field}-erreur` : undefined}
-              className={`mt-2 ${fieldClass(field)}`}
+              className={fieldClass(field)}
             />
             {errors[field] ? (
               <span id={`${field}-erreur`} className="mt-1 block text-xs font-medium text-navy">
@@ -155,7 +155,7 @@ export function QuotationForm({ productName, heading }: { productName?: string; 
             onChange={(event) => update("product", event.target.value)}
             aria-invalid={errors.product ? true : undefined}
             aria-describedby={errors.product ? "product-erreur" : undefined}
-            className={`mt-2 ${fieldClass("product")}`}
+            className={fieldClass("product")}
           />
           {errors.product ? (
             <span id="product-erreur" className="mt-1 block text-xs font-medium text-navy">
@@ -173,7 +173,7 @@ export function QuotationForm({ productName, heading }: { productName?: string; 
             onChange={(event) => update("message", event.target.value)}
             aria-invalid={errors.message ? true : undefined}
             aria-describedby={errors.message ? "message-erreur" : undefined}
-            className={`mt-2 resize-y ${fieldClass("message")}`}
+            className={`resize-y ${fieldClass("message")}`}
           />
           {errors.message ? (
             <span id="message-erreur" className="mt-1 block text-xs font-medium text-navy">
@@ -189,7 +189,7 @@ export function QuotationForm({ productName, heading }: { productName?: string; 
       ) : null}
       <button
         type="submit"
-        className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-orange px-5 py-3 text-sm font-semibold text-navy transition hover:bg-[#cc8a3d]"
+        className="btn btn-orange mt-6"
       >
         Ouvrir dans WhatsApp
         <ArrowUpRight aria-hidden="true" size={16} />

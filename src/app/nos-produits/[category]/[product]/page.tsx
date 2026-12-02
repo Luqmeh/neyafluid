@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SeriesPhoto, seriesDisclaimer } from "@/components/catalogue/SeriesPhoto";
@@ -31,29 +30,37 @@ export default async function ProductPage({ params }: ProductPageProps) {
   if (!product) notFound();
 
   return (
-    <section className="bg-paper py-16 sm:py-20">
+    <section className="bg-paper py-12 sm:py-16">
       <div className="page-shell">
-        <Link href="/nos-produits" className="inline-flex items-center gap-2 text-sm font-semibold text-navy hover:underline">
-          <ArrowLeft aria-hidden="true" size={16} />
-          Retour au catalogue
-        </Link>
-        <p className="mt-8 text-xs font-semibold uppercase tracking-[0.22em] text-orange-ink">
-          <Link href={`/nos-produits/${product.categoryId}`} className="hover:underline">
+        <nav aria-label="Fil d'Ariane" className="flex flex-wrap gap-x-2 gap-y-1 text-sm text-muted">
+          <Link href="/nos-produits" className="font-semibold text-navy hover:underline">
+            Catalogue
+          </Link>
+          <span aria-hidden="true">/</span>
+          <Link href={`/nos-produits/${product.categoryId}`} className="hover:text-navy hover:underline">
             {product.categoryName}
           </Link>
-        </p>
-        <div className="mt-8 grid items-start gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
+        </nav>
+        <div className="mt-8 grid items-start gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
           <article>
-            <div className="flex min-h-56 items-center justify-center rounded-3xl bg-white px-8 py-10">
-              {product.image ? (
-                <SeriesPhoto image={product.image} width={360} />
-              ) : (
-                <p className="text-center text-xs font-medium uppercase tracking-[0.16em] text-muted">Photo non disponible</p>
-              )}
-            </div>
-            {product.image?.series ? <p className="mt-3 text-xs text-muted">{seriesDisclaimer}</p> : null}
-            {product.image?.credit ? <p className="mt-1 text-xs text-muted">Source : {product.image.credit}</p> : null}
-            <p className="mt-6 text-xs font-semibold uppercase tracking-[0.14em] text-orange-ink">{product.brand}</p>
+            {product.image ? (
+              <div className="bg-white px-6 py-8">
+                <div className="flex min-h-48 items-center justify-center">
+                  <SeriesPhoto image={product.image} width={420} />
+                </div>
+                {product.image.series ? <p className="mt-4 text-xs leading-relaxed text-muted">{seriesDisclaimer}</p> : null}
+                {product.image.credit ? <p className="mt-1 text-xs text-muted">Source : {product.image.credit}</p> : null}
+              </div>
+            ) : (
+              <p className="border border-line bg-white px-4 py-3 text-center text-[0.7rem] font-medium uppercase tracking-[0.16em] text-muted">
+                Photo non disponible
+              </p>
+            )}
+            <p className="mt-6 text-xs font-semibold uppercase tracking-[0.14em] text-orange-ink">
+              <Link href={`/nos-marques/${product.brandId}`} className="hover:underline">
+                {product.brand}
+              </Link>
+            </p>
             {product.brandDetail ? <p className="mt-1 text-sm text-muted">{product.brandDetail}</p> : null}
             <h1 className="mt-3 break-words font-display text-3xl font-semibold leading-tight text-navy sm:text-4xl">
               {product.name}
@@ -61,14 +68,14 @@ export default async function ProductPage({ params }: ProductPageProps) {
             {product.detail ? <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">{product.detail}</p> : null}
             {product.referenceList.length > 0 ? (
               <div className="mt-6">
-                <h2 className="text-sm font-semibold uppercase tracking-[0.16em] text-navy">
+                <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-navy">
                   {product.referenceList.length > 1 ? "Références" : "Référence"}
                 </h2>
-                <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+                <ul className="mt-3 flex flex-wrap gap-2">
                   {product.referenceList.map((reference, index) => (
                     <li
                       key={`${reference}-${index}`}
-                      className="break-words rounded-xl border border-line bg-white px-4 py-3 text-sm text-ink"
+                      className="break-words border border-line bg-white px-3 py-1.5 text-sm text-ink"
                     >
                       {reference}
                     </li>

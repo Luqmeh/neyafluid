@@ -35,13 +35,51 @@ body {
 
 .page-shell {
   margin-inline: auto;
-  width: min(100% - 2.5rem, 72rem);
+  width: min(100% - 2rem, 76rem);
 }
 
-@media (min-width: 640px) {
+@media (min-width: 768px) {
   .page-shell {
-    width: min(100% - 4rem, 72rem);
+    width: min(100% - 3rem, 76rem);
   }
+}
+
+@media (min-width: 1024px) {
+  .page-shell {
+    width: min(100% - 4rem, 76rem);
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  padding: 0.8rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.btn-orange {
+  background: var(--color-orange);
+  color: var(--color-navy);
+}
+
+.btn-orange:hover {
+  background: #cc8a3d;
+}
+
+.btn-line {
+  border: 1px solid var(--color-navy);
+  color: var(--color-navy);
+  background: transparent;
+}
+
+.btn-line:hover {
+  background: var(--color-paper);
 }
 
 @keyframes rise {
