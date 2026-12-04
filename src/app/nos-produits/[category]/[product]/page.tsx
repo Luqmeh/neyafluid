@@ -42,55 +42,52 @@ export default async function ProductPage({ params }: ProductPageProps) {
             {product.categoryName}
           </Link>
         </nav>
-        <div className="mt-8 grid items-start gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
+        <Reveal className="mt-10">
+          <p className="text-sm text-muted">
+            <Link href={`/nos-marques/${product.brandId}`} className="hover:underline">
+              {product.brand}
+            </Link>
+            {product.brandDetail ? <span> · {product.brandDetail}</span> : null}
+          </p>
+          <h1 className="mt-3 max-w-4xl break-words font-display text-5xl font-medium leading-[1.02] text-ink sm:text-6xl">
+            {product.name}
+          </h1>
+          {product.detail ? <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">{product.detail}</p> : null}
+          {!product.detail && product.referenceList.length === 0 ? (
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">
+              Les caractéristiques de cet article se demandent avec le devis.
+            </p>
+          ) : null}
+        </Reveal>
+        <div className="mt-10 grid items-start gap-10 lg:grid-cols-2">
           <Reveal>
-          <article>
             {product.image ? (
-              <div className="bg-white px-6 py-8">
-                <ImageReveal className="flex min-h-80 items-center justify-center overflow-hidden">
-                  <SeriesPhoto image={product.image} width={420} />
-                </ImageReveal>
+              <figure>
+                <div className="photo-frame px-6 py-10">
+                  <ImageReveal className="flex min-h-80 items-center justify-center overflow-hidden">
+                    <SeriesPhoto image={product.image} width={640} />
+                  </ImageReveal>
+                </div>
                 {product.image.series ? <p className="mt-4 text-xs leading-relaxed text-muted">{seriesDisclaimer}</p> : null}
                 {product.image.credit ? <p className="mt-1 text-xs text-muted">Source : {product.image.credit}</p> : null}
-              </div>
+              </figure>
             ) : (
-              <p className="border border-line bg-white px-4 py-3 text-center text-[0.7rem] font-medium uppercase tracking-[0.16em] text-muted">
+              <p className="bg-cream px-6 py-16 text-center font-display text-2xl font-medium text-muted">
                 Photo non disponible
               </p>
             )}
-            <p className="mt-6 text-xs font-semibold uppercase tracking-[0.14em] text-orange-ink">
-              <Link href={`/nos-marques/${product.brandId}`} className="hover:underline">
-                {product.brand}
-              </Link>
-            </p>
-            {product.brandDetail ? <p className="mt-1 text-sm text-muted">{product.brandDetail}</p> : null}
-            <h1 className="mt-3 break-words font-display text-4xl font-semibold leading-[0.95] text-navy sm:text-6xl">
-              {product.name}
-            </h1>
-            {product.detail ? <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">{product.detail}</p> : null}
             {product.referenceList.length > 0 ? (
               <div className="mt-6">
-                <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-navy">
-                  {product.referenceList.length > 1 ? "Références" : "Référence"}
-                </h2>
+                <h2 className="text-sm text-muted">{product.referenceList.length > 1 ? "Références" : "Référence"}</h2>
                 <ul className="mt-3 flex flex-wrap gap-2">
                   {product.referenceList.map((reference, index) => (
-                    <li
-                      key={`${reference}-${index}`}
-                      className="break-words border border-line bg-white px-3 py-1.5 text-sm text-ink"
-                    >
+                    <li key={`${reference}-${index}`} className="break-words border border-line px-3 py-1.5 text-sm text-ink">
                       {reference}
                     </li>
                   ))}
                 </ul>
               </div>
             ) : null}
-            {!product.detail && product.referenceList.length === 0 ? (
-              <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">
-                Les caractéristiques de cet article se demandent avec le devis.
-              </p>
-            ) : null}
-          </article>
           </Reveal>
           <Reveal delay={0.08}>
             <QuotationForm productName={product.name} heading="Demander un devis" />

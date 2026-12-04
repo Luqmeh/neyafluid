@@ -20,7 +20,7 @@ export default function NotFound() {
         />
         <Reveal>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <Link href="/" className="btn btn-orange">
+          <Link href="/" className="btn btn-solid">
             Retour à l&apos;accueil
           </Link>
           <Link href="/solutions" className="btn btn-line">

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Manrope, Outfit } from "next/font/google";
+import { Cormorant_Garamond, Manrope } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { MotionRoot } from "@/components/motion/MotionRoot";
@@ -12,8 +12,9 @@ const body = Manrope({
   display: "swap",
 });
 
-const display = Outfit({
+const display = Cormorant_Garamond({
   subsets: ["latin"],
+  weight: ["400", "500", "600"],
   variable: "--font-display",
   display: "swap",
 });
@@ -58,7 +59,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         </a>
         <MotionRoot>
           <Header />
-          <main id="contenu">{children}</main>
+          <main id="contenu" className="overflow-x-clip">{children}</main>
           <Footer />
         </MotionRoot>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />

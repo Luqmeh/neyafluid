@@ -1,26 +1,50 @@
-# Refonte visuelle 2.0 — décembre 2026
+# Refonte éditoriale — décembre 2026
 
-La présentation a été reconstruite. Les URL, les 76 articles, les photographies vérifiées, les légendes, WhatsApp, le français et le référencement sont inchangés. Rien n'a été commité ni déployé.
+La présentation a été reconstruite à partir d'une page blanche, dans l'esprit de Casa Momo : ivoire, crème, encre, beaucoup d'air, photographie et typographie. Le contenu, les URL, les 76 articles, les photos vérifiées et le devis WhatsApp sont inchangés. Rien n'a été commité ni déployé.
+
+## Système visuel
+
+Fond ivoire `#f6f1ea`, surfaces crème `#efe6da`, texte `#221e1a`, filets `#e4dbd0`. Le bleu et l'orange de l'identité ne remplissent plus les sections. Le logo officiel reste sur fond clair, dans ses couleurs d'origine. Les titres sont en Cormorant Garamond, le texte en Manrope. Les boutons sont encre ou filet. Les photos sont sur fond crème, avec un léger agrandissement au survol.
 
 ## Accueil
 
-Héros plein écran marine, sous l'en-tête clair qui porte le logo. Typographie NEYA / FLUID très grande, filets techniques, trait orange, photographie Ünmak masquée, légende de série visible. Les quatre secteurs sont des panneaux distincts : photo Ünmak, photo exacte Baico CPD 25-60-180, tubes Niron, et pour la salle de bain une composition graphique explicitement non photographique. Un sélecteur fait défiler quatre articles en image. Le mur de marques n'affiche que les logos NeyaFluid, Ünmak et Ferco.
+1. Héros : « Industriel & Bâtiment », introduction, catalogue, devis, chaudière Ünmak avec légende de série.
+2. Quatre secteurs. Chauffage, pompage et réseaux ont une photo vérifiée. La salle de bain indique qu'aucune photographie n'est publiée.
+3. Quatre articles en grand : Kodsan double serpentin, Drafex, pressomat Imera, Ferco Spider. Fiche et devis WhatsApp.
+4. Présentation de NeyaFluid à Casablanca, avec le vase Imera et sa légende.
+5. Démarche 01, 02, 03 : sélection, consultation par métier, devis. Sans garantie inventée.
+6. Galerie de cinq autres visuels vérifiés, chacun une seule fois, avec légende de série et source lorsqu'elle existe.
+7. Marques dont le logo est réel : NeyaFluid, Ünmak, Ferco.
+8. Demande de devis, téléphone, WhatsApp, formulaire inchangé.
+9. Pied de page court : logo, navigation, quatre secteurs, adresse de Bernoussi, téléphone, WhatsApp.
 
-## Reste du site
+## Pages
 
-Solutions reprend les mêmes panneaux. Catalogue, fiches, marques, à propos et contact utilisent la même typographie éditoriale, le fond chaud et les blocs marine. Les cartes produit sont plus hautes. Le formulaire prépare toujours WhatsApp et n'envoie rien.
+Solutions, catalogue, familles, fiches, marques, à propos, contact et page 404 partagent la même composition. Le catalogue garde les 76 articles, la recherche, les filtres famille et marque. Les fiches montrent la photo en grand, le fabricant, le nom, la légende de série seulement si la photo est de série, la source si elle existe, et le devis. Aucun prix. Les marques sans logo restent typographiques.
+
+## Composants
+
+En-tête, menu mobile, pied de page, cartes produit, explorateur du catalogue, formulaire, introductions de page, photos éditoriales et mur de marques. Les anciens blocs marine, le mot scindé, le trait orange et le défilement automatique ont été retirés.
 
 ## Mouvement
 
-`motion` 15.0.1. Entrées décalées, défilement léger de la photo au-dessus de 1024 px, trait qui se trace, changement d'article par translation, survols de cartes. Sous `prefers-reduced-motion`, les transformations et le trait animé s'arrêtent, le sélecteur ne défile plus seul, et l'opacité n'est pas animée.
+`motion` 15.0.1, déjà présent. Entrées courtes en translation, menu, survol d'image à 1,03. Pas de parallaxe, pas de boucle. `MotionConfig` suit `prefers-reduced-motion` : les translations sont alors immédiates, et les transitions CSS s'arrêtent.
 
-## Validation
+## Dépendances
+
+Aucune dépendance ajoutée. Next.js, TypeScript, Tailwind et `motion` restent ceux du projet.
+
+## Vérification
 
 - TypeScript, ESLint et build de production : réussis, 108 pages.
-- Chromium : légende de série, mention graphique, avancement des articles, menu mobile, aucun défilement horizontal à 390 px, titre immobile si le mouvement est réduit.
-- Firefox aux largeurs 390, 768, 1024 et 1440 pour l'accueil, et aux largeurs utiles pour solutions, catalogue, fiches, marques et contact.
-- La fiche exacte Baico n'a pas la légende de série. Elle indique « Source : Baico ».
+- Chromium à 390, 768, 1024 et 1440 : pas de défilement horizontal.
+- Menu mobile : ouverture, Échap, navigation, fermeture.
+- Recherche : « baico » 19, famille circulateurs 11, effacement 76, état vide.
+- Fiche exacte Baico CPD 25-60-180 : pas de légende de série, « Source : Baico ».
+- Fiche Ünmak : « Visuel de série, sans modèle lisible sur la photo. »
+- Formulaire vide : erreurs. Formulaire complet : lien `https://wa.me/212661641260`.
+- Titre de l'accueil visible immédiatement si le mouvement est réduit.
 
 ## Limites
 
-56 articles restent sans photographie. La recherche n'est pas dans l'URL. En local, l'adresse canonique retombe sur `http://localhost:3000`.
+56 articles restent sans photographie. La salle de bain n'a pas d'image publiée. La recherche n'est pas dans l'URL. En local, l'adresse canonique retombe sur `http://localhost:3000`.

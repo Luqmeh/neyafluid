@@ -67,7 +67,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                   href={`/nos-produits/${item.id}`}
                   aria-current={item.id === category.id ? "page" : undefined}
                   className={`inline-flex border-b px-1 py-2 text-sm ${
-                    item.id === category.id ? "border-orange text-navy" : "border-transparent text-muted"
+                    item.id === category.id ? "border-ink text-ink" : "border-transparent text-muted"
                   }`}
                 >
                   {item.name}
@@ -77,7 +77,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
           </ul>
         ) : null}
         <Reveal>
-          <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
             {products.map((product) => (
               <li key={product.id}>
                 <ProductCard product={product} />

@@ -21,18 +21,18 @@ export function PageIntro({
     show: { transition: { staggerChildren: 0.08, delayChildren: 0.04 } },
   };
   const item = {
-    hidden: { y: 20 },
-    show: { y: 0, transition: { duration: 0.65, ease } },
+    hidden: { y: 14 },
+    show: { y: 0, transition: { duration: 0.55, ease } },
   };
 
   return (
     <motion.header variants={parent} initial="hidden" animate="show">
-      <motion.p variants={item} className="text-xs font-semibold uppercase tracking-[0.22em] text-orange-ink">
+      <motion.p variants={item} className="text-sm tracking-[0.16em] text-muted uppercase">
         {eyebrow}
       </motion.p>
       <motion.h1
         variants={item}
-        className="mt-3 max-w-4xl break-words font-display text-5xl font-semibold leading-[0.92] tracking-tight text-navy sm:text-7xl"
+        className="mt-4 max-w-4xl break-words font-display text-5xl font-medium leading-[1.02] text-ink sm:text-7xl"
       >
         {title}
       </motion.h1>

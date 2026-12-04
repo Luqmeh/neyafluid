@@ -64,10 +64,10 @@ export function CatalogueExplorer({
   return (
     <div>
       <form
-        className="grid gap-4 border-y border-navy/20 bg-white/70 p-4 sm:p-5 md:grid-cols-3"
+        className="grid gap-6 md:grid-cols-3"
         onSubmit={(event) => event.preventDefault()}
       >
-        <label className="block text-xs font-semibold uppercase tracking-[0.14em] text-navy">
+        <label className="block text-sm text-muted">
           Recherche
           <input
             type="search"
@@ -80,7 +80,7 @@ export function CatalogueExplorer({
             className="mt-2 w-full border border-line bg-white px-3 py-3 text-sm font-normal normal-case tracking-normal text-ink outline-none focus-visible:border-navy"
           />
         </label>
-        <label className="block text-xs font-semibold uppercase tracking-[0.14em] text-navy">
+        <label className="block text-sm text-muted">
           Famille
           <select
             value={categoryId}
@@ -98,7 +98,7 @@ export function CatalogueExplorer({
             ))}
           </select>
         </label>
-        <label className="block text-xs font-semibold uppercase tracking-[0.14em] text-navy">
+        <label className="block text-sm text-muted">
           Marque
           <select
             value={brandId}
@@ -150,7 +150,7 @@ export function CatalogueExplorer({
             Aucun article ne correspond à cette recherche.
           </p>
         ) : (
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
             {visible.map((product) => (
               <li key={product.id}>
                 <ProductCard product={product} showCategory />

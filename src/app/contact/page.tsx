@@ -21,15 +21,15 @@ export default function ContactPage() {
         />
         <div className="mt-12 grid items-start gap-8 lg:grid-cols-[minmax(0,0.72fr)_minmax(0,1.28fr)]">
           <Reveal>
-          <aside className="panel-navy bg-[#071422] p-6 text-white sm:p-8">
-            <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-orange">Coordonnées</h2>
-            <ul className="mt-6 space-y-6 text-sm text-white">
+          <aside className="p-1">
+            <h2 className="font-display text-3xl font-medium">Coordonnées</h2>
+            <ul className="mt-6 space-y-6 text-sm text-ink">
               <li>
-                <a href={`tel:${site.phoneTel}`} className="inline-flex items-start gap-3 hover:text-orange">
+                <a href={`tel:${site.phoneTel}`} className="inline-flex items-start gap-3 hover:underline">
                   <Phone aria-hidden="true" size={18} className="mt-0.5 shrink-0" />
                   <span>
-                    <span className="block text-xs font-semibold uppercase tracking-[0.14em] text-white/55">Téléphone</span>
-                    <span className="mt-1 block break-words font-display text-3xl font-semibold text-white">
+                    <span className="block text-sm text-muted">Téléphone</span>
+                    <span className="mt-1 block break-words font-display text-3xl font-medium">
                       {site.phoneDisplay}
                     </span>
                   </span>
@@ -40,11 +40,11 @@ export default function ContactPage() {
                   href={site.whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-start gap-3 hover:text-orange"
+                  className="inline-flex items-start gap-3 hover:underline"
                 >
                   <MessageCircle aria-hidden="true" size={18} className="mt-0.5 shrink-0" />
                   <span>
-                    <span className="block text-xs font-semibold uppercase tracking-[0.14em] text-white/55">WhatsApp</span>
+                    <span className="block text-sm text-muted">WhatsApp</span>
                     <span className="mt-1 block font-semibold">
                       Écrire sur WhatsApp
                       <span className="sr-only">, nouvel onglet</span>
@@ -55,7 +55,7 @@ export default function ContactPage() {
               <li className="flex items-start gap-3">
                 <MapPin aria-hidden="true" size={18} className="mt-0.5 shrink-0" />
                 <address className="not-italic">
-                  <span className="block text-xs font-semibold uppercase tracking-[0.14em] text-white/55">Adresse</span>
+                  <span className="block text-sm text-muted">Adresse</span>
                   <span className="mt-1 block leading-relaxed">
                     {site.addressLines.map((line) => (
                       <span key={line} className="block">

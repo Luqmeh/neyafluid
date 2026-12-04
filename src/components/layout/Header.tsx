@@ -46,26 +46,25 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
-      <div className="page-shell flex h-20 items-center gap-6">
+    <>
+    <header className="sticky top-0 z-40 bg-ivory/95 backdrop-blur">
+      <div className="page-shell flex h-20 items-center gap-8">
         <Link href="/" className="shrink-0" onClick={() => setOpen(false)}>
-          <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-11 w-auto sm:h-12" />
+          <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-10 w-auto sm:h-11" />
         </Link>
 
-        <nav className="ml-auto hidden items-center gap-5 lg:flex xl:gap-7" aria-label="Navigation principale">
+        <nav className="ml-auto hidden items-center gap-8 lg:flex" aria-label="Navigation principale">
           {navigation.map((item) => (
             <Link
               key={item.href}
               href={item.href}
               aria-current={active(item.href, path) ? "page" : undefined}
-              className={`nav-link whitespace-nowrap text-sm font-medium ${
-                active(item.href, path) ? "text-navy" : "text-ink"
-              }`}
+              className="nav-link text-sm text-ink"
             >
               {item.label}
             </Link>
           ))}
-          <Link href="/contact" className="btn btn-orange whitespace-nowrap px-4 py-2.5">
+          <Link href="/contact" className="text-sm text-ink underline decoration-ink/40 underline-offset-4">
             Demander un devis
           </Link>
         </nav>
@@ -73,53 +72,48 @@ export function Header() {
         <button
           type="button"
           ref={buttonRef}
-          className="ml-auto inline-flex h-11 w-11 items-center justify-center border border-line text-navy lg:hidden"
+          className="ml-auto inline-flex h-11 items-center gap-2 text-sm text-ink lg:hidden"
           aria-expanded={open}
           aria-controls="navigation-mobile"
           onClick={() => setOpen((value) => !value)}
         >
-          <span className="sr-only">{open ? "Fermer le menu" : "Ouvrir le menu"}</span>
-          {open ? <X aria-hidden="true" size={20} /> : <Menu aria-hidden="true" size={20} />}
+          <span>{open ? "Fermer" : "Menu"}</span>
+          {open ? <X aria-hidden="true" size={18} /> : <Menu aria-hidden="true" size={18} />}
         </button>
       </div>
 
-      <AnimatePresence>
-        {open ? (
-          <motion.nav
-            id="navigation-mobile"
-            ref={panelRef}
-            initial={{ y: -8 }}
-            animate={{ y: 0 }}
-            exit={{ y: -6 }}
-            transition={{ duration: 0.32, ease }}
-            className="max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-line bg-white lg:hidden"
-            aria-label="Navigation mobile"
-          >
-            <div className="page-shell flex flex-col py-3">
-              {navigation.map((item, index) => (
-                <motion.div
-                  key={item.href}
-                  initial={{ x: -8 }}
-                  animate={{ x: 0 }}
-                  transition={{ duration: 0.3, delay: 0.04 * index, ease }}
-                >
-                  <Link
-                    href={item.href}
-                    aria-current={active(item.href, path) ? "page" : undefined}
-                    className="block border-b border-line py-3 text-base font-medium text-ink"
-                    onClick={() => setOpen(false)}
-                  >
-                    {item.label}
-                  </Link>
-                </motion.div>
-              ))}
-              <Link href="/contact" className="btn btn-orange mt-4" onClick={() => setOpen(false)}>
-                Demander un devis
-              </Link>
-            </div>
-          </motion.nav>
-        ) : null}
-      </AnimatePresence>
     </header>
+    <AnimatePresence>
+      {open ? (
+        <motion.nav
+          id="navigation-mobile"
+          ref={panelRef}
+          initial={{ y: 8 }}
+          animate={{ y: 0 }}
+          exit={{ y: 8 }}
+          transition={{ duration: 0.28, ease }}
+          className="fixed inset-x-0 top-20 bottom-0 z-30 overflow-y-auto bg-ivory lg:hidden"
+          aria-label="Navigation mobile"
+        >
+          <div className="page-shell flex flex-col gap-2 py-10">
+            {navigation.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                aria-current={active(item.href, path) ? "page" : undefined}
+                className="border-b border-line py-3 font-display text-4xl font-medium text-ink"
+                onClick={() => setOpen(false)}
+              >
+                {item.label}
+              </Link>
+            ))}
+            <Link href="/contact" className="mt-6 text-base underline underline-offset-4" onClick={() => setOpen(false)}>
+              Demander un devis
+            </Link>
+          </div>
+        </motion.nav>
+      ) : null}
+    </AnimatePresence>
+    </>
   );
 }

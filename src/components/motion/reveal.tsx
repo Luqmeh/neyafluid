@@ -17,10 +17,10 @@ export function Reveal({
   return (
     <motion.div
       className={className}
-      initial={{ y: 22 }}
+      initial={{ y: 12 }}
       whileInView={{ y: 0 }}
       viewport={{ once: true, margin: "0px 0px -8% 0px" }}
-      transition={{ duration: 0.7, delay, ease }}
+      transition={{ duration: 0.55, delay, ease }}
     >
       {children}
     </motion.div>
@@ -28,8 +28,8 @@ export function Reveal({
 }
 
 const item = {
-  hidden: { y: 18 },
-  show: { y: 0, transition: { duration: 0.6, ease } },
+  hidden: { y: 12 },
+  show: { y: 0, transition: { duration: 0.5, ease } },
 };
 
 export function Stagger({ children, className }: { children: ReactNode; className?: string }) {
@@ -66,10 +66,10 @@ export function ImageReveal({ children, className }: { children: ReactNode; clas
   return (
     <motion.div
       className={className}
-      initial={{ scale: 1.04 }}
-      whileInView={{ scale: 1 }}
+      initial={{ y: 10 }}
+      whileInView={{ y: 0 }}
       viewport={{ once: true, margin: "0px 0px -6% 0px" }}
-      transition={{ duration: 0.85, ease }}
+      transition={{ duration: 0.6, ease }}
     >
       {children}
     </motion.div>

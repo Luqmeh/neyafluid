@@ -38,7 +38,7 @@ export default function AboutPage() {
           <ul className="mt-8 divide-y divide-line border-y border-line">
             {points.map((point) => (
               <li key={point.title} className="grid gap-2 py-5 sm:grid-cols-[12rem_1fr] sm:gap-8">
-                <h2 className="font-display text-base font-semibold text-navy">{point.title}</h2>
+                <h2 className="font-display text-2xl font-medium">{point.title}</h2>
                 <p className="text-sm leading-relaxed text-muted">{point.text}</p>
               </li>
             ))}
@@ -53,7 +53,7 @@ export default function AboutPage() {
               {site.phoneDisplay}
             </a>
           </address>
-          <Link href="/contact" className="btn btn-orange mt-8">
+          <Link href="/contact" className="mt-8 inline-flex text-sm underline underline-offset-4">
             Demander un devis
           </Link>
         </Reveal>

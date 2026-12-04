@@ -111,8 +111,8 @@ export function QuotationForm({ productName, heading }: { productName?: string; 
   }
 
   return (
-    <form ref={formRef} onSubmit={onSubmit} noValidate className="border border-line bg-white p-6 sm:p-8">
-      <h2 className="font-display text-2xl font-semibold text-navy">{heading}</h2>
+    <form ref={formRef} onSubmit={onSubmit} noValidate className="bg-cream p-6 sm:p-8">
+      <h2 className="font-display text-3xl font-medium text-ink">{heading}</h2>
       <p className="mt-3 text-sm leading-relaxed text-muted">
         Le formulaire n&apos;envoie rien. Il prépare le texte dans WhatsApp, et vous l&apos;envoyez vous-même.
       </p>
@@ -189,7 +189,7 @@ export function QuotationForm({ productName, heading }: { productName?: string; 
       ) : null}
       <button
         type="submit"
-        className="btn btn-orange mt-6"
+        className="btn btn-solid mt-6"
       >
         Ouvrir dans WhatsApp
         <ArrowUpRight aria-hidden="true" size={16} />
