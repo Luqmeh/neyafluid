@@ -1,28 +1,26 @@
-# Site animé — décembre 2026
+# Refonte visuelle 2.0 — décembre 2026
 
-Refonte visuelle publiée sur la branche `main`. Les URL, les données, les 14 photographies, les légendes, le formulaire WhatsApp et les faits de l'entreprise sont inchangés. Pas de déploiement manuel ni de changement DNS.
+La présentation a été reconstruite. Les URL, les 76 articles, les photographies vérifiées, les légendes, WhatsApp, le français et le référencement sont inchangés. Rien n'a été commité ni déployé.
 
-## Réalisation
+## Accueil
 
-Une seule langue visuelle sur l'accueil, les solutions, le catalogue, les familles, les fiches, les marques, l'à-propos et le contact. Marine, blanc, gris, orange retenu. Le héros montre la photographie de série Ünmak avec sa légende. Le logo reste sur fond clair.
+Héros plein écran marine, sous l'en-tête clair qui porte le logo. Typographie NEYA / FLUID très grande, filets techniques, trait orange, photographie Ünmak masquée, légende de série visible. Les quatre secteurs sont des panneaux distincts : photo Ünmak, photo exacte Baico CPD 25-60-180, tubes Niron, et pour la salle de bain une composition graphique explicitement non photographique. Un sélecteur fait défiler quatre articles en image. Le mur de marques n'affiche que les logos NeyaFluid, Ünmak et Ferco.
 
-Dépendance ajoutée : `motion` 15.0.1. `MotionConfig` suit `prefers-reduced-motion`. Les déplacements utilisent des transformations, que Motion coupe dans ce mode. L'opacité n'est pas animée. Le fondu de fond, le défilement de la photo, le survol des cartes et les boutons sont en CSS, eux aussi coupés dans ce mode. Le catalogue ne baisse son opacité que si le mouvement est autorisé, sans remonter les cartes.
+## Reste du site
+
+Solutions reprend les mêmes panneaux. Catalogue, fiches, marques, à propos et contact utilisent la même typographie éditoriale, le fond chaud et les blocs marine. Les cartes produit sont plus hautes. Le formulaire prépare toujours WhatsApp et n'envoie rien.
+
+## Mouvement
+
+`motion` 15.0.1. Entrées décalées, défilement léger de la photo au-dessus de 1024 px, trait qui se trace, changement d'article par translation, survols de cartes. Sous `prefers-reduced-motion`, les transformations et le trait animé s'arrêtent, le sélecteur ne défile plus seul, et l'opacité n'est pas animée.
 
 ## Validation
 
-- `npm run typecheck`, `npm run lint` et `npm run build` : réussis. 108 pages statiques.
-- Chromium headless, après le build : recherche « baico » (19), recherche vide, effacement, famille circulateurs (11), marque combinée, recherche mobile « kodsan » (4, 538 ms).
-- Menu mobile : ouverture, Échap, navigation vers le catalogue, fermeture.
-- Formulaire : erreurs si vide ; message WhatsApp `https://wa.me/212661641260` avec le texte saisi. Le formulaire n'envoie rien.
-- Fiche Ünmak : image de série et légende. Fiche Baico CPD 25-60-180 : photo exacte, source Baico, sans légende de série. Fiche Drenex : « Photo non disponible ».
-- Ces URL répondent 200, ainsi que `/sitemap.xml` (101 adresses) et `/robots.txt`.
-- Mouvement réduit : titre opaque, transformation nulle, menu immédiatement visible, fond du héros immobile.
-- Catalogue mobile chargé en 901 ms. Défilement de l'accueil en 511 ms.
-
-## Hors du commit
-
-Documents confidentiels, archives, PDF commerciaux, classeur de validation, e-mails non publiés, `.env`, `node_modules` et `.next` restent ignorés.
+- TypeScript, ESLint et build de production : réussis, 108 pages.
+- Chromium : légende de série, mention graphique, avancement des articles, menu mobile, aucun défilement horizontal à 390 px, titre immobile si le mouvement est réduit.
+- Firefox aux largeurs 390, 768, 1024 et 1440 pour l'accueil, et aux largeurs utiles pour solutions, catalogue, fiches, marques et contact.
+- La fiche exacte Baico n'a pas la légende de série. Elle indique « Source : Baico ».
 
 ## Limites
 
-56 articles n'ont toujours pas de photographie. La recherche n'est pas dans l'URL. En local, l'URL canonique retombe sur `http://localhost:3000` tant que `NEXT_PUBLIC_SITE_URL` n'est pas défini.
+56 articles restent sans photographie. La recherche n'est pas dans l'URL. En local, l'adresse canonique retombe sur `http://localhost:3000`.

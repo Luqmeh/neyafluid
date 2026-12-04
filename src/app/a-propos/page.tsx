@@ -27,7 +27,7 @@ const points = [
 
 export default function AboutPage() {
   return (
-    <section className="bg-white py-16 sm:py-20">
+    <section className="bg-paper py-16 sm:py-24">
       <div className="page-shell grid gap-12 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
         <PageIntro eyebrow="À propos" title="NeyaFluid, fournisseur d'équipements" />
         <Reveal>

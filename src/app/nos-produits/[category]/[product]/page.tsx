@@ -47,7 +47,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
           <article>
             {product.image ? (
               <div className="bg-white px-6 py-8">
-                <ImageReveal className="flex min-h-48 items-center justify-center overflow-hidden">
+                <ImageReveal className="flex min-h-80 items-center justify-center overflow-hidden">
                   <SeriesPhoto image={product.image} width={420} />
                 </ImageReveal>
                 {product.image.series ? <p className="mt-4 text-xs leading-relaxed text-muted">{seriesDisclaimer}</p> : null}
@@ -64,7 +64,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
               </Link>
             </p>
             {product.brandDetail ? <p className="mt-1 text-sm text-muted">{product.brandDetail}</p> : null}
-            <h1 className="mt-3 break-words font-display text-3xl font-semibold leading-tight text-navy sm:text-4xl">
+            <h1 className="mt-3 break-words font-display text-4xl font-semibold leading-[0.95] text-navy sm:text-6xl">
               {product.name}
             </h1>
             {product.detail ? <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">{product.detail}</p> : null}

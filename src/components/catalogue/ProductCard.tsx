@@ -8,10 +8,10 @@ export function ProductCard({ product, showCategory = false }: { product: Catalo
   const href = `/nos-produits/${product.categoryId}/${product.slug}`;
 
   return (
-    <article className="product-card flex h-full flex-col border border-line bg-white">
+    <article className="product-card flex h-full flex-col border-t border-navy/15 bg-white">
       <Link href={href} aria-label={`Voir la fiche ${product.name}`} className="product-media block bg-paper">
         {product.image ? (
-          <span className="flex h-36 items-center justify-center px-5">
+          <span className="flex h-52 items-center justify-center px-5">
             <SeriesPhoto image={product.image} width={200} />
           </span>
         ) : (
@@ -27,7 +27,7 @@ export function ProductCard({ product, showCategory = false }: { product: Catalo
           </Link>
           {showCategory ? <span className="font-normal text-muted"> · {product.categoryName}</span> : null}
         </p>
-        <h2 className="mt-2 break-words font-display text-lg font-semibold leading-snug text-navy">
+        <h2 className="mt-2 break-words font-display text-2xl font-semibold leading-snug text-navy">
           <Link href={href} className="hover:underline">
             {product.name}
           </Link>

@@ -44,7 +44,7 @@ export default async function BrandPage({ params }: BrandPageProps) {
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <BrandMark brand={brand} height={40} />
-            <h1 className="mt-3 font-display text-4xl font-semibold tracking-tight text-navy sm:text-5xl">{brand.name}</h1>
+            <h1 className="mt-3 font-display text-5xl font-semibold leading-[0.92] tracking-tight text-navy sm:text-7xl">{brand.name}</h1>
             {brand.detail ? <p className="mt-3 text-base text-muted">{brand.detail}</p> : null}
           </div>
           <p className="text-sm text-ink">{articleLabel(products.length)}</p>

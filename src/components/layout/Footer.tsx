@@ -10,8 +10,12 @@ export function Footer() {
   const sectors = getSectors();
 
   return (
-    <footer className="border-t border-line bg-paper">
-      <div className="page-shell grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-4">
+    <footer className="border-t border-navy/15 bg-[#f7f4ee]">
+      <div className="page-shell pt-14">
+        <p className="font-display text-5xl font-semibold leading-none tracking-[-0.04em] text-navy sm:text-7xl">NEYAFLUID</p>
+        <p className="mt-3 max-w-md text-sm text-muted">{site.tagline}. Devis sur demande, sans vente en ligne.</p>
+      </div>
+      <div className="page-shell grid gap-12 py-12 md:grid-cols-2 lg:grid-cols-4">
         <div className="space-y-4">
           <Logo alt="" height={44} />
           <p className="max-w-xs text-sm leading-relaxed text-muted">

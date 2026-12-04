@@ -6,7 +6,7 @@
   --color-ink: #1b2836;
   --color-muted: #5c6b7a;
   --color-line: #e3e8ee;
-  --color-paper: #f4f7f8;
+  --color-paper: #f3f0ea;
   --color-orange: #c47d32;
   --color-orange-ink: #9a6324;
   --color-mark: #2483ba;
@@ -27,7 +27,7 @@ html {
 }
 
 body {
-  background: #fff;
+  background: var(--color-paper);
   color: var(--color-ink);
   font-family: var(--font-sans);
   overflow-x: clip;
@@ -86,7 +86,38 @@ body {
 }
 
 .btn-line:hover {
-  background: var(--color-paper);
+  background: #fff;
+}
+
+.btn-ghost {
+  border: 1px solid rgb(255 255 255 / 72%);
+  color: #fff;
+  background: transparent;
+}
+
+.btn-ghost:hover {
+  background: rgb(255 255 255 / 10%);
+}
+
+.hero-stage :focus-visible,
+.panel-navy :focus-visible {
+  outline-color: #fff;
+}
+
+.draw-line {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 2.2s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards;
+}
+
+.hero-frame {
+  animation: hero-drift linear both;
+  animation-timeline: view();
+  animation-range: cover 0% cover 40%;
+}
+
+.photo-mask {
+  clip-path: polygon(12% 0, 100% 0, 100% 86%, 0 100%, 0 14%);
 }
 
 .nav-link {
@@ -122,10 +153,10 @@ body {
   animation: wash 18s ease-in-out infinite alternate;
 }
 
-.hero-photo {
-  animation: hero-drift linear both;
-  animation-timeline: view();
-  animation-range: cover 0% cover 35%;
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
 }
 
 .product-card {
@@ -190,8 +221,7 @@ body {
   }
 
   .product-card:hover {
-    transform: translateY(-6px);
-    border-color: var(--color-navy);
+    transform: translateY(-4px);
   }
 
   .product-card:hover .product-media img {
@@ -205,14 +235,21 @@ body {
 }
 
 @media (max-width: 1023px) {
+  .hero-frame,
   .hero-photo {
     animation: none;
+  }
+
+  .photo-mask {
+    clip-path: none;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .hero-wash,
   .hero-photo,
+  .hero-frame,
+  .draw-line,
   .load-bar,
   .nav-link::after,
   .product-media img,
@@ -227,6 +264,10 @@ body {
   .load-bar {
     width: 100%;
     transform: none;
+  }
+
+  .draw-line {
+    stroke-dashoffset: 0;
   }
 }
 

@@ -32,7 +32,7 @@ export function PageIntro({
       </motion.p>
       <motion.h1
         variants={item}
-        className="mt-3 max-w-3xl break-words font-display text-4xl font-semibold tracking-tight text-navy sm:text-5xl"
+        className="mt-3 max-w-4xl break-words font-display text-5xl font-semibold leading-[0.92] tracking-tight text-navy sm:text-7xl"
       >
         {title}
       </motion.h1>

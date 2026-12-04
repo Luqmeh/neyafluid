@@ -16,7 +16,7 @@ export default function CataloguePage() {
   const brands = getBrands().map((brand) => ({ id: brand.id, name: brand.name }));
 
   return (
-    <section className="bg-paper py-16 sm:py-20">
+    <section className="bg-paper py-16 sm:py-24">
       <div className="page-shell">
         <PageIntro
           eyebrow="Catalogue"

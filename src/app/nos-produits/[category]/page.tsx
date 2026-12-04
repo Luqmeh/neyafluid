@@ -66,8 +66,8 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                 <Link
                   href={`/nos-produits/${item.id}`}
                   aria-current={item.id === category.id ? "page" : undefined}
-                  className={`inline-flex border px-3 py-1.5 text-sm ${
-                    item.id === category.id ? "border-navy bg-navy text-white" : "border-line bg-white text-navy"
+                  className={`inline-flex border-b px-1 py-2 text-sm ${
+                    item.id === category.id ? "border-orange text-navy" : "border-transparent text-muted"
                   }`}
                 >
                   {item.name}

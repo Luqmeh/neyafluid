@@ -64,7 +64,7 @@ export function CatalogueExplorer({
   return (
     <div>
       <form
-        className="grid gap-4 border border-line bg-white p-4 sm:p-5 md:grid-cols-3"
+        className="grid gap-4 border-y border-navy/20 bg-white/70 p-4 sm:p-5 md:grid-cols-3"
         onSubmit={(event) => event.preventDefault()}
       >
         <label className="block text-xs font-semibold uppercase tracking-[0.14em] text-navy">
