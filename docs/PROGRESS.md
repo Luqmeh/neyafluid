@@ -34,9 +34,13 @@ En-tête, menu mobile, pied de page, cartes produit, explorateur du catalogue, f
 
 Aucune dépendance ajoutée. Next.js, TypeScript, Tailwind et `motion` restent ceux du projet.
 
+## Publication
+
+Commit `282a01ad1c0bbe639e562a74d4331b6dfe483343` — « Rebuild NeyaFluid with editorial Casa Momo-inspired design ». Poussé sur `origin main` sans réécriture de l'historique. Pas de déploiement manuel ni de changement DNS.
+
 ## Vérification
 
-- TypeScript, ESLint et build de production : réussis, 108 pages.
+- TypeScript, ESLint et build de production : réussis, 108 pages, avant la publication.
 - Chromium à 390, 768, 1024 et 1440 : pas de défilement horizontal.
 - Menu mobile : ouverture, Échap, navigation, fermeture.
 - Recherche : « baico » 19, famille circulateurs 11, effacement 76, état vide.
