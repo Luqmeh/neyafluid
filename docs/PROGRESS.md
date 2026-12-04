@@ -18,6 +18,10 @@ Accueil avec recherche, quatre secteurs, articles en vue, fabricants, présentat
 
 76 articles, huit familles, URL existantes, légende de série exacte, crédit photo, formulaire WhatsApp `wa.me/212661641260`, SEO, canoniques, sitemap et robots. Aucun prix ajouté.
 
+## Publication
+
+Commit `d5ab9d2a509be92c386e404069722223503ddfff` — « Rebuild NeyaFluid B2B product catalogue ». Poussé sur `origin main` sans réécriture de l'historique. Pas de déploiement manuel ni de changement DNS.
+
 ## Vérification
 
 - TypeScript, ESLint et build : réussis, 108 pages.
