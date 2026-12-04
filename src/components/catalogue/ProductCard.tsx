@@ -8,8 +8,8 @@ export function ProductCard({ product, showCategory = false }: { product: Catalo
   const href = `/nos-produits/${product.categoryId}/${product.slug}`;
 
   return (
-    <article className="flex h-full flex-col border border-line bg-white">
-      <Link href={href} aria-label={`Voir la fiche ${product.name}`} className="block bg-paper">
+    <article className="product-card flex h-full flex-col border border-line bg-white">
+      <Link href={href} aria-label={`Voir la fiche ${product.name}`} className="product-media block bg-paper">
         {product.image ? (
           <span className="flex h-36 items-center justify-center px-5">
             <SeriesPhoto image={product.image} width={200} />

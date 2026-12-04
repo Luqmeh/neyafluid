@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SeriesPhoto, seriesDisclaimer } from "@/components/catalogue/SeriesPhoto";
+import { ImageReveal, Reveal } from "@/components/motion/reveal";
 import { QuotationForm } from "@/components/quote/QuotationForm";
 import { getProduct, getProductParams } from "@/lib/catalogue";
 import { pageMetadata } from "@/lib/site";
@@ -42,12 +43,13 @@ export default async function ProductPage({ params }: ProductPageProps) {
           </Link>
         </nav>
         <div className="mt-8 grid items-start gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
+          <Reveal>
           <article>
             {product.image ? (
               <div className="bg-white px-6 py-8">
-                <div className="flex min-h-48 items-center justify-center">
+                <ImageReveal className="flex min-h-48 items-center justify-center overflow-hidden">
                   <SeriesPhoto image={product.image} width={420} />
-                </div>
+                </ImageReveal>
                 {product.image.series ? <p className="mt-4 text-xs leading-relaxed text-muted">{seriesDisclaimer}</p> : null}
                 {product.image.credit ? <p className="mt-1 text-xs text-muted">Source : {product.image.credit}</p> : null}
               </div>
@@ -89,7 +91,10 @@ export default async function ProductPage({ params }: ProductPageProps) {
               </p>
             ) : null}
           </article>
-          <QuotationForm productName={product.name} heading="Demander un devis" />
+          </Reveal>
+          <Reveal delay={0.08}>
+            <QuotationForm productName={product.name} heading="Demander un devis" />
+          </Reveal>
         </div>
       </div>
     </section>

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageIntro } from "@/components/motion/PageIntro";
+import { Reveal } from "@/components/motion/reveal";
 
 export const metadata: Metadata = {
   title: "Page introuvable",
@@ -11,12 +13,12 @@ export default function NotFound() {
   return (
     <section className="bg-paper py-20 sm:py-24">
       <div className="page-shell">
-        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-orange-ink">Erreur 404</p>
-        <h1 className="mt-3 max-w-2xl font-display text-4xl font-semibold text-navy sm:text-5xl">Page introuvable</h1>
-        <p className="mt-4 max-w-xl text-base leading-relaxed text-muted">
-          Cette adresse ne correspond à aucune page. Revenez à l&apos;accueil ou ouvrez le catalogue pour demander un
-          devis.
-        </p>
+        <PageIntro
+          eyebrow="Erreur 404"
+          title="Page introuvable"
+          lede="Cette adresse ne correspond à aucune page. Revenez à l'accueil ou ouvrez le catalogue pour demander un devis."
+        />
+        <Reveal>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <Link href="/" className="btn btn-orange">
             Retour à l&apos;accueil
@@ -25,6 +27,7 @@ export default function NotFound() {
             Voir les solutions
           </Link>
         </div>
+        </Reveal>
       </div>
     </section>
   );

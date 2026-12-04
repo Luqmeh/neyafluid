@@ -1,6 +1,7 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { motion } from "motion/react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { CatalogueProduct } from "@/lib/catalogue";
 import { ProductCard } from "./ProductCard";
 
@@ -9,6 +10,8 @@ function articleLabel(count: number) {
 }
 
 type Option = { id: string; name: string };
+
+const ease = [0.22, 1, 0.36, 1] as const;
 
 function fold(value: string) {
   return value
@@ -29,6 +32,21 @@ export function CatalogueExplorer({
   const [query, setQuery] = useState("");
   const [categoryId, setCategoryId] = useState("tous");
   const [brandId, setBrandId] = useState("toutes");
+  const [tone, setTone] = useState<"show" | "dim">("show");
+  const timer = useRef<number | null>(null);
+
+  function soften() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    setTone("dim");
+    if (timer.current) window.clearTimeout(timer.current);
+    timer.current = window.setTimeout(() => setTone("show"), 80);
+  }
+
+  useEffect(() => {
+    return () => {
+      if (timer.current) window.clearTimeout(timer.current);
+    };
+  }, []);
 
   const visible = useMemo(() => {
     const needle = fold(query.trim());
@@ -54,7 +72,10 @@ export function CatalogueExplorer({
           <input
             type="search"
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => {
+              setQuery(event.target.value);
+              soften();
+            }}
             placeholder="Article, marque ou référence"
             className="mt-2 w-full border border-line bg-white px-3 py-3 text-sm font-normal normal-case tracking-normal text-ink outline-none focus-visible:border-navy"
           />
@@ -63,7 +84,10 @@ export function CatalogueExplorer({
           Famille
           <select
             value={categoryId}
-            onChange={(event) => setCategoryId(event.target.value)}
+            onChange={(event) => {
+              setCategoryId(event.target.value);
+              soften();
+            }}
             className="mt-2 w-full border border-line bg-white px-3 py-3 text-sm font-normal normal-case tracking-normal text-ink outline-none focus-visible:border-navy"
           >
             <option value="tous">Toutes les familles</option>
@@ -78,7 +102,10 @@ export function CatalogueExplorer({
           Marque
           <select
             value={brandId}
-            onChange={(event) => setBrandId(event.target.value)}
+            onChange={(event) => {
+              setBrandId(event.target.value);
+              soften();
+            }}
             className="mt-2 w-full border border-line bg-white px-3 py-3 text-sm font-normal normal-case tracking-normal text-ink outline-none focus-visible:border-navy"
           >
             <option value="toutes">Toutes les marques</option>
@@ -103,6 +130,7 @@ export function CatalogueExplorer({
               setQuery("");
               setCategoryId("tous");
               setBrandId("toutes");
+              soften();
             }}
           >
             Effacer les filtres
@@ -110,17 +138,27 @@ export function CatalogueExplorer({
         ) : null}
       </div>
 
-      {visible.length === 0 ? (
-        <p className="mt-10 border border-line bg-white px-5 py-8 text-sm text-muted">Aucun article ne correspond à cette recherche.</p>
-      ) : (
-        <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {visible.map((product) => (
-            <li key={product.id}>
-              <ProductCard product={product} showCategory />
-            </li>
-          ))}
-        </ul>
-      )}
+      <motion.div
+        className="mt-8"
+        initial={false}
+        animate={tone}
+        variants={{ dim: { opacity: 0.45 }, show: { opacity: 1 } }}
+        transition={{ duration: 0.28, ease }}
+      >
+        {visible.length === 0 ? (
+          <p className="border border-line bg-white px-5 py-8 text-sm text-muted">
+            Aucun article ne correspond à cette recherche.
+          </p>
+        ) : (
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {visible.map((product) => (
+              <li key={product.id}>
+                <ProductCard product={product} showCategory />
+              </li>
+            ))}
+          </ul>
+        )}
+      </motion.div>
     </div>
   );
 }

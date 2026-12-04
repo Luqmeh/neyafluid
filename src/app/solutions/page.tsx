@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
+import { PageIntro } from "@/components/motion/PageIntro";
 import { articleLabel } from "@/lib/catalogue";
 import { getSectors } from "@/lib/sectors";
 import { pageMetadata } from "@/lib/site";
@@ -16,17 +18,15 @@ export default function SolutionsPage() {
   return (
     <section className="bg-white py-16 sm:py-20">
       <div className="page-shell">
-        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-orange-ink">Solutions</p>
-        <h1 className="mt-3 max-w-3xl font-display text-4xl font-semibold tracking-tight text-navy sm:text-5xl">
-          Trouver le matériel par métier
-        </h1>
-        <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-          Les familles du catalogue sont rangées en quatre secteurs. Chaque article se consulte, puis se chiffre sur
-          demande.
-        </p>
-        <div className="mt-14 space-y-16">
+        <PageIntro
+          eyebrow="Solutions"
+          title="Trouver le matériel par métier"
+          lede="Les familles du catalogue sont rangées en quatre secteurs. Chaque article se consulte, puis se chiffre sur demande."
+        />
+        <Stagger className="mt-14 space-y-16">
           {sectors.map((sector, index) => (
-            <article key={sector.id} id={sector.id} className="scroll-mt-28 border-t border-navy pt-8">
+            <StaggerItem key={sector.id} id={sector.id} className="scroll-mt-28 border-t border-navy pt-8">
+            <article>
               <p className="font-display text-sm text-orange-ink">0{index + 1}</p>
               <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
                 <h2 className="font-display text-3xl font-semibold text-navy sm:text-4xl">{sector.name}</h2>
@@ -47,9 +47,11 @@ export default function SolutionsPage() {
                 ))}
               </ul>
             </article>
+            </StaggerItem>
           ))}
-        </div>
-        <div className="mt-16 flex flex-col gap-3 sm:flex-row">
+        </Stagger>
+        <Reveal className="mt-16">
+        <div className="flex flex-col gap-3 sm:flex-row">
           <Link href="/nos-produits" className="btn btn-orange">
             Ouvrir le catalogue
           </Link>
@@ -57,6 +59,7 @@ export default function SolutionsPage() {
             Demander un devis
           </Link>
         </div>
+        </Reveal>
       </div>
     </section>
   );

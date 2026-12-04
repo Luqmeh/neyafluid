@@ -1,42 +1,28 @@
-# Refonte du site
+# Site animé — décembre 2026
 
-Date : 2 décembre 2026. Travail local. Aucun commit, push ni déploiement.
+Refonte visuelle publiée sur la branche `main`. Les URL, les données, les 14 photographies, les légendes, le formulaire WhatsApp et les faits de l'entreprise sont inchangés. Pas de déploiement manuel ni de changement DNS.
 
-## Pages
+## Réalisation
 
-Le site reprend une navigation par secteurs, un catalogue filtrable, un annuaire de marques et un parcours de devis. Les adresses produit existantes sont inchangées.
+Une seule langue visuelle sur l'accueil, les solutions, le catalogue, les familles, les fiches, les marques, l'à-propos et le contact. Marine, blanc, gris, orange retenu. Le héros montre la photographie de série Ünmak avec sa légende. Le logo reste sur fond clair.
 
-- `/` — accueil : titre NEYAFLUID — Industriel & Bâtiment, secteurs, huit familles, photographies vérifiées, marques, présentation, formulaire de devis.
-- `/solutions` — quatre secteurs réels : chauffage et eau chaude, pompage, réseaux, salle de bain.
-- `/nos-produits` — 76 articles, recherche, filtre par famille et par marque.
-- `/nos-produits/[category]` — les huit familles, avec les familles voisines du même secteur.
-- `/nos-produits/[category]/[product]` — fiche, photo ou mention compacte, légende de série conservée, devis.
-- `/nos-marques` et `/nos-marques/[brand]` — marques de `data/brands.json` qui ont des articles. Logos seulement pour NeyaFluid, Ünmak et Ferco.
-- `/a-propos` — faits déjà établis : activité, magasin de Bernoussi, devis sur demande.
-- `/contact` — coordonnées et même formulaire WhatsApp.
-
-La climatisation et les pompes à chaleur restent hors catalogue. Aucun prix, aucune spécification non confirmée, aucun partenariat inventé.
-
-## Fichiers
-
-Nouveaux : `src/app/solutions/page.tsx`, `src/app/a-propos/page.tsx`, `src/app/nos-marques/page.tsx`, `src/app/nos-marques/[brand]/page.tsx`, `src/components/catalogue/CatalogueExplorer.tsx`, `src/components/brands/BrandMark.tsx`, `src/lib/sectors.ts`.
-
-Modifiés : accueil, catalogue, fiches, contact, en-tête, pied de page, carte produit, formulaire, `src/lib/catalogue.ts`, `src/lib/site.ts`, `src/app/globals.css`, `src/app/sitemap.ts`, page 404.
-
-Retirés, car remplacés : `Hero`, `About`, `Brands`, `Categories`, `ContactCta`, `FamilyGrid`.
-
-`data/products.json`, `data/brands.json`, les 14 images et `docs/IMAGE_SOURCES.md` n'ont pas été modifiés.
+Dépendance ajoutée : `motion` 15.0.1. `MotionConfig` suit `prefers-reduced-motion`. Les déplacements utilisent des transformations, que Motion coupe dans ce mode. L'opacité n'est pas animée. Le fondu de fond, le défilement de la photo, le survol des cartes et les boutons sont en CSS, eux aussi coupés dans ce mode. Le catalogue ne baisse son opacité que si le mouvement est autorisé, sans remonter les cartes.
 
 ## Validation
 
-`npm run typecheck`, `npm run lint` et `npm run build` réussissent. Le build produit 108 pages. Le plan du site inclut les nouvelles adresses. `robots.txt` reste en place.
+- `npm run typecheck`, `npm run lint` et `npm run build` : réussis. 108 pages statiques.
+- Chromium headless, après le build : recherche « baico » (19), recherche vide, effacement, famille circulateurs (11), marque combinée, recherche mobile « kodsan » (4, 538 ms).
+- Menu mobile : ouverture, Échap, navigation vers le catalogue, fermeture.
+- Formulaire : erreurs si vide ; message WhatsApp `https://wa.me/212661641260` avec le texte saisi. Le formulaire n'envoie rien.
+- Fiche Ünmak : image de série et légende. Fiche Baico CPD 25-60-180 : photo exacte, source Baico, sans légende de série. Fiche Drenex : « Photo non disponible ».
+- Ces URL répondent 200, ainsi que `/sitemap.xml` (101 adresses) et `/robots.txt`.
+- Mouvement réduit : titre opaque, transformation nulle, menu immédiatement visible, fond du héros immobile.
+- Catalogue mobile chargé en 901 ms. Défilement de l'accueil en 511 ms.
 
-Contrôle visuel à 390, 768, 1 024 et 1 440 px : accueil, solutions, catalogue, fiche avec photo, fiche sans photo, marques, à propos et contact. Pas de débordement. La légende « Visuel de série, sans modèle lisible sur la photo. » apparaît sur les visuels de série. Le CPD 25-60-180 n'a pas cette légende. Le formulaire indique toujours qu'il n'envoie rien.
+## Hors du commit
+
+Documents confidentiels, archives, PDF commerciaux, classeur de validation, e-mails non publiés, `.env`, `node_modules` et `.next` restent ignorés.
 
 ## Limites
 
-Cinquante-six articles restent sans photographie, avec une mention courte. La recherche du catalogue ne s'inscrit pas dans l'adresse. Les noms de famille longs passent à la ligne dans les cartes.
-
-## Suite
-
-Relire le site en local, puis publier seulement sur demande.
+56 articles n'ont toujours pas de photographie. La recherche n'est pas dans l'URL. En local, l'URL canonique retombe sur `http://localhost:3000` tant que `NEXT_PUBLIC_SITE_URL` n'est pas défini.

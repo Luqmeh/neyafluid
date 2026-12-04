@@ -3,6 +3,8 @@ import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProductCard } from "@/components/catalogue/ProductCard";
+import { PageIntro } from "@/components/motion/PageIntro";
+import { Reveal } from "@/components/motion/reveal";
 import { articleLabel, getCategories, getCategory, getProductsForCategory } from "@/lib/catalogue";
 import { sectorForCategory } from "@/lib/sectors";
 import { pageMetadata } from "@/lib/site";
@@ -50,12 +52,13 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
             </>
           ) : null}
         </nav>
-        <h1 className="mt-8 max-w-3xl break-words font-display text-4xl font-semibold tracking-tight text-navy sm:text-5xl">
-          {category.name}
-        </h1>
-        <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">
-          {articleLabel(products.length)}. Le chiffrage se demande pour chaque référence.
-        </p>
+        <div className="mt-8">
+          <PageIntro
+            eyebrow={sector?.name ?? "Catalogue"}
+            title={category.name}
+            lede={`${articleLabel(products.length)}. Le chiffrage se demande pour chaque référence.`}
+          />
+        </div>
         {sector && sector.categories.length > 1 ? (
           <ul className="mt-6 flex flex-wrap gap-2">
             {sector.categories.map((item) => (
@@ -73,13 +76,15 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
             ))}
           </ul>
         ) : null}
-        <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {products.map((product) => (
-            <li key={product.id}>
-              <ProductCard product={product} />
-            </li>
-          ))}
-        </ul>
+        <Reveal>
+          <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {products.map((product) => (
+              <li key={product.id}>
+                <ProductCard product={product} />
+              </li>
+            ))}
+          </ul>
+        </Reveal>
       </div>
     </section>
   );

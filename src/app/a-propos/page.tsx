@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageIntro } from "@/components/motion/PageIntro";
+import { Reveal } from "@/components/motion/reveal";
 import { pageMetadata, site } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata(
@@ -27,13 +29,8 @@ export default function AboutPage() {
   return (
     <section className="bg-white py-16 sm:py-20">
       <div className="page-shell grid gap-12 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
-        <header>
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-orange-ink">À propos</p>
-          <h1 className="mt-3 font-display text-4xl font-semibold tracking-tight text-navy sm:text-5xl">
-            NeyaFluid, fournisseur d&apos;équipements
-          </h1>
-        </header>
-        <div>
+        <PageIntro eyebrow="À propos" title="NeyaFluid, fournisseur d'équipements" />
+        <Reveal>
           <p className="text-lg leading-relaxed text-ink">
             NeyaFluid met à disposition des professionnels du matériel de plomberie, de chauffage et d&apos;équipement
             technique. La sélection se fait à partir du catalogue, et le devis est établi à la demande.
@@ -59,7 +56,7 @@ export default function AboutPage() {
           <Link href="/contact" className="btn btn-orange mt-8">
             Demander un devis
           </Link>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BrandMark } from "@/components/brands/BrandMark";
 import { ProductCard } from "@/components/catalogue/ProductCard";
+import { Reveal } from "@/components/motion/reveal";
 import { articleLabel, getBrand, getBrands, getProductsForBrand } from "@/lib/catalogue";
 import { pageMetadata } from "@/lib/site";
 
@@ -39,7 +40,8 @@ export default async function BrandPage({ params }: BrandPageProps) {
           <ArrowLeft aria-hidden="true" size={16} />
           Toutes les marques
         </Link>
-        <div className="mt-8 flex flex-wrap items-end justify-between gap-6">
+        <Reveal className="mt-8">
+        <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <BrandMark brand={brand} height={40} />
             <h1 className="mt-3 font-display text-4xl font-semibold tracking-tight text-navy sm:text-5xl">{brand.name}</h1>
@@ -47,6 +49,8 @@ export default async function BrandPage({ params }: BrandPageProps) {
           </div>
           <p className="text-sm text-ink">{articleLabel(products.length)}</p>
         </div>
+        </Reveal>
+        <Reveal>
         <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {products.map((product) => (
             <li key={product.id}>
@@ -54,6 +58,7 @@ export default async function BrandPage({ params }: BrandPageProps) {
             </li>
           ))}
         </ul>
+        </Reveal>
       </div>
     </section>
   );

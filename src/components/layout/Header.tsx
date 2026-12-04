@@ -1,11 +1,14 @@
 "use client";
 
 import { Menu, X } from "lucide-react";
+import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { navigation } from "@/lib/site";
 import { Logo } from "./Logo";
+
+const ease = [0.22, 1, 0.36, 1] as const;
 
 function active(href: string, path: string) {
   return path === href || path.startsWith(`${href}/`);
@@ -55,7 +58,7 @@ export function Header() {
               key={item.href}
               href={item.href}
               aria-current={active(item.href, path) ? "page" : undefined}
-              className={`whitespace-nowrap text-sm font-medium transition hover:text-navy ${
+              className={`nav-link whitespace-nowrap text-sm font-medium ${
                 active(item.href, path) ? "text-navy" : "text-ink"
               }`}
             >
@@ -70,7 +73,7 @@ export function Header() {
         <button
           type="button"
           ref={buttonRef}
-          className="ml-auto inline-flex h-11 w-11 items-center justify-center rounded-full border border-line text-navy lg:hidden"
+          className="ml-auto inline-flex h-11 w-11 items-center justify-center border border-line text-navy lg:hidden"
           aria-expanded={open}
           aria-controls="navigation-mobile"
           onClick={() => setOpen((value) => !value)}
@@ -80,30 +83,43 @@ export function Header() {
         </button>
       </div>
 
-      <nav
-        id="navigation-mobile"
-        ref={panelRef}
-        hidden={!open}
-        className="max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-line bg-white lg:hidden"
-        aria-label="Navigation mobile"
-      >
-        <div className="page-shell flex flex-col py-3">
-          {navigation.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              aria-current={active(item.href, path) ? "page" : undefined}
-              className="border-b border-line py-3 text-base font-medium text-ink"
-              onClick={() => setOpen(false)}
-            >
-              {item.label}
-            </Link>
-          ))}
-          <Link href="/contact" className="btn btn-orange mt-4" onClick={() => setOpen(false)}>
-            Demander un devis
-          </Link>
-        </div>
-      </nav>
+      <AnimatePresence>
+        {open ? (
+          <motion.nav
+            id="navigation-mobile"
+            ref={panelRef}
+            initial={{ y: -8 }}
+            animate={{ y: 0 }}
+            exit={{ y: -6 }}
+            transition={{ duration: 0.32, ease }}
+            className="max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-line bg-white lg:hidden"
+            aria-label="Navigation mobile"
+          >
+            <div className="page-shell flex flex-col py-3">
+              {navigation.map((item, index) => (
+                <motion.div
+                  key={item.href}
+                  initial={{ x: -8 }}
+                  animate={{ x: 0 }}
+                  transition={{ duration: 0.3, delay: 0.04 * index, ease }}
+                >
+                  <Link
+                    href={item.href}
+                    aria-current={active(item.href, path) ? "page" : undefined}
+                    className="block border-b border-line py-3 text-base font-medium text-ink"
+                    onClick={() => setOpen(false)}
+                  >
+                    {item.label}
+                  </Link>
+                </motion.div>
+              ))}
+              <Link href="/contact" className="btn btn-orange mt-4" onClick={() => setOpen(false)}>
+                Demander un devis
+              </Link>
+            </div>
+          </motion.nav>
+        ) : null}
+      </AnimatePresence>
     </header>
   );
 }

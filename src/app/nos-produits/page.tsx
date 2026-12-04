@@ -1,4 +1,6 @@
 import { CatalogueExplorer } from "@/components/catalogue/CatalogueExplorer";
+import { PageIntro } from "@/components/motion/PageIntro";
+import { Reveal } from "@/components/motion/reveal";
 import { getAllProducts, getBrands, getCategories } from "@/lib/catalogue";
 import { pageMetadata } from "@/lib/site";
 
@@ -16,17 +18,14 @@ export default function CataloguePage() {
   return (
     <section className="bg-paper py-16 sm:py-20">
       <div className="page-shell">
-        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-orange-ink">Catalogue</p>
-        <h1 className="mt-3 max-w-3xl font-display text-4xl font-semibold tracking-tight text-navy sm:text-5xl">
-          Nos produits
-        </h1>
-        <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-          Recherchez un article, une famille ou une marque. Le chiffrage se demande ensuite. Il n&apos;y a pas de
-          commande en ligne.
-        </p>
-        <div className="mt-10">
+        <PageIntro
+          eyebrow="Catalogue"
+          title="Nos produits"
+          lede="Recherchez un article, une famille ou une marque. Le chiffrage se demande ensuite. Il n'y a pas de commande en ligne."
+        />
+        <Reveal className="mt-10">
           <CatalogueExplorer products={products} categories={categories} brands={brands} />
-        </div>
+        </Reveal>
       </div>
     </section>
   );
