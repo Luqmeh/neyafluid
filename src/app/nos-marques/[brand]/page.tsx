@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
-import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BrandMark } from "@/components/brands/BrandMark";
 import { ProductCard } from "@/components/catalogue/ProductCard";
-import { Reveal } from "@/components/motion/reveal";
 import { articleLabel, getBrand, getBrands, getProductsForBrand } from "@/lib/catalogue";
 import { pageMetadata } from "@/lib/site";
 
@@ -34,32 +32,25 @@ export default async function BrandPage({ params }: BrandPageProps) {
   const products = getProductsForBrand(brand.id);
 
   return (
-    <section className="bg-paper py-16 sm:py-20">
-      <div className="page-shell">
-        <Link href="/nos-marques" className="inline-flex items-center gap-2 text-sm font-semibold text-navy hover:underline">
-          <ArrowLeft aria-hidden="true" size={16} />
-          Toutes les marques
-        </Link>
-        <Reveal className="mt-8">
-        <div className="flex flex-wrap items-end justify-between gap-6">
-          <div>
-            <BrandMark brand={brand} height={40} />
-            <h1 className="mt-3 font-display text-5xl font-medium leading-[1.02] text-ink sm:text-7xl">{brand.name}</h1>
-            {brand.detail ? <p className="mt-3 text-base text-muted">{brand.detail}</p> : null}
-          </div>
-          <p className="text-sm text-ink">{articleLabel(products.length)}</p>
+    <section className="px-4 py-6 sm:px-6">
+      <Link href="/nos-marques" className="text-sm text-muted hover:text-blue">
+        Toutes les marques
+      </Link>
+      <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <BrandMark brand={brand} height={32} />
+          <h1 className="mt-2 text-2xl font-semibold tracking-tight">{brand.name}</h1>
+          {brand.detail ? <p className="mt-1 text-sm text-muted">{brand.detail}</p> : null}
         </div>
-        </Reveal>
-        <Reveal>
-        <ul className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
-          {products.map((product) => (
-            <li key={product.id}>
-              <ProductCard product={product} showCategory />
-            </li>
-          ))}
-        </ul>
-        </Reveal>
+        <p className="text-sm text-muted">{articleLabel(products.length)}</p>
       </div>
+      <ul className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-3">
+        {products.map((product) => (
+          <li key={product.id}>
+            <ProductCard product={product} showCategory />
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

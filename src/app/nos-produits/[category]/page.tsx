@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
-import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProductCard } from "@/components/catalogue/ProductCard";
-import { PageIntro } from "@/components/motion/PageIntro";
-import { Reveal } from "@/components/motion/reveal";
 import { articleLabel, getCategories, getCategory, getProductsForCategory } from "@/lib/catalogue";
 import { sectorForCategory } from "@/lib/sectors";
 import { pageMetadata } from "@/lib/site";
@@ -36,56 +33,46 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   const sector = sectorForCategory(category.id);
 
   return (
-    <section className="bg-paper py-16 sm:py-20">
-      <div className="page-shell">
-        <nav aria-label="Fil d'Ariane" className="text-sm text-muted">
-          <Link href="/nos-produits" className="inline-flex items-center gap-2 font-semibold text-navy hover:underline">
-            <ArrowLeft aria-hidden="true" size={16} />
-            Catalogue
-          </Link>
-          {sector ? (
-            <>
-              <span aria-hidden="true"> · </span>
-              <Link href={`/solutions#${sector.id}`} className="hover:text-navy hover:underline">
-                {sector.name}
-              </Link>
-            </>
-          ) : null}
-        </nav>
-        <div className="mt-8">
-          <PageIntro
-            eyebrow={sector?.name ?? "Catalogue"}
-            title={category.name}
-            lede={`${articleLabel(products.length)}. Le chiffrage se demande pour chaque référence.`}
-          />
-        </div>
-        {sector && sector.categories.length > 1 ? (
-          <ul className="mt-6 flex flex-wrap gap-2">
-            {sector.categories.map((item) => (
-              <li key={item.id}>
-                <Link
-                  href={`/nos-produits/${item.id}`}
-                  aria-current={item.id === category.id ? "page" : undefined}
-                  className={`inline-flex border-b px-1 py-2 text-sm ${
-                    item.id === category.id ? "border-ink text-ink" : "border-transparent text-muted"
-                  }`}
-                >
-                  {item.name}
-                </Link>
-              </li>
-            ))}
-          </ul>
+    <section className="px-4 py-6 sm:px-6">
+      <nav aria-label="Fil d'Ariane" className="text-sm text-muted">
+        <Link href="/nos-produits" className="hover:text-blue">
+          Catalogue
+        </Link>
+        {sector ? (
+          <>
+            <span aria-hidden="true"> / </span>
+            <Link href={`/solutions#${sector.id}`} className="hover:text-blue">
+              {sector.name}
+            </Link>
+          </>
         ) : null}
-        <Reveal>
-          <ul className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
-            {products.map((product) => (
-              <li key={product.id}>
-                <ProductCard product={product} />
-              </li>
-            ))}
-          </ul>
-        </Reveal>
-      </div>
+      </nav>
+      <h1 className="mt-3 text-2xl font-semibold tracking-tight">{category.name}</h1>
+      <p className="mt-2 text-sm text-muted">{articleLabel(products.length)}. Le chiffrage se demande pour chaque référence.</p>
+      {sector && sector.categories.length > 1 ? (
+        <ul className="mt-4 flex flex-wrap gap-2">
+          {sector.categories.map((item) => (
+            <li key={item.id}>
+              <Link
+                href={`/nos-produits/${item.id}`}
+                aria-current={item.id === category.id ? "page" : undefined}
+                className={`inline-flex rounded-md border px-2.5 py-1 text-sm ${
+                  item.id === category.id ? "border-blue bg-well font-medium text-blue" : "border-line text-muted hover:bg-well"
+                }`}
+              >
+                {item.name}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      ) : null}
+      <ul className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-3">
+        {products.map((product) => (
+          <li key={product.id}>
+            <ProductCard product={product} />
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

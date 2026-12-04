@@ -3,7 +3,15 @@ import type { CatalogueImage } from "@/lib/product-images";
 
 export const seriesDisclaimer = "Visuel de série, sans modèle lisible sur la photo.";
 
-export function SeriesPhoto({ image, width }: { image: CatalogueImage; width: number }) {
+export function SeriesPhoto({
+  image,
+  width,
+  className = "h-auto max-h-full w-auto max-w-full object-contain",
+}: {
+  image: CatalogueImage;
+  width: number;
+  className?: string;
+}) {
   return (
     <Image
       src={image.src}
@@ -12,7 +20,7 @@ export function SeriesPhoto({ image, width }: { image: CatalogueImage; width: nu
       height={Math.round((width * image.height) / image.width)}
       sizes={`${width}px`}
       loading="eager"
-      className="h-auto max-h-full w-auto max-w-full object-contain"
+      className={className}
     />
   );
 }

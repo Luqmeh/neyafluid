@@ -105,15 +105,13 @@ export function QuotationForm({ productName, heading }: { productName?: string; 
   }
 
   function fieldClass(field: Field) {
-    return `mt-2 w-full border bg-white px-3 py-3 text-sm font-normal text-ink outline-none focus-visible:border-navy ${
-      errors[field] ? "border-orange" : "border-line"
-    }`;
+    return `field mt-1.5 h-auto py-2 ${errors[field] ? "border-orange" : ""}`;
   }
 
   return (
-    <form ref={formRef} onSubmit={onSubmit} noValidate className="bg-cream p-6 sm:p-8">
-      <h2 className="font-display text-3xl font-medium text-ink">{heading}</h2>
-      <p className="mt-3 text-sm leading-relaxed text-muted">
+    <form ref={formRef} onSubmit={onSubmit} noValidate className="rounded-lg border border-line p-4 sm:p-5">
+      <h2 className="text-base font-semibold">{heading}</h2>
+      <p className="mt-2 text-sm leading-relaxed text-muted">
         Le formulaire n&apos;envoie rien. Il prépare le texte dans WhatsApp, et vous l&apos;envoyez vous-même.
       </p>
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
@@ -125,7 +123,7 @@ export function QuotationForm({ productName, heading }: { productName?: string; 
             ["email", "email", "email"],
           ] as const
         ).map(([field, autoComplete, type]) => (
-          <label key={field} className="block min-w-0 text-sm font-medium text-navy">
+          <label key={field} className="block min-w-0 text-sm font-medium">
             {labels[field]}
             {field === "email" ? <span className="font-normal text-muted"> (facultatif)</span> : null}
             <input
@@ -140,13 +138,13 @@ export function QuotationForm({ productName, heading }: { productName?: string; 
               className={fieldClass(field)}
             />
             {errors[field] ? (
-              <span id={`${field}-erreur`} className="mt-1 block text-xs font-medium text-navy">
+              <span id={`${field}-erreur`} className="mt-1 block text-xs font-medium text-ink">
                 {errors[field]}
               </span>
             ) : null}
           </label>
         ))}
-        <label className="block min-w-0 text-sm font-medium text-navy sm:col-span-2">
+        <label className="block min-w-0 text-sm font-medium sm:col-span-2">
           {labels.product}
           <input
             name="product"
@@ -158,12 +156,12 @@ export function QuotationForm({ productName, heading }: { productName?: string; 
             className={fieldClass("product")}
           />
           {errors.product ? (
-            <span id="product-erreur" className="mt-1 block text-xs font-medium text-navy">
+            <span id="product-erreur" className="mt-1 block text-xs font-medium text-ink">
               {errors.product}
             </span>
           ) : null}
         </label>
-        <label className="block min-w-0 text-sm font-medium text-navy sm:col-span-2">
+        <label className="block min-w-0 text-sm font-medium sm:col-span-2">
           {labels.message}
           <textarea
             name="message"
@@ -176,20 +174,20 @@ export function QuotationForm({ productName, heading }: { productName?: string; 
             className={`resize-y ${fieldClass("message")}`}
           />
           {errors.message ? (
-            <span id="message-erreur" className="mt-1 block text-xs font-medium text-navy">
+            <span id="message-erreur" className="mt-1 block text-xs font-medium text-ink">
               {errors.message}
             </span>
           ) : null}
         </label>
       </div>
       {Object.keys(errors).length > 0 ? (
-        <p role="alert" className="mt-4 text-sm text-navy">
+        <p role="alert" className="mt-4 text-sm">
           Complétez les champs indiqués avant d&apos;ouvrir WhatsApp.
         </p>
       ) : null}
       <button
         type="submit"
-        className="btn btn-solid mt-6"
+        className="btn btn-primary mt-5"
       >
         Ouvrir dans WhatsApp
         <ArrowUpRight aria-hidden="true" size={16} />
@@ -197,7 +195,7 @@ export function QuotationForm({ productName, heading }: { productName?: string; 
       {preparedUrl ? (
         <p className="mt-4 text-sm leading-relaxed text-ink" role="status">
           WhatsApp s&apos;ouvre avec votre texte. Envoyez le message dans WhatsApp pour transmettre la demande.{" "}
-          <a href={preparedUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-navy underline">
+          <a href={preparedUrl} target="_blank" rel="noopener noreferrer" className="font-medium text-blue underline">
             Ouvrir WhatsApp si la fenêtre ne s&apos;affiche pas.
           </a>
         </p>

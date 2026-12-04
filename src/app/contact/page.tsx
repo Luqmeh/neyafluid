@@ -1,6 +1,3 @@
-import { MapPin, MessageCircle, Phone } from "lucide-react";
-import { PageIntro } from "@/components/motion/PageIntro";
-import { Reveal } from "@/components/motion/reveal";
 import { QuotationForm } from "@/components/quote/QuotationForm";
 import { pageMetadata, site } from "@/lib/site";
 
@@ -12,66 +9,34 @@ export const metadata = pageMetadata(
 
 export default function ContactPage() {
   return (
-    <section className="bg-paper py-16 sm:py-24">
-      <div className="page-shell">
-        <PageIntro
-          eyebrow="Contact"
-          title="Demander un devis"
-          lede="Appelez, écrivez sur WhatsApp, ou préparez votre demande ci-dessous. Le formulaire ouvre WhatsApp : le message part seulement lorsque vous l'envoyez."
-        />
-        <div className="mt-12 grid items-start gap-8 lg:grid-cols-[minmax(0,0.72fr)_minmax(0,1.28fr)]">
-          <Reveal>
-          <aside className="p-1">
-            <h2 className="font-display text-3xl font-medium">Coordonnées</h2>
-            <ul className="mt-6 space-y-6 text-sm text-ink">
-              <li>
-                <a href={`tel:${site.phoneTel}`} className="inline-flex items-start gap-3 hover:underline">
-                  <Phone aria-hidden="true" size={18} className="mt-0.5 shrink-0" />
-                  <span>
-                    <span className="block text-sm text-muted">Téléphone</span>
-                    <span className="mt-1 block break-words font-display text-3xl font-medium">
-                      {site.phoneDisplay}
-                    </span>
-                  </span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href={site.whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-start gap-3 hover:underline"
-                >
-                  <MessageCircle aria-hidden="true" size={18} className="mt-0.5 shrink-0" />
-                  <span>
-                    <span className="block text-sm text-muted">WhatsApp</span>
-                    <span className="mt-1 block font-semibold">
-                      Écrire sur WhatsApp
-                      <span className="sr-only">, nouvel onglet</span>
-                    </span>
-                  </span>
-                </a>
-              </li>
-              <li className="flex items-start gap-3">
-                <MapPin aria-hidden="true" size={18} className="mt-0.5 shrink-0" />
-                <address className="not-italic">
-                  <span className="block text-sm text-muted">Adresse</span>
-                  <span className="mt-1 block leading-relaxed">
-                    {site.addressLines.map((line) => (
-                      <span key={line} className="block">
-                        {line}
-                      </span>
-                    ))}
-                  </span>
-                </address>
-              </li>
-            </ul>
-          </aside>
-          </Reveal>
-          <Reveal delay={0.08}>
-            <QuotationForm heading="Votre demande" />
-          </Reveal>
-        </div>
+    <section className="px-4 py-6 sm:px-6">
+      <h1 className="text-2xl font-semibold tracking-tight">Contact</h1>
+      <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+        Appelez, écrivez sur WhatsApp, ou préparez votre demande. Le formulaire ouvre WhatsApp : le message part seulement
+        lorsque vous l&apos;envoyez.
+      </p>
+      <div className="mt-6 grid items-start gap-6 lg:grid-cols-[minmax(0,0.7fr)_minmax(0,1.3fr)]">
+        <aside className="rounded-lg border border-line p-4 text-sm">
+          <h2 className="font-semibold">Coordonnées</h2>
+          <p className="mt-3 text-xs text-muted">Téléphone</p>
+          <a href={`tel:${site.phoneTel}`} className="text-base font-semibold text-blue">
+            {site.phoneDisplay}
+          </a>
+          <p className="mt-4 text-xs text-muted">WhatsApp</p>
+          <a href={site.whatsappUrl} target="_blank" rel="noopener noreferrer" className="font-medium hover:underline">
+            Écrire sur WhatsApp
+            <span className="sr-only">, nouvel onglet</span>
+          </a>
+          <p className="mt-4 text-xs text-muted">Adresse</p>
+          <address className="mt-1 not-italic leading-relaxed">
+            {site.addressLines.map((line) => (
+              <span key={line} className="block">
+                {line}
+              </span>
+            ))}
+          </address>
+        </aside>
+        <QuotationForm heading="Votre demande" />
       </div>
     </section>
   );

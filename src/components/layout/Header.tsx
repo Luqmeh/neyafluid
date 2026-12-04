@@ -1,14 +1,11 @@
 "use client";
 
-import { Menu, X } from "lucide-react";
-import { AnimatePresence, motion } from "motion/react";
+import { Menu, Search, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { navigation } from "@/lib/site";
 import { Logo } from "./Logo";
-
-const ease = [0.22, 1, 0.36, 1] as const;
 
 function active(href: string, path: string) {
   return path === href || path.startsWith(`${href}/`);
@@ -30,90 +27,79 @@ export function Header() {
   }, []);
 
   useEffect(() => {
-    document.body.style.overflow = open ? "hidden" : "";
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, [open]);
-
-  useEffect(() => {
-    if (open) {
-      panelRef.current?.querySelector<HTMLElement>("a")?.focus();
-    } else if (wasOpen.current) {
-      buttonRef.current?.focus();
-    }
+    if (open) panelRef.current?.querySelector<HTMLElement>("input, a")?.focus();
+    else if (wasOpen.current) buttonRef.current?.focus();
     wasOpen.current = open;
   }, [open]);
 
   return (
-    <>
-    <header className="sticky top-0 z-40 bg-ivory/95 backdrop-blur">
-      <div className="page-shell flex h-20 items-center gap-8">
+    <header className="relative border-b border-line">
+      <div className="flex h-14 items-center gap-4 px-4 sm:px-6">
         <Link href="/" className="shrink-0" onClick={() => setOpen(false)}>
-          <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-10 w-auto sm:h-11" />
+          <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-8 w-auto" />
         </Link>
-
-        <nav className="ml-auto hidden items-center gap-8 lg:flex" aria-label="Navigation principale">
+        <nav className="ml-2 hidden items-center gap-1 lg:flex" aria-label="Navigation principale">
           {navigation.map((item) => (
             <Link
               key={item.href}
               href={item.href}
               aria-current={active(item.href, path) ? "page" : undefined}
-              className="nav-link text-sm text-ink"
+              className={`rounded-md px-2.5 py-1.5 text-[13px] ${
+                active(item.href, path) ? "bg-well font-medium text-ink" : "text-muted hover:bg-well hover:text-ink"
+              }`}
             >
               {item.label}
             </Link>
           ))}
-          <Link href="/contact" className="text-sm text-ink underline decoration-ink/40 underline-offset-4">
-            Demander un devis
-          </Link>
         </nav>
-
+        <form action="/nos-produits" className="relative ml-auto hidden w-44 sm:block lg:w-52">
+          <Search aria-hidden="true" size={14} className="pointer-events-none absolute top-1/2 left-2.5 -translate-y-1/2 text-muted" />
+          <input name="q" type="search" placeholder="Rechercher" aria-label="Rechercher dans le catalogue" className="field h-8 pl-8 text-[13px]" />
+        </form>
+        <Link href="/contact" className="btn btn-primary hidden sm:inline-flex">
+          Demander un devis
+        </Link>
         <button
           type="button"
           ref={buttonRef}
-          className="ml-auto inline-flex h-11 items-center gap-2 text-sm text-ink lg:hidden"
+          className="btn btn-line ml-auto sm:ml-0 lg:hidden"
           aria-expanded={open}
           aria-controls="navigation-mobile"
           onClick={() => setOpen((value) => !value)}
         >
-          <span>{open ? "Fermer" : "Menu"}</span>
-          {open ? <X aria-hidden="true" size={18} /> : <Menu aria-hidden="true" size={18} />}
+          {open ? "Fermer" : "Menu"}
+          {open ? <X aria-hidden="true" size={16} /> : <Menu aria-hidden="true" size={16} />}
         </button>
       </div>
-
-    </header>
-    <AnimatePresence>
       {open ? (
-        <motion.nav
+        <nav
           id="navigation-mobile"
           ref={panelRef}
-          initial={{ y: 8 }}
-          animate={{ y: 0 }}
-          exit={{ y: 8 }}
-          transition={{ duration: 0.28, ease }}
-          className="fixed inset-x-0 top-20 bottom-0 z-30 overflow-y-auto bg-ivory lg:hidden"
+          className="absolute inset-x-0 top-full z-30 border-b border-line bg-white px-4 py-4 shadow-sm lg:hidden"
           aria-label="Navigation mobile"
         >
-          <div className="page-shell flex flex-col gap-2 py-10">
+          <form action="/nos-produits" className="mb-3">
+            <input name="q" type="search" placeholder="Rechercher un article" aria-label="Rechercher dans le catalogue" className="field" />
+          </form>
+          <ul className="space-y-1">
             {navigation.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                aria-current={active(item.href, path) ? "page" : undefined}
-                className="border-b border-line py-3 font-display text-4xl font-medium text-ink"
-                onClick={() => setOpen(false)}
-              >
-                {item.label}
-              </Link>
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  aria-current={active(item.href, path) ? "page" : undefined}
+                  className="block rounded-md px-2 py-2 text-sm"
+                  onClick={() => setOpen(false)}
+                >
+                  {item.label}
+                </Link>
+              </li>
             ))}
-            <Link href="/contact" className="mt-6 text-base underline underline-offset-4" onClick={() => setOpen(false)}>
-              Demander un devis
-            </Link>
-          </div>
-        </motion.nav>
+          </ul>
+          <Link href="/contact" className="btn btn-primary mt-3 w-full" onClick={() => setOpen(false)}>
+            Demander un devis
+          </Link>
+        </nav>
       ) : null}
-    </AnimatePresence>
-    </>
+    </header>
   );
 }

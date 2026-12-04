@@ -1,21 +1,13 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Manrope } from "next/font/google";
+import { Inter } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
-import { MotionRoot } from "@/components/motion/MotionRoot";
 import { localBusiness, metadataBaseUrl, site } from "@/lib/site";
 import "./globals.css";
 
-const body = Manrope({
+const body = Inter({
   subsets: ["latin"],
   variable: "--font-body",
-  display: "swap",
-});
-
-const display = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-display",
   display: "swap",
 });
 
@@ -49,19 +41,19 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     metadataBase.hostname === "localhost" ? localBusiness : { ...localBusiness, url: metadataBase.origin };
 
   return (
-    <html lang="fr" className={`${body.variable} ${display.variable}`}>
-      <body>
+    <html lang="fr" className={body.variable}>
+      <body className="font-sans text-ink">
         <a
           href="#contenu"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:text-navy"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-white focus:px-3 focus:py-2 focus:text-sm focus:text-ink"
         >
           Aller au contenu
         </a>
-        <MotionRoot>
+        <div className="shell">
           <Header />
-          <main id="contenu" className="overflow-x-clip">{children}</main>
+          <main id="contenu">{children}</main>
           <Footer />
-        </MotionRoot>
+        </div>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
       </body>
     </html>

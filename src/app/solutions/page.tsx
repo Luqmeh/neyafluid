@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SeriesPhoto, seriesDisclaimer } from "@/components/catalogue/SeriesPhoto";
-import { photoForSector } from "@/components/home/editorial";
-import { PageIntro } from "@/components/motion/PageIntro";
-import { articleLabel } from "@/lib/catalogue";
+import { articleLabel, getProduct } from "@/lib/catalogue";
 import { getSectors } from "@/lib/sectors";
 import { pageMetadata } from "@/lib/site";
 
@@ -13,63 +11,53 @@ export const metadata: Metadata = pageMetadata(
   "/solutions",
 );
 
+const sectorPhotos: Record<string, readonly [string, string]> = {
+  "chauffage-eau-chaude": ["chaudieres-electriques", "chaudiere-electrique-unmak-uek"],
+  pompage: ["pompes-circulateurs", "circulateur-baico-cpd-25-60-180"],
+  reseaux: ["tubes-raccords-ppr", "tube-ppr-niron-pn20"],
+};
+
 export default function SolutionsPage() {
   const sectors = getSectors();
 
   return (
-    <section className="pb-20">
-      <div className="page-shell py-16 sm:py-24">
-        <PageIntro
-          eyebrow="Solutions"
-          title="Trouver le matériel par métier"
-          lede="Les familles du catalogue sont rangées en quatre secteurs. Chaque article se consulte, puis se chiffre sur demande."
-        />
-        <div className="mt-16 space-y-20">
-          {sectors.map((sector) => {
-            const photo = photoForSector(sector.id);
-            return (
-              <article key={sector.id} id={sector.id} className="scroll-mt-28 grid items-end gap-8 border-t border-line pt-10 lg:grid-cols-2">
-                {photo ? (
-                  <figure>
-                    <div className="photo-frame flex min-h-72 items-center justify-center px-8 py-10">
-                      <SeriesPhoto image={photo.image} width={520} />
-                    </div>
-                    {photo.image.series ? <p className="mt-3 text-xs leading-relaxed text-muted">{seriesDisclaimer}</p> : null}
-                  </figure>
+    <section className="px-4 py-6 sm:px-6">
+      <h1 className="text-2xl font-semibold tracking-tight">Solutions</h1>
+      <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+        Les familles du catalogue sont rangées en quatre secteurs. Chaque article se consulte, puis se chiffre sur demande.
+      </p>
+      <div className="mt-6 space-y-4">
+        {sectors.map((sector) => {
+          const pair = sectorPhotos[sector.id];
+          const photo = pair ? getProduct(pair[0], pair[1]) : null;
+          return (
+            <article key={sector.id} id={sector.id} className="scroll-mt-24 grid gap-4 rounded-lg border border-line p-4 sm:grid-cols-[11rem_1fr]">
+              <div className="flex h-36 items-center justify-center rounded-md bg-well p-3">
+                {photo?.image ? (
+                  <SeriesPhoto image={photo.image} width={180} className="max-h-full max-w-full object-contain" />
                 ) : (
-                  <div className="flex min-h-72 items-end bg-cream px-8 py-8">
-                    <p className="max-w-xs text-sm leading-relaxed text-muted">
-                      Sans photographie publiée. Ce cadre n&apos;est pas une photographie de produit.
-                    </p>
-                  </div>
+                  <p className="text-center text-xs text-muted">Photo non disponible</p>
                 )}
-                <div>
-                  <h2 className="font-display text-5xl font-medium leading-[1.02]">{sector.name}</h2>
-                  <p className="mt-4 max-w-md text-base leading-relaxed text-muted">{sector.text}</p>
-                  <p className="mt-3 text-sm text-muted">{articleLabel(sector.count)}</p>
-                  <ul className="mt-8 space-y-3">
-                    {sector.categories.map((category) => (
-                      <li key={category.id}>
-                        <Link href={`/nos-produits/${category.id}`} className="font-display text-2xl font-medium hover:underline">
-                          {category.name}
-                          <span className="ml-3 font-sans text-sm font-normal text-muted">{articleLabel(category.count)}</span>
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </article>
-            );
-          })}
-        </div>
-        <div className="mt-16 flex flex-wrap gap-6 text-sm">
-          <Link href="/nos-produits" className="underline underline-offset-4">
-            Ouvrir le catalogue
-          </Link>
-          <Link href="/contact" className="underline underline-offset-4">
-            Demander un devis
-          </Link>
-        </div>
+              </div>
+              <div>
+                <h2 className="text-lg font-semibold">{sector.name}</h2>
+                <p className="mt-1 text-sm text-muted">{sector.text}</p>
+                <p className="mt-1 text-xs text-muted">{articleLabel(sector.count)}</p>
+                {photo?.image?.series ? <p className="mt-2 text-[11px] text-muted">{seriesDisclaimer}</p> : null}
+                <ul className="mt-3 space-y-1">
+                  {sector.categories.map((category) => (
+                    <li key={category.id}>
+                      <Link href={`/nos-produits/${category.id}`} className="text-sm text-blue hover:underline">
+                        {category.name}
+                        <span className="ml-2 text-muted">{articleLabel(category.count)}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </article>
+          );
+        })}
       </div>
     </section>
   );

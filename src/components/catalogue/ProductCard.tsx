@@ -3,42 +3,50 @@ import type { CatalogueProduct } from "@/lib/catalogue";
 import { quoteWhatsAppUrl } from "@/lib/site";
 import { SeriesPhoto, seriesDisclaimer } from "./SeriesPhoto";
 
-export function ProductCard({ product, showCategory = false }: { product: CatalogueProduct; showCategory?: boolean }) {
+export function ProductCard({
+  product,
+  showCategory = false,
+  layout = "grid",
+}: {
+  product: CatalogueProduct;
+  showCategory?: boolean;
+  layout?: "grid" | "list";
+}) {
   const href = `/nos-produits/${product.categoryId}/${product.slug}`;
+  const list = layout === "list";
 
   return (
-    <article className="product-card flex h-full flex-col">
-      <Link href={href} aria-label={`Voir la fiche ${product.name}`} className="product-media block">
+    <article className={`product-card flex h-full ${list ? "flex-row" : "flex-col"}`}>
+      <Link
+        href={href}
+        aria-label={`Voir le produit ${product.name}`}
+        className={`flex shrink-0 items-center justify-center bg-well ${list ? "w-28 sm:w-36" : "aspect-square w-full p-4"}`}
+      >
         {product.image ? (
-          <span className="flex h-56 items-center justify-center px-6 py-6">
-            <SeriesPhoto image={product.image} width={280} />
-          </span>
+          <SeriesPhoto image={product.image} width={list ? 140 : 320} className="max-h-full max-w-full object-contain" />
         ) : (
-          <span className="flex h-28 items-center justify-center px-4 text-center font-display text-lg font-medium text-muted">
-            Photo non disponible
-          </span>
+          <span className="px-3 text-center text-xs text-muted">Photo non disponible</span>
         )}
       </Link>
-      <div className="flex flex-1 flex-col pt-4">
-        <p className="text-sm text-muted">
-          <Link href={`/nos-marques/${product.brandId}`} className="hover:underline">
+      <div className={`flex min-w-0 flex-1 flex-col ${list ? "p-3" : "p-3.5"}`}>
+        <p className="text-[11px] font-medium tracking-wide text-muted uppercase">
+          <Link href={`/nos-marques/${product.brandId}`} className="hover:text-blue">
             {product.brand}
           </Link>
-          {showCategory ? <span> · {product.categoryName}</span> : null}
+          {showCategory ? <span className="font-normal normal-case tracking-normal"> · {product.categoryName}</span> : null}
         </p>
-        <h2 className="mt-1 break-words font-display text-3xl font-medium leading-tight text-ink">
-          <Link href={href} className="hover:underline">
+        <h2 className="mt-1 line-clamp-2 text-sm font-semibold leading-snug text-ink">
+          <Link href={href} className="hover:text-blue">
             {product.name}
           </Link>
         </h2>
-        {product.image?.series ? <p className="mt-2 text-xs leading-relaxed text-muted">{seriesDisclaimer}</p> : null}
-        {product.detail ? <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-muted">{product.detail}</p> : null}
-        {product.references ? <p className="mt-3 text-sm text-ink">{product.references}</p> : null}
-        <div className="mt-auto flex flex-wrap gap-x-5 gap-y-2 pt-4 text-sm">
-          <Link href={href} className="underline underline-offset-4">
-            Voir la fiche
+        {product.detail ? <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-muted">{product.detail}</p> : null}
+        {product.image?.series ? <p className="mt-1.5 text-[11px] leading-snug text-muted">{seriesDisclaimer}</p> : null}
+        <div className="mt-auto flex flex-wrap gap-x-3 gap-y-1 pt-3 text-xs font-medium">
+          <Link href={href} className="text-blue hover:underline">
+            Voir le produit
           </Link>
-          <a href={quoteWhatsAppUrl(product.name)} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
+          <a href={quoteWhatsAppUrl(product.name)} target="_blank" rel="noopener noreferrer" className="text-ink hover:underline">
             Demander un devis
             <span className="sr-only">, ouvre WhatsApp dans un nouvel onglet</span>
           </a>

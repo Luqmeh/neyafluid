@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { BrandWall } from "@/components/home/BrandWall";
-import { PageIntro } from "@/components/motion/PageIntro";
-import { getBrands } from "@/lib/catalogue";
+import Link from "next/link";
+import { BrandMark } from "@/components/brands/BrandMark";
+import { articleLabel, getBrands } from "@/lib/catalogue";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata(
@@ -14,17 +14,25 @@ export default function BrandsPage() {
   const brands = getBrands();
 
   return (
-    <section className="bg-paper py-16 sm:py-24">
-      <div className="page-shell">
-        <PageIntro
-          eyebrow="Nos marques"
-          title="Marques du catalogue"
-          lede="Ces noms figurent dans les documents du catalogue. Seuls les logos disponibles sont affichés. Le logo de l'entreprise reste celui de NeyaFluid."
-        />
-        <div className="mt-14">
-          <BrandWall brands={brands} />
-        </div>
-      </div>
+    <section className="px-4 py-6 sm:px-6">
+      <h1 className="text-2xl font-semibold tracking-tight">Marques</h1>
+      <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+        Ces noms figurent dans les documents du catalogue. Seuls les logos disponibles sont affichés.
+      </p>
+      <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+        {brands.map((brand) => (
+          <li key={brand.id}>
+            <Link href={`/nos-marques/${brand.id}`} className="product-card flex h-full flex-col p-4">
+              <span className="flex h-12 items-center">
+                {brand.logo ? <BrandMark brand={brand} height={32} /> : <span className="text-base font-semibold">{brand.name}</span>}
+              </span>
+              {brand.logo ? <span className="mt-3 text-sm font-semibold">{brand.name}</span> : null}
+              {brand.detail ? <span className="mt-1 text-xs text-muted">{brand.detail}</span> : null}
+              <span className="mt-2 text-xs text-muted">{articleLabel(brand.count)}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }
