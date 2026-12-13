@@ -29,3 +29,28 @@ Chromium à 390, 768, 1024 et 1440 : pas de défilement horizontal.
 - Menu mobile vers L'entreprise.
 - `/nos-produits` : 76 articles, 19 détourages, 56 sans photo.
 - Fiche Baico CPD 25-60-180 : pas de légende de série, « Source : Baico », image détourée.
+
+## Images de l'archive — 13 décembre 2026
+
+Archive `catalogue_images_complet.tar.gz` laissée intacte. Contenu inspecté après extraction temporaire : 65 fichiers image, 7 dossiers, plus `README.md`, `image-mapping.csv` et `catalogue-images-produits-verifie.md`.
+
+Dossiers : `ballon` (15), `chaudiere` (4), `chauffage` (10), `climatisation` (4), `logos` (11), `pompe-a-chaleur` (4), `pompes` (17).
+
+Le catalogue compte 76 articles. Vingt ont déjà une photo : 19 via les détourages de `src/lib/product-images.ts`, plus la plaque Ferco Spider. Cinquante-six restent sans photo. Les catégories `climatisation` et `pompes-a-chaleur` n'ont aucun article.
+
+Aucune photo de l'archive n'a été ajoutée au site. Les fichiers montrent d'autres marques que celles du catalogue (Cordivari, Elbi, Ariston, Bosch, Sonne Aktion, Reflex, Sime, DAB, Wilo, Aquastrong, Midea, Carrier, Systemair, Domusa, Hitachi, Polytropic, Harvia, Lowara, Comap), ou un produit Ünmak qui n'existe pas dans les articles (ballon, ballon tampon, chaudière biomasse). Les logos ne sont pas des photos d'articles. Le logo Ferco est déjà publié ; le fichier `logos/logo-ferro.webp` est ce logo, mal nommé.
+
+### À revoir à la main
+
+- `chauffage/chaudiere-electrique-unmak.jpg` — badge Ünmak lisible, modèle ÜEK non lisible, cadre 1920×890. La chaudière ÜEK garde son détourage carré.
+- `pompes/pompe-relevage-baico-drafex.jpg` — pompe submersible, marque et modèle illisibles. Les Drafex gardent le visuel de série déjà en place.
+- `chauffage/plaque-isolante.jpg` et `plaque-isolante-2.jpg` — dalles à plots, marque illisible. Pas d'attribution à Ferco Spider.
+- `chauffage/generateur-vapeur-steam.jpg` — générateur étiqueté ST-45, pas STCMOST Steambath.
+
+### Fichiers inutilisables tels quels
+
+- `pompes/pompe-verticale-multistage.jpg` — pose d'un clip, pas une pompe.
+- `logos/logo-domusa.jpg` — chaudière Domusa rangée avec les logos.
+- `ballon/pressomat-reflex.jpg` et `pressomat-reflex.png` — deux visuels Reflex du même type de vase. Le catalogue n'a que des vases Imera.
+
+Les 56 articles sans photo gardent « Photo non disponible ». Identifiants, URL, marques, variantes, recherche et devis inchangés. Aucun fichier de code ni image publique modifié.
