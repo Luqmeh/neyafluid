@@ -32,7 +32,7 @@ export default function SolutionsPage() {
           const photo = pair ? getProduct(pair[0], pair[1]) : null;
           return (
             <article key={sector.id} id={sector.id} className="scroll-mt-24 grid gap-4 rounded-lg border border-line p-4 sm:grid-cols-[11rem_1fr]">
-              <div className="flex h-36 items-center justify-center rounded-md bg-well p-3">
+              <div className="plate flex h-36 items-center justify-center p-3">
                 {photo?.image ? (
                   <SeriesPhoto image={photo.image} width={180} className="max-h-full max-w-full object-contain" />
                 ) : (

@@ -47,11 +47,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
       <div className="mt-5 grid items-start gap-6 lg:grid-cols-2">
         <figure>
           {product.image ? (
-            <div className="flex aspect-square items-center justify-center rounded-lg bg-well p-8">
+            <div className="plate flex aspect-square items-center justify-center p-8">
               <SeriesPhoto image={product.image} width={640} className="max-h-full max-w-full object-contain" />
             </div>
           ) : (
-            <p className="flex aspect-square items-center justify-center rounded-lg bg-well text-xs text-muted">
+            <p className="plate flex aspect-square items-center justify-center text-xs text-muted">
               Photo non disponible
             </p>
           )}

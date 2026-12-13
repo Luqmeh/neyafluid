@@ -34,9 +34,9 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="relative border-b border-line">
+    <header className="relative border-b border-[#1e3044]">
       <div className="flex h-14 items-center gap-4 px-4 sm:px-6">
-        <Link href="/" className="shrink-0" onClick={() => setOpen(false)}>
+        <Link href="/" className="shrink-0 bg-[#f3f6fa] px-2 py-1" onClick={() => setOpen(false)}>
           <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-8 w-auto" />
         </Link>
         <nav className="ml-3 hidden items-center gap-0.5 lg:flex" aria-label="Navigation principale">
@@ -45,8 +45,10 @@ export function Header() {
               key={item.href}
               href={item.href}
               aria-current={active(item.href, path) ? "page" : undefined}
-              className={`nav-link px-2.5 py-1.5 text-[13px] tracking-[0.01em] ${
-                active(item.href, path) ? "font-semibold text-ink" : "text-muted hover:text-ink"
+              className={`nav-link border-b-2 px-2.5 py-1.5 text-[13px] tracking-[0.01em] ${
+                active(item.href, path)
+                  ? "border-[#e8891a] font-semibold text-[#f4f7fb]"
+                  : "border-transparent text-[#9aabbd] hover:text-[#f4f7fb]"
               }`}
             >
               {item.label}
@@ -76,7 +78,7 @@ export function Header() {
         <nav
           id="navigation-mobile"
           ref={panelRef}
-          className="absolute inset-x-0 top-full z-30 border-b border-line bg-white px-4 py-4 shadow-sm lg:hidden"
+          className="absolute inset-x-0 top-full z-30 border-b border-[#1e3044] bg-[#0c1420] px-4 py-4 lg:hidden"
           aria-label="Navigation mobile"
         >
           <form action="/nos-produits" className="mb-3">
@@ -89,7 +91,7 @@ export function Header() {
                   href={item.href}
                   aria-current={active(item.href, path) ? "page" : undefined}
                   className={`block border-l-2 px-3 py-2 text-sm ${
-                    active(item.href, path) ? "border-ink font-semibold text-ink" : "border-transparent text-muted"
+                    active(item.href, path) ? "border-[#e8891a] font-semibold text-[#f4f7fb]" : "border-transparent text-[#9aabbd]"
                   }`}
                   onClick={() => setOpen(false)}
                 >

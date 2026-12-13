@@ -1,23 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-canvas: #e8ebf0;
-  --color-well: #f3f5f8;
-  --color-ink: #1c2128;
-  --color-muted: #66707c;
-  --color-line: #e4e7ec;
-  --color-blue: #0078c8;
+  --color-canvas: #070c14;
+  --color-well: #152232;
+  --color-ink: #e8eef6;
+  --color-muted: #a8b6c6;
+  --color-line: #2a3b4e;
+  --color-blue: #8ec8ef;
   --color-orange: #e8891a;
   --font-sans: var(--font-body), "Segoe UI", sans-serif;
 }
 
 html {
   scroll-behavior: smooth;
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 body {
-  background: #dfe5ec;
+  background: #05080d;
   color: var(--color-ink);
   font-family: var(--font-sans);
   overflow-x: clip;
@@ -28,9 +28,10 @@ body {
   margin: 0.85rem auto 1.35rem;
   width: min(100% - 1.15rem, 76rem);
   overflow: clip;
-  border-radius: 0.7rem;
-  background: #fff;
-  box-shadow: 0 1px 0 rgb(14 39 68 / 0.05), 0 22px 48px rgb(14 39 68 / 0.08);
+  border: 1px solid #1b2838;
+  border-radius: 0.35rem;
+  background: #0c1420;
+  box-shadow: 0 24px 60px rgb(0 0 0 / 0.38);
 }
 
 .btn {
@@ -49,33 +50,37 @@ body {
 }
 
 .btn-primary {
-  background: #0c4f7a;
-  color: #fff;
+  background: #e8891a;
+  color: #1c1408;
 }
 
 .btn-primary:hover {
-  background: #0a4266;
+  background: #f0a04a;
 }
 
 .btn-line {
-  border-color: var(--color-line);
-  background: #fff;
-  color: var(--color-ink);
+  border-color: #3a4e64;
+  background: transparent;
+  color: #e8eef6;
 }
 
 .btn-line:hover {
-  background: var(--color-well);
+  background: #162433;
 }
 
 .field {
   width: 100%;
-  border-radius: 0.5rem;
-  border: 1px solid var(--color-line);
-  background: #fff;
+  border-radius: 0.2rem;
+  border: 1px solid #314658;
+  background: #101a28;
   padding: 0.5rem 0.75rem;
   font-size: 0.875rem;
-  color: var(--color-ink);
+  color: #e8eef6;
   outline: none;
+}
+
+.field::placeholder {
+  color: #7e90a3;
 }
 
 .field:focus-visible {
@@ -83,10 +88,24 @@ body {
 }
 
 .product-card {
-  border: 1px solid var(--color-line);
-  border-radius: 0.75rem;
-  background: #fff;
-  box-shadow: 0 1px 2px rgb(28 33 40 / 0.04);
+  --color-ink: #15202b;
+  --color-muted: #5c6b7a;
+  --color-well: #e7eef5;
+  --color-line: #d5dee8;
+  --color-blue: #0b6394;
+  border: 1px solid #d5dee8;
+  border-radius: 0.2rem;
+  background: #f4f7fb;
+  color: #15202b;
+  box-shadow: none;
+}
+
+.plate {
+  --color-ink: #15202b;
+  --color-muted: #5c6b7a;
+  --color-well: #e8eef4;
+  background: #e8eef4;
+  color: #15202b;
 }
 
 .product-cutout {
@@ -124,6 +143,6 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-blue);
+  outline: 2px solid #8ec8ef;
   outline-offset: 2px;
 }

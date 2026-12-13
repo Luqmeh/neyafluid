@@ -1,21 +1,21 @@
 .hydro {
-  --hydro-navy: #0e2744;
-  --hydro-steel: #5c6b7a;
-  --hydro-hot: #e25b2a;
-  --hydro-cold: #1d7ec8;
-  --hydro-line: #d7dee6;
+  --hydro-navy: #e8eef6;
+  --hydro-steel: #9aabbd;
+  --hydro-hot: #e8891a;
+  --hydro-cold: #3d9adf;
+  --hydro-line: #243448;
   --flow-duration: 4.6s;
-  background: #f6f8fa;
+  background: transparent;
   color: var(--hydro-navy);
 }
 
 .hydro-stage {
   padding: 2.75rem 1.25rem 2.25rem;
-  background-color: #f3f6f8;
+  background-color: #0a121c;
   background-image:
-    linear-gradient(rgb(14 39 68 / 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(14 39 68 / 0.04) 1px, transparent 1px);
-  background-size: 36px 36px;
+    linear-gradient(rgb(180 200 220 / 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(180 200 220 / 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
   border-bottom: 1px solid var(--hydro-line);
 }
 
@@ -38,7 +38,7 @@
 
 .hydro-lead {
   max-width: 40rem;
-  color: #3d4c5c;
+  color: #b7c4d2;
   font-size: 0.975rem;
   line-height: 1.65;
 }
@@ -54,7 +54,13 @@
 
 .hydro-more { margin-top: 1.15rem; }
 
-.hydro-link:hover { color: #0c4f7a; }
+.hydro-link:hover { color: #f0a04a; }
+
+a.hydro-link.hydro-aside {
+  display: flex;
+  width: fit-content;
+  margin-top: 0.85rem;
+}
 
 .hydro-block {
   padding: 3.5rem 1.25rem;
@@ -62,27 +68,44 @@
 
 .hydro-block + .hydro-block { border-top: 1px solid var(--hydro-line); }
 
-.hydro-matrix {
-  display: grid;
-  margin-top: 1.75rem;
+.hydro-index {
+  margin-top: 1.5rem;
   border-top: 1px solid var(--hydro-line);
-  border-left: 1px solid var(--hydro-line);
-  background: #fff;
 }
 
-.hydro-cell {
-  display: flex;
-  height: 100%;
-  min-height: 7.25rem;
-  flex-direction: column;
-  justify-content: center;
-  border-right: 1px solid var(--hydro-line);
+.hydro-index a {
+  display: grid;
+  gap: 0.35rem 1.5rem;
   border-bottom: 1px solid var(--hydro-line);
-  background: #fff;
-  padding: 1.2rem 1.25rem 1.3rem;
+  padding: 1.15rem 0;
 }
 
-.hydro-cell:hover { background: #f4f7fa; }
+.hydro-index a:hover .hydro-index-name { color: #f0a04a; }
+
+@media (min-width: 768px) {
+  .hydro-index a {
+    grid-template-columns: 3.25rem minmax(11rem, 16rem) minmax(0, 1fr);
+    align-items: baseline;
+  }
+}
+
+.hydro-brands {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.35rem 2.25rem;
+  margin-top: 1.75rem;
+  align-items: flex-end;
+}
+
+.hydro-brands a {
+  display: flex;
+  min-width: 7.5rem;
+  flex-direction: column;
+  gap: 0.55rem;
+  color: inherit;
+}
+
+.hydro-brands a:hover span { color: #f0a04a; }
 
 .hydro-step {
   border-top: 1px solid var(--hydro-line);
@@ -93,8 +116,8 @@
   display: grid;
   margin-top: 1.5rem;
   overflow: hidden;
-  border: 1px solid #c9d3de;
-  background: #fff;
+  border: 1px solid #2a3d52;
+  background: #0b1522;
 }
 
 .hydro-facts {
@@ -118,13 +141,16 @@
   display: block;
   width: 100%;
   height: auto;
-  background: #fbfcfd;
+  background:
+    radial-gradient(ellipse at 28% 42%, rgb(40 86 124 / 0.38), transparent 58%),
+    radial-gradient(ellipse at 76% 68%, rgb(180 90 36 / 0.1), transparent 46%),
+    #0b1522;
 }
 
 .hydro-svg text {
   font-family: var(--font-mono), ui-monospace, monospace;
   font-size: 15px;
-  fill: #0e2744;
+  fill: #d7e4f0;
 }
 
 .pipe-case,
@@ -143,7 +169,7 @@
 }
 
 .pipe-case {
-  stroke: #9aabba;
+  stroke: #3d5168;
   stroke-width: 11;
 }
 
@@ -151,10 +177,10 @@
   stroke-width: 6;
 }
 
-.pipe-chaud { stroke: #e25b2a; }
-.pipe-sanitaire { stroke: #c2412d; }
-.pipe-froid { stroke: #1d7ec8; }
-.pipe-relevage { stroke: #5c6b7a; }
+.pipe-chaud { stroke: #e8891a; }
+.pipe-sanitaire { stroke: #e25a48; }
+.pipe-froid { stroke: #3d9adf; }
+.pipe-relevage { stroke: #9aabba; }
 
 .pipe-flow {
   stroke-width: 2.4;
@@ -182,8 +208,8 @@
 }
 
 .eq { cursor: pointer; }
-.eq:focus-visible { outline: 2px solid #1d7ec8; outline-offset: 3px; }
-.eq-on { filter: drop-shadow(0 0 10px rgb(226 91 42 / 0.35)); }
+.eq:focus-visible { outline: 2px solid #8ec8ef; outline-offset: 3px; }
+.eq-on { filter: drop-shadow(0 0 14px rgb(232 137 26 / 0.5)); }
 .eq-dim { opacity: 0.28; }
 .eq-label { pointer-events: none; }
 .pulse {
@@ -195,32 +221,32 @@
 .eq-on .pulse { stroke: #e25b2a; }
 .eq-dim .pulse { opacity: 0.15; animation: none; }
 
-.plan-floor { fill: #0e2744; opacity: 0.35; }
+.plan-floor { fill: #8ea0b3; opacity: 0.45; }
 
 .hydro-technical .eq { filter: none; }
 .hydro-technical .eq-on { filter: drop-shadow(0 0 10px rgb(226 91 42 / 0.4)); }
 .hydro-technical .eq :is(path, rect, ellipse, circle):not(.pulse) {
-  fill: #f7fafc;
-  stroke: #24384d;
+  fill: #101826;
+  stroke: #c5d4e4;
   stroke-width: 1.15;
 }
 .hydro-technical .eq .eq-accent-hot:is(path, rect, ellipse, circle) {
-  fill: #fff4ee;
-  stroke: #c2412d;
+  fill: #2a1812;
+  stroke: #e8891a;
 }
 .hydro-technical .eq .eq-accent-cold:is(path, rect, ellipse, circle) {
-  fill: #f3f8fc;
-  stroke: #1a6eae;
+  fill: #10202e;
+  stroke: #3d9adf;
 }
-.hydro-technical .pipe-case { stroke: #c5d0db; stroke-width: 7; }
+.hydro-technical .pipe-case { stroke: #243448; stroke-width: 7; }
 .hydro-technical .pipe-base { stroke-width: 2.6; }
 .hydro-technical .eq-label { font-weight: 600; }
 
 .hydro-chip,
 .hydro-toggle {
-  border: 1px solid #c9d3de;
-  background: rgb(255 255 255 / 0.8);
-  color: #0e2744;
+  border: 1px solid #314658;
+  background: transparent;
+  color: #d5e0ea;
   border-radius: 0.15rem;
   padding: 0.42rem 0.7rem;
   font-size: 0.72rem;
@@ -230,13 +256,13 @@
 }
 .hydro-chip[aria-pressed="true"],
 .hydro-toggle[aria-pressed="true"] {
-  background: #0e2744;
-  border-color: #0e2744;
-  color: #fff;
+  background: #e8891a;
+  border-color: #e8891a;
+  color: #1c1408;
 }
 .hydro-panel {
-  border-top: 1px solid #c9d3de;
-  background: #f8fafb;
+  border-top: 1px solid #2a3d52;
+  background: #101a28;
   padding: 1.25rem 1.25rem 1.4rem;
   animation: panel-in 0.35s ease;
 }
@@ -260,11 +286,11 @@
     transition: background-color 0.2s ease, color 0.2s ease, opacity 0.35s ease, filter 0.35s ease, transform 0.2s ease;
   }
   .hydro-chip:hover,
-  .hydro-toggle:hover { background: #e8eef5; }
+  .hydro-toggle:hover { background: #162433; }
   .hydro-chip[aria-pressed="true"]:hover,
-  .hydro-toggle[aria-pressed="true"]:hover { background: #16385d; }
-  .eq:hover { filter: drop-shadow(0 0 8px rgb(29 126 200 / 0.4)); }
-  .eq-on:hover { filter: drop-shadow(0 0 12px rgb(226 91 42 / 0.5)); }
+  .hydro-toggle[aria-pressed="true"]:hover { background: #f0a04a; }
+  .eq:hover { filter: drop-shadow(0 0 8px rgb(62 154 223 / 0.45)); }
+  .eq-on:hover { filter: drop-shadow(0 0 16px rgb(232 137 26 / 0.6)); }
 }
 
 @media (min-width: 640px) {
@@ -277,7 +303,7 @@
   .hydro-bench { grid-template-columns: minmax(0, 1fr) 19.5rem; }
   .hydro-panel {
     border-top: 0;
-    border-left: 1px solid #c9d3de;
+    border-left: 1px solid #2a3d52;
     padding: 1.5rem 1.35rem 1.6rem;
   }
 }

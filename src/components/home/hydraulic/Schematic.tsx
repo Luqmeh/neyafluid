@@ -143,7 +143,7 @@ function Unit({
       }}
     >
       {children}
-      <circle className="pulse" cx={place.px} cy={place.py} r="7" fill="none" stroke="#1d7ec8" strokeWidth="1.5" />
+      <circle className="pulse" cx={place.px} cy={place.py} r="7" fill="none" stroke="#8ec8ef" strokeWidth="1.5" />
       <text className="eq-label" x={place.lx} y={place.ly} textAnchor="middle">
         {place.label}
       </text>

@@ -7,10 +7,10 @@ import { durationFor, equipment, familyOrder, speeds, type EquipId, type FamilyV
 import "./hydraulic.css";
 
 const legend = [
-  { label: "Chauffage", color: "#e25b2a" },
-  { label: "Eau chaude sanitaire", color: "#c2412d" },
-  { label: "Eau froide PPR", color: "#1d7ec8" },
-  { label: "Relevage", color: "#5c6b7a" },
+  { label: "Chauffage", color: "#e8891a" },
+  { label: "Eau chaude sanitaire", color: "#e25a48" },
+  { label: "Eau froide PPR", color: "#3d9adf" },
+  { label: "Relevage", color: "#9aabba" },
 ];
 
 export function HydraulicExperience({ families }: { families: FamilyView[] }) {
@@ -40,7 +40,7 @@ export function HydraulicExperience({ families }: { families: FamilyView[] }) {
 
   return (
     <section className="hydro-stage" aria-labelledby="schema-titre" style={{ ["--flow-duration" as string]: durationFor(speed) }}>
-          <p className="hydro-kicker text-[#1d7ec8]"><span className="hydro-mark" aria-hidden="true" />NeyaFluid — schéma illustratif</p>
+          <p className="hydro-kicker text-[#8ec8ef]"><span className="hydro-mark" aria-hidden="true" />NeyaFluid — schéma illustratif</p>
           <h1 id="schema-titre" className="hydro-title mt-3 max-w-3xl text-balance sm:text-[2.35rem]">
             Lire les familles hydrauliques sur une même installation.
           </h1>
@@ -80,7 +80,7 @@ export function HydraulicExperience({ families }: { families: FamilyView[] }) {
             </button>
             </div>
             <div className="flex flex-wrap items-center gap-2">
-            <span className="hydro-kicker text-[#5c6b7a]">Vitesse du dessin</span>
+            <span className="hydro-kicker text-[#9aabbd]">Vitesse du dessin</span>
             {speeds.map((item) => (
               <button
                 key={item.id}
@@ -94,7 +94,7 @@ export function HydraulicExperience({ families }: { families: FamilyView[] }) {
             ))}
             </div>
           </div>
-          <p className="mt-3 text-xs tracking-wide text-[#5c6b7a]">Éco, Nominal et Pointe règlent seulement l&apos;animation. Aucune performance n&apos;est mesurée.</p>
+          <p className="mt-3 text-xs tracking-wide text-[#9aabbd]">Éco, Nominal et Pointe règlent seulement l&apos;animation. Aucune performance n&apos;est mesurée.</p>
 
           <div className="hydro-bench">
             <div>
@@ -104,7 +104,7 @@ export function HydraulicExperience({ families }: { families: FamilyView[] }) {
             <div className="hidden md:block">
               <Schematic layout="wide" technical={technical} selectedId={selectedId} selectedCategory={selectedCategory} onSelect={selectEquipment} />
             </div>
-            <ul className="flex flex-wrap gap-x-5 gap-y-1 border-t border-[#d7dee6] px-4 py-3 text-xs tracking-wide text-[#3e4c5c]">
+            <ul className="flex flex-wrap gap-x-5 gap-y-1 border-t border-[#243448] px-4 py-3 text-xs tracking-wide text-[#b7c4d2]">
               {legend.map((item) => (
                 <li key={item.label} className="inline-flex items-center gap-2">
                   <span className="inline-block h-1.5 w-3.5" style={{ background: item.color }} />
@@ -115,10 +115,10 @@ export function HydraulicExperience({ families }: { families: FamilyView[] }) {
             </div>
 
         <aside id="hydro-panel" key={`${selectedCategory ?? "all"}-${selectedId ?? "none"}`} className="hydro-panel" aria-live="polite">
-          <p className="hydro-kicker text-[#1d7ec8]">{mark ? "Repère" : "Famille"}</p>
+          <p className="hydro-kicker text-[#8ec8ef]">{mark ? "Repère" : "Famille"}</p>
           <h2 className="mt-2 text-xl font-semibold tracking-[-0.02em]">{family ? family.name : "Installation complète"}</h2>
-          {mark ? <p className="mt-1 text-sm text-[#3e4c5c]">{mark.label}</p> : null}
-          <p className="mt-3 text-sm leading-relaxed text-[#3e4c5c]">
+          {mark ? <p className="mt-1 text-sm text-[#b7c4d2]">{mark.label}</p> : null}
+          <p className="mt-3 text-sm leading-relaxed text-[#b7c4d2]">
             {family
               ? "Les articles de cette famille se consultent dans le catalogue. Le schéma ne publie pas de caractéristiques techniques."
               : "Sélectionnez un équipement ou une famille pour isoler son circuit. Les autres repères s'estompent."}
@@ -126,18 +126,18 @@ export function HydraulicExperience({ families }: { families: FamilyView[] }) {
           {family ? (
             <dl className="hydro-facts text-sm">
               <div>
-                <dt className="hydro-kicker text-[#5c6b7a]">Catalogue</dt>
+                <dt className="hydro-kicker text-[#9aabbd]">Catalogue</dt>
                 <dd className="mt-1 font-medium">{family.countLabel}</dd>
               </div>
               {family.brands.length > 0 ? (
                 <div>
-                  <dt className="hydro-kicker text-[#5c6b7a]">Marques présentes</dt>
+                  <dt className="hydro-kicker text-[#9aabbd]">Marques présentes</dt>
                   <dd className="mt-1">{family.brands.join(" · ")}</dd>
                 </div>
               ) : null}
             </dl>
           ) : null}
-          <p className="mt-4 text-xs leading-relaxed text-[#5c6b7a]">
+          <p className="mt-4 text-xs leading-relaxed text-[#9aabbd]">
             Schéma illustratif. Il ne décrit pas une installation essayée, un stock, ni une compatibilité entre appareils.
           </p>
           <div className="mt-4 flex flex-col gap-2">
