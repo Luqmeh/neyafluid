@@ -88,24 +88,17 @@ body {
 }
 
 .product-card {
-  --color-ink: #15202b;
-  --color-muted: #5c6b7a;
-  --color-well: #e7eef5;
-  --color-line: #d5dee8;
-  --color-blue: #0b6394;
-  border: 1px solid #d5dee8;
+  border: 1px solid #2a3b4e;
   border-radius: 0.2rem;
-  background: #f4f7fb;
-  color: #15202b;
+  background: #101a28;
+  color: #e8eef6;
   box-shadow: none;
 }
 
 .plate {
-  --color-ink: #15202b;
-  --color-muted: #5c6b7a;
-  --color-well: #e8eef4;
-  background: #e8eef4;
-  color: #15202b;
+  border: 1px solid #2a3b4e;
+  background: #101a28;
+  color: #e8eef6;
 }
 
 .product-cutout {
@@ -118,7 +111,7 @@ body {
   }
 
   .product-card:hover {
-    box-shadow: 0 6px 16px rgb(28 33 40 / 0.08);
+    box-shadow: 0 10px 24px rgb(0 0 0 / 0.32);
   }
 
   .nav-link {

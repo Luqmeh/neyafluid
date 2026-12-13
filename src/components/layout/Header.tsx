@@ -36,7 +36,7 @@ export function Header() {
   return (
     <header className="relative border-b border-[#1e3044]">
       <div className="flex h-14 items-center gap-4 px-4 sm:px-6">
-        <Link href="/" className="shrink-0 bg-[#f3f6fa] px-2 py-1" onClick={() => setOpen(false)}>
+        <Link href="/" className="shrink-0" onClick={() => setOpen(false)}>
           <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-8 w-auto" />
         </Link>
         <nav className="ml-3 hidden items-center gap-0.5 lg:flex" aria-label="Navigation principale">

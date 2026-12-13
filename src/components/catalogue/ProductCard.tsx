@@ -20,7 +20,7 @@ export function ProductCard({
       <Link
         href={href}
         aria-label={`Voir le produit ${product.name}`}
-        className={`flex shrink-0 items-center justify-center bg-white ${list ? "w-28 sm:w-36" : "aspect-square w-full p-4"}`}
+        className={`flex shrink-0 items-center justify-center ${list ? "w-28 sm:w-36" : "aspect-square w-full p-4"}`}
       >
         {product.image ? (
           <SeriesPhoto image={product.image} width={list ? 140 : 320} className="max-h-full max-w-full object-contain" />
