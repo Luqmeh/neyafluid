@@ -19,10 +19,11 @@ export const site = {
 } as const;
 
 export const navigation = [
-  { href: "/solutions", label: "Solutions" },
-  { href: "/nos-produits", label: "Produits" },
-  { href: "/nos-marques", label: "Marques" },
-  { href: "/a-propos", label: "À propos" },
+  { href: "/", label: "Accueil" },
+  { href: "/a-propos", label: "L'entreprise" },
+  { href: "/solutions", label: "Nos activités" },
+  { href: "/nos-produits", label: "Nos produits" },
+  { href: "/nos-marques", label: "Nos marques" },
   { href: "/contact", label: "Contact" },
 ] as const;
 

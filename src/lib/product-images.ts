@@ -8,117 +8,117 @@ export type CatalogueImage = {
 };
 
 const unmak: CatalogueImage = {
-  src: "/images/products/chaudiere-electrique-unmak-serie.jpg",
-  width: 1920,
-  height: 890,
+  src: "/images/products/cutouts/chaudiere-electrique-unmak-serie.png",
+  width: 918,
+  height: 918,
   alt: "Visuel de série d'une chaudière Ünmak",
   series: true,
   credit: null,
 };
 
 const drafex: CatalogueImage = {
-  src: "/images/products/pompe-relevage-drafex-serie.jpg",
-  width: 1000,
-  height: 1000,
+  src: "/images/products/cutouts/pompe-relevage-drafex-serie.png",
+  width: 1023,
+  height: 1023,
   alt: "Visuel de série d'une pompe de relevage Drafex",
   series: true,
   credit: null,
 };
 
 const kodsanSimple: CatalogueImage = {
-  src: "/images/products/kodsan-preparateur-simple-serie.jpg",
-  width: 1400,
-  height: 1400,
+  src: "/images/products/cutouts/kodsan-preparateur-simple-serie.png",
+  width: 1374,
+  height: 1374,
   alt: "Visuel de série d'un préparateur Kodsan à simple serpentin",
   series: true,
   credit: "Kodsan",
 };
 
 const kodsanDouble: CatalogueImage = {
-  src: "/images/products/kodsan-preparateur-double-serie.jpg",
-  width: 1400,
-  height: 1400,
+  src: "/images/products/cutouts/kodsan-preparateur-double-serie.png",
+  width: 1373,
+  height: 1373,
   alt: "Visuel de série d'un préparateur Kodsan à double serpentin",
   series: true,
   credit: "Kodsan",
 };
 
 const kodsanStock: CatalogueImage = {
-  src: "/images/products/kodsan-stockage-serie.jpg",
-  width: 1400,
-  height: 1400,
+  src: "/images/products/cutouts/kodsan-stockage-serie.png",
+  width: 1347,
+  height: 1347,
   alt: "Visuel de série d'un ballon de stockage Kodsan",
   series: true,
   credit: "Kodsan",
 };
 
 const kodsanBuffer: CatalogueImage = {
-  src: "/images/products/kodsan-tampon-serie.jpg",
-  width: 1400,
-  height: 1400,
+  src: "/images/products/cutouts/kodsan-tampon-serie.png",
+  width: 1365,
+  height: 1365,
   alt: "Visuel de série d'un ballon tampon Kodsan",
   series: true,
   credit: "Kodsan",
 };
 
 const imeraAv: CatalogueImage = {
-  src: "/images/products/imera-pressomat-av-serie.jpg",
-  width: 338,
-  height: 612,
+  src: "/images/products/cutouts/imera-pressomat-av-serie.png",
+  width: 660,
+  height: 660,
   alt: "Visuel de série d'un réservoir vertical Imera",
   series: true,
   credit: "Imera",
 };
 
 const imeraHeating: CatalogueImage = {
-  src: "/images/products/imera-vase-chauffage-serie.jpg",
-  width: 363,
-  height: 690,
+  src: "/images/products/cutouts/imera-vase-chauffage-serie.png",
+  width: 744,
+  height: 744,
   alt: "Visuel de série d'un vase d'expansion chauffage Imera",
   series: true,
   credit: "Imera",
 };
 
 const imeraMembrane: CatalogueImage = {
-  src: "/images/products/imera-membrane-av-serie.png",
-  width: 416,
-  height: 1000,
+  src: "/images/products/cutouts/imera-membrane-av-serie.png",
+  width: 1007,
+  height: 1007,
   alt: "Visuel de série d'une membrane de rechange Imera",
   series: true,
   credit: "Imera",
 };
 
 const imeraGauge: CatalogueImage = {
-  src: "/images/products/imera-manometre-serie.png",
-  width: 924,
-  height: 1284,
+  src: "/images/products/cutouts/imera-manometre-serie.png",
+  width: 1374,
+  height: 1374,
   alt: "Visuel de série d'un manomètre Imera",
   series: true,
   credit: "Imera",
 };
 
 const grincor: CatalogueImage = {
-  src: "/images/products/baico-grincor-serie.jpg",
-  width: 500,
-  height: 500,
+  src: "/images/products/cutouts/baico-grincor-serie.png",
+  width: 359,
+  height: 359,
   alt: "Visuel de série d'une pompe broyeur Baico Grincor",
   series: true,
   credit: "Baico",
 };
 
 const baicoCpd2560180: CatalogueImage = {
-  src: "/images/products/baico-cpd-25-60-180.jpg",
-  width: 800,
-  height: 800,
+  src: "/images/products/cutouts/baico-cpd-25-60-180.png",
+  width: 787,
+  height: 787,
   alt: "Circulateur Baico CPD 25-60-180",
   series: false,
   credit: "Baico",
 };
 
 const nironTubes: CatalogueImage = {
-  src: "/images/products/niron-tubes-serie.jpg",
-  width: 767,
-  height: 600,
+  src: "/images/products/cutouts/niron-tubes-serie.png",
+  width: 756,
+  height: 756,
   alt: "Visuel de série de tubes Niron",
   series: true,
   credit: "Niron, NUPI Industrie Italiane",

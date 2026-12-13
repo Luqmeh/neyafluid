@@ -8,6 +8,7 @@ import { navigation } from "@/lib/site";
 import { Logo } from "./Logo";
 
 function active(href: string, path: string) {
+  if (href === "/") return path === "/";
   return path === href || path.startsWith(`${href}/`);
 }
 
@@ -44,7 +45,7 @@ export function Header() {
               key={item.href}
               href={item.href}
               aria-current={active(item.href, path) ? "page" : undefined}
-              className={`rounded-md px-2.5 py-1.5 text-[13px] ${
+              className={`nav-link rounded-md px-2 py-1.5 text-[13px] ${
                 active(item.href, path) ? "bg-well font-medium text-ink" : "text-muted hover:bg-well hover:text-ink"
               }`}
             >
@@ -52,11 +53,11 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <form action="/nos-produits" className="relative ml-auto hidden w-44 sm:block lg:w-52">
+        <form action="/nos-produits" className="relative ml-auto hidden w-40 xl:block">
           <Search aria-hidden="true" size={14} className="pointer-events-none absolute top-1/2 left-2.5 -translate-y-1/2 text-muted" />
           <input name="q" type="search" placeholder="Rechercher" aria-label="Rechercher dans le catalogue" className="field h-8 pl-8 text-[13px]" />
         </form>
-        <Link href="/contact" className="btn btn-primary hidden sm:inline-flex">
+        <Link href="/contact" className="btn btn-primary ml-auto hidden sm:inline-flex xl:ml-0">
           Demander un devis
         </Link>
         <button

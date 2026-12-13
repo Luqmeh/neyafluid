@@ -20,7 +20,7 @@ export function SeriesPhoto({
       height={Math.round((width * image.height) / image.width)}
       sizes={`${width}px`}
       loading="eager"
-      className={className}
+      className={`${className}${image.src.includes("/cutouts/") ? " product-cutout" : ""}`}
     />
   );
 }

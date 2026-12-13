@@ -1,36 +1,33 @@
-# Interface catalogue B2B — décembre 2026
+# Page d'accueil entreprise — décembre 2026
 
-Nouvelle interface, indépendante des directions précédentes. Fond gris clair, coque blanche arrondie, navigation compacte, titres sans-serif, filtres à gauche et grille de produits. Rien n'a été commité ni déployé.
+La page `/` est une page d'entreprise. Elle ne montre plus d'articles. Le catalogue reste sur `/nos-produits`. Rien n'a été commité ni déployé.
 
-## Système
+## Accueil
 
-Blanc, gris `#e8ebf0` et `#f3f5f8`, texte `#1c2128`, filets fins, coins arrondis, ombre légère. Bleu du logo `#0078c8` pour les liens et le bouton de devis. Typographie Inter. Le logo officiel reste inchangé.
+Huit sections : identité, présentation de NeyaFluid — Industriel & Bâtiment, quatre domaines, approche commerciale, fabricants du catalogue, appel vers le catalogue, contact, pied de page inchangé dans son rôle.
 
-## Catalogue
+Le visuel d'ouverture et les panneaux de domaines sont des compositions graphiques. Aucune photographie de produit. Les textes restent sur les faits confirmés : fourniture à Casablanca, clientèle professionnelle au Maroc, devis sur demande. Pas d'historique, d'effectif, de certification ni de position de marché inventés.
 
-Page Produits : titre, court texte, puis « Tous les produits ». À partir de 1024 px, colonne de filtres fixe (marque et famille) et trois colonnes de cartes. À 768 et 390 px, deux colonnes et un tiroir Filtres. Recherche, tri, bascule grille/liste, effacement des filtres. Chaque carte a une zone d'image carrée, la marque, le nom, la description fiable, « Voir le produit » et « Demander un devis ». Sans photo : « Photo non disponible ».
+Les fabricants affichés sont ceux du catalogue. Logos uniquement pour Ünmak et Ferco. NeyaFluid n'est pas présenté comme un fabricant de cette liste.
 
-## Reste du site
+## Navigation
 
-Accueil avec recherche, quatre secteurs, articles en vue, fabricants, présentation et devis. Solutions, familles, fiches, marques, à propos et contact utilisent la même coque. La fiche montre l'image, la marque, la famille, la description confirmée, le devis WhatsApp et trois articles de la même famille.
+Accueil, L'entreprise, Nos activités, Nos produits, Nos marques, Contact. « Nos produits » ouvre `/nos-produits`. « Découvrir le catalogue » aussi. « Découvrir l'entreprise » ouvre `/a-propos`.
 
-## Données conservées
+Le catalogue, les fiches, les filtres, les images détourées, les légendes et le formulaire WhatsApp n'ont pas été refaits.
 
-76 articles, huit familles, URL existantes, légende de série exacte, crédit photo, formulaire WhatsApp `wa.me/212661641260`, SEO, canoniques, sitemap et robots. Aucun prix ajouté.
+## Mouvement
 
-## Publication
-
-Commit `d5ab9d2a509be92c386e404069722223503ddfff` — « Rebuild NeyaFluid B2B product catalogue ». Poussé sur `origin main` sans réécriture de l'historique. Pas de déploiement manuel ni de changement DNS.
+Entrées de section au défilement et révélation du visuel d'ouverture. Le contenu de l'ouverture est visible tout de suite. Avec `prefers-reduced-motion`, ces animations sont coupées et les sections restent opaques.
 
 ## Vérification
 
-- TypeScript, ESLint et build : réussis, 108 pages.
-- Chromium à 390, 768, 1024 et 1440 : pas de défilement horizontal.
-- Recherche « baico » : 19. Famille circulateurs en plus : 11. Effacement : 76.
-- Fiche exacte Baico : pas de légende de série, « Source : Baico ».
-- Fiche Ünmak : « Visuel de série, sans modèle lisible sur la photo. »
-- Menu mobile, tiroir de filtres et formulaire WhatsApp vérifiés.
+TypeScript, ESLint et build : réussis, 108 pages.
 
-## Limites
+Chromium à 390, 768, 1024 et 1440 : pas de défilement horizontal. Aucun article, aucune photo produit, aucune carte produit sur `/`.
 
-56 articles restent sans photographie. La salle de bain n'a pas d'image publiée. La page catalogue lit `?q=` et se rend à la demande. En local, l'adresse canonique retombe sur `http://localhost:3000`.
+- « Découvrir le catalogue » ouvre `/nos-produits` : 76 articles, 19 détourages, 56 sans photo.
+- Fiche Baico CPD 25-60-180 : pas de légende de série, « Source : Baico », image détourée.
+- Menu mobile vers L'entreprise, navigation vers Nos activités.
+- Téléphone `tel:+212661641260`, WhatsApp `https://wa.me/212661641260`.
+- Mouvement réduit : animations à `none`, opacité 1.
