@@ -3,13 +3,108 @@
   --hydro-steel: #5c6b7a;
   --hydro-hot: #e25b2a;
   --hydro-cold: #1d7ec8;
+  --hydro-line: #d7dee6;
   --flow-duration: 4.6s;
-  background-color: #f4f7fb;
-  background-image:
-    linear-gradient(rgb(14 39 68 / 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(14 39 68 / 0.045) 1px, transparent 1px);
-  background-size: 22px 22px;
+  background: #f6f8fa;
   color: var(--hydro-navy);
+}
+
+.hydro-stage {
+  padding: 2.75rem 1.25rem 2.25rem;
+  background-color: #f3f6f8;
+  background-image:
+    linear-gradient(rgb(14 39 68 / 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(14 39 68 / 0.04) 1px, transparent 1px);
+  background-size: 36px 36px;
+  border-bottom: 1px solid var(--hydro-line);
+}
+
+.hydro-mark {
+  display: inline-block;
+  width: 1.35rem;
+  height: 2px;
+  margin-right: 0.65rem;
+  background: #e8891a;
+  vertical-align: middle;
+}
+
+.hydro-title {
+  margin-top: 0.55rem;
+  font-size: 1.7rem;
+  line-height: 1.15;
+  letter-spacing: -0.028em;
+  font-weight: 600;
+}
+
+.hydro-lead {
+  max-width: 40rem;
+  color: #3d4c5c;
+  font-size: 0.975rem;
+  line-height: 1.65;
+}
+
+.hydro-link {
+  display: inline-flex;
+  border-bottom: 1px solid #e8891a;
+  padding-bottom: 0.12rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--hydro-navy);
+}
+
+.hydro-more { margin-top: 1.15rem; }
+
+.hydro-link:hover { color: #0c4f7a; }
+
+.hydro-block {
+  padding: 3.5rem 1.25rem;
+}
+
+.hydro-block + .hydro-block { border-top: 1px solid var(--hydro-line); }
+
+.hydro-matrix {
+  display: grid;
+  margin-top: 1.75rem;
+  border-top: 1px solid var(--hydro-line);
+  border-left: 1px solid var(--hydro-line);
+  background: #fff;
+}
+
+.hydro-cell {
+  display: flex;
+  height: 100%;
+  min-height: 7.25rem;
+  flex-direction: column;
+  justify-content: center;
+  border-right: 1px solid var(--hydro-line);
+  border-bottom: 1px solid var(--hydro-line);
+  background: #fff;
+  padding: 1.2rem 1.25rem 1.3rem;
+}
+
+.hydro-cell:hover { background: #f4f7fa; }
+
+.hydro-step {
+  border-top: 1px solid var(--hydro-line);
+  padding-top: 1.1rem;
+}
+
+.hydro-bench {
+  display: grid;
+  margin-top: 1.5rem;
+  overflow: hidden;
+  border: 1px solid #c9d3de;
+  background: #fff;
+}
+
+.hydro-facts {
+  margin-top: 1.15rem;
+  border-top: 1px solid var(--hydro-line);
+}
+
+.hydro-facts > div {
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--hydro-line);
 }
 
 .hydro-kicker {
@@ -23,9 +118,7 @@
   display: block;
   width: 100%;
   height: auto;
-  background:
-    radial-gradient(circle at 20% 10%, rgb(255 255 255 / 0.8), transparent 42%),
-    linear-gradient(#f7fafc, #eef3f8);
+  background: #fbfcfd;
 }
 
 .hydro-svg text {
@@ -125,13 +218,14 @@
 
 .hydro-chip,
 .hydro-toggle {
-  border: 1px solid #d5dde6;
-  background: #fff;
+  border: 1px solid #c9d3de;
+  background: rgb(255 255 255 / 0.8);
   color: #0e2744;
-  border-radius: 999px;
-  padding: 0.4rem 0.75rem;
-  font-size: 0.75rem;
+  border-radius: 0.15rem;
+  padding: 0.42rem 0.7rem;
+  font-size: 0.72rem;
   font-weight: 600;
+  letter-spacing: 0.01em;
   line-height: 1.2;
 }
 .hydro-chip[aria-pressed="true"],
@@ -141,6 +235,9 @@
   color: #fff;
 }
 .hydro-panel {
+  border-top: 1px solid #c9d3de;
+  background: #f8fafb;
+  padding: 1.25rem 1.25rem 1.4rem;
   animation: panel-in 0.35s ease;
 }
 
@@ -168,6 +265,21 @@
   .hydro-toggle[aria-pressed="true"]:hover { background: #16385d; }
   .eq:hover { filter: drop-shadow(0 0 8px rgb(29 126 200 / 0.4)); }
   .eq-on:hover { filter: drop-shadow(0 0 12px rgb(226 91 42 / 0.5)); }
+}
+
+@media (min-width: 640px) {
+  .hydro-stage { padding: 3.4rem 2rem 2.6rem; }
+  .hydro-block { padding: 4.25rem 2rem; }
+  .hydro-title { font-size: 2rem; }
+}
+
+@media (min-width: 1280px) {
+  .hydro-bench { grid-template-columns: minmax(0, 1fr) 19.5rem; }
+  .hydro-panel {
+    border-top: 0;
+    border-left: 1px solid #c9d3de;
+    padding: 1.5rem 1.35rem 1.6rem;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {

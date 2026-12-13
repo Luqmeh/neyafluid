@@ -39,14 +39,14 @@ export function Header() {
         <Link href="/" className="shrink-0" onClick={() => setOpen(false)}>
           <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-8 w-auto" />
         </Link>
-        <nav className="ml-2 hidden items-center gap-1 lg:flex" aria-label="Navigation principale">
+        <nav className="ml-3 hidden items-center gap-0.5 lg:flex" aria-label="Navigation principale">
           {navigation.map((item) => (
             <Link
               key={item.href}
               href={item.href}
               aria-current={active(item.href, path) ? "page" : undefined}
-              className={`nav-link rounded-md px-2 py-1.5 text-[13px] ${
-                active(item.href, path) ? "bg-well font-medium text-ink" : "text-muted hover:bg-well hover:text-ink"
+              className={`nav-link px-2.5 py-1.5 text-[13px] tracking-[0.01em] ${
+                active(item.href, path) ? "font-semibold text-ink" : "text-muted hover:text-ink"
               }`}
             >
               {item.label}
@@ -88,7 +88,9 @@ export function Header() {
                 <Link
                   href={item.href}
                   aria-current={active(item.href, path) ? "page" : undefined}
-                  className="block rounded-md px-2 py-2 text-sm"
+                  className={`block border-l-2 px-3 py-2 text-sm ${
+                    active(item.href, path) ? "border-ink font-semibold text-ink" : "border-transparent text-muted"
+                  }`}
                   onClick={() => setOpen(false)}
                 >
                   {item.label}

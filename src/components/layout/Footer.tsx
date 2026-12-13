@@ -7,8 +7,8 @@ export function Footer() {
   const sectors = getSectors();
 
   return (
-    <footer className="border-t border-line">
-      <div className="grid gap-8 px-4 py-8 sm:px-6 md:grid-cols-3">
+    <footer className="border-t border-line bg-[#f7f9fb]">
+      <div className="grid gap-10 px-5 py-10 sm:px-8 md:grid-cols-3">
         <div>
           <Logo alt="" height={28} />
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted">
@@ -16,7 +16,7 @@ export function Footer() {
           </p>
         </div>
         <div className="text-sm">
-          <h2 className="font-semibold">Navigation</h2>
+          <h2 className="text-xs font-semibold tracking-[0.14em] text-ink uppercase">Navigation</h2>
           <ul className="mt-2 space-y-1.5">
             {navigation.map((item) => (
               <li key={item.href}>
@@ -28,7 +28,7 @@ export function Footer() {
           </ul>
         </div>
         <div className="text-sm">
-          <h2 className="font-semibold">Contact</h2>
+          <h2 className="text-xs font-semibold tracking-[0.14em] text-ink uppercase">Contact</h2>
           <address className="mt-2 space-y-1 not-italic text-muted">
             {site.addressLines.map((line) => (
               <span key={line} className="block">
@@ -43,7 +43,7 @@ export function Footer() {
               <span className="sr-only">, nouvel onglet</span>
             </a>
           </address>
-          <h2 className="mt-5 font-semibold">Secteurs</h2>
+          <h2 className="mt-6 text-xs font-semibold tracking-[0.14em] text-ink uppercase">Secteurs</h2>
           <ul className="mt-2 space-y-1.5">
             {sectors.map((sector) => (
               <li key={sector.id}>

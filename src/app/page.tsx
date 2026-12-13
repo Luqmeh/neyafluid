@@ -61,30 +61,30 @@ export default function HomePage() {
     <div className={`hydro ${mono.variable}`}>
       <HydraulicExperience families={families()} />
 
-      <section className="hydro-reveal border-t border-[#d5dde6] px-4 py-12 sm:px-6" aria-labelledby="entreprise-titre">
+      <section className="hydro-block hydro-reveal" aria-labelledby="entreprise-titre">
         <p className="hydro-kicker text-[#5c6b7a]">Présentation</p>
-        <h2 id="entreprise-titre" className="mt-2 max-w-xl text-2xl font-semibold tracking-tight">
+        <h2 id="entreprise-titre" className="hydro-title max-w-xl">
           {site.name} — {site.tagline}
         </h2>
-        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#3e4c5c] sm:text-base">
+        <p className="hydro-lead mt-4">
           NeyaFluid fournit, depuis Casablanca, des équipements de plomberie, de chauffage, de pompage et de bâtiment à
           une clientèle professionnelle au Maroc. Chaque devis est établi sur demande.
         </p>
-        <Link href="/a-propos" className="mt-4 inline-flex text-sm font-semibold text-[#1d7ec8] hover:underline">
+        <Link href="/a-propos" className="hydro-link hydro-more">
           Découvrir l&apos;entreprise
         </Link>
       </section>
 
-      <section className="hydro-reveal border-t border-[#d5dde6] px-4 py-12 sm:px-6" aria-labelledby="domaines-titre">
+      <section className="hydro-block hydro-reveal" aria-labelledby="domaines-titre">
         <p className="hydro-kicker text-[#5c6b7a]">Domaines</p>
-        <h2 id="domaines-titre" className="mt-2 text-2xl font-semibold tracking-tight">
+        <h2 id="domaines-titre" className="hydro-title">
           Quatre domaines d&apos;activité
         </h2>
-        <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+        <ul className="hydro-matrix sm:grid-cols-2">
           {sectors.map((sector) => (
             <li key={sector.id}>
-              <Link href={`/solutions#${sector.id}`} className="block h-full rounded-xl border border-[#d5dde6] bg-white p-4">
-                <span className="text-base font-semibold">{sector.name}</span>
+              <Link href={`/solutions#${sector.id}`} className="hydro-cell">
+                <span className="text-base font-semibold tracking-[-0.01em]">{sector.name}</span>
                 <span className="mt-2 block text-sm leading-relaxed text-[#3e4c5c]">{sector.text}</span>
               </Link>
             </li>
@@ -92,22 +92,22 @@ export default function HomePage() {
         </ul>
       </section>
 
-      <section className="hydro-reveal border-t border-[#d5dde6] px-4 py-12 sm:px-6" aria-labelledby="marques-titre">
+      <section className="hydro-block hydro-reveal" aria-labelledby="marques-titre">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <p className="hydro-kicker text-[#5c6b7a]">Marques</p>
-            <h2 id="marques-titre" className="mt-2 text-2xl font-semibold tracking-tight">
+            <h2 id="marques-titre" className="hydro-title">
               Fabricants du catalogue
             </h2>
           </div>
-          <Link href="/nos-marques" className="text-sm font-semibold text-[#1d7ec8] hover:underline">
+          <Link href="/nos-marques" className="hydro-link">
             Toutes les marques
           </Link>
         </div>
-        <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+        <ul className="hydro-matrix grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
           {manufacturers.map((brand) => (
             <li key={brand.id}>
-              <Link href={`/nos-marques/${brand.id}`} className="flex h-full min-h-24 flex-col justify-center rounded-xl border border-[#d5dde6] bg-white p-4">
+              <Link href={`/nos-marques/${brand.id}`} className="hydro-cell min-h-28">
                 {brand.logo ? (
                   <span className="flex h-8 items-center">
                     <BrandMark brand={brand} height={26} />
@@ -120,37 +120,37 @@ export default function HomePage() {
         </ul>
       </section>
 
-      <section className="hydro-reveal border-t border-[#d5dde6] px-4 py-12 sm:px-6" aria-labelledby="approche-titre">
+      <section className="hydro-block hydro-reveal" aria-labelledby="approche-titre">
         <p className="hydro-kicker text-[#5c6b7a]">Approche</p>
-        <h2 id="approche-titre" className="mt-2 max-w-xl text-2xl font-semibold tracking-tight">
+        <h2 id="approche-titre" className="hydro-title max-w-xl">
           Du repérage au devis
         </h2>
-        <ol className="mt-6 grid gap-3 lg:grid-cols-3">
+        <ol className="mt-8 grid gap-8 lg:grid-cols-3">
           {approach.map((item, index) => (
-            <li key={item.title} className="rounded-xl border border-[#d5dde6] bg-white p-4">
+            <li key={item.title} className="hydro-step">
               <p className="hydro-kicker text-[#1d7ec8]">0{index + 1}</p>
-              <h3 className="mt-2 text-base font-semibold">{item.title}</h3>
+              <h3 className="mt-3 text-base font-semibold tracking-[-0.01em]">{item.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-[#3e4c5c]">{item.text}</p>
             </li>
           ))}
         </ol>
       </section>
 
-      <section className="hydro-reveal border-t border-[#d5dde6] px-4 py-12 sm:px-6" aria-labelledby="contact-titre">
+      <section className="hydro-block hydro-reveal" aria-labelledby="contact-titre">
         <p className="hydro-kicker text-[#5c6b7a]">Contact</p>
-        <h2 id="contact-titre" className="mt-2 text-2xl font-semibold tracking-tight">
+        <h2 id="contact-titre" className="hydro-title">
           Échanger avec NeyaFluid
         </h2>
-        <div className="mt-6 grid gap-6 rounded-xl border border-[#d5dde6] bg-white p-5 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center">
+        <div className="mt-8 grid gap-8 border-t border-[#d7dee6] pt-6 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
           <address className="not-italic text-sm leading-relaxed">
-            <a href={`tel:${site.phoneTel}`} className="text-lg font-semibold text-[#1d7ec8]">
+            <a href={`tel:${site.phoneTel}`} className="text-2xl font-semibold tracking-[-0.03em] text-[#0e2744]">
               {site.phoneDisplay}
             </a>
             <a href={site.whatsappUrl} target="_blank" rel="noopener noreferrer" className="mt-2 block font-medium hover:underline">
               wa.me/212661641260
               <span className="sr-only">, nouvel onglet</span>
             </a>
-            <span className="mt-3 block text-[#3e4c5c]">
+            <span className="mt-4 block text-[#3e4c5c]">
               {site.addressLines.map((line) => (
                 <span key={line} className="block">
                   {line}
