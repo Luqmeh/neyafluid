@@ -1,0 +1,207 @@
+.hydro {
+  --hydro-navy: #0e2744;
+  --hydro-steel: #5c6b7a;
+  --hydro-hot: #e25b2a;
+  --hydro-cold: #1d7ec8;
+  --flow-duration: 4.6s;
+  background-color: #f4f7fb;
+  background-image:
+    linear-gradient(rgb(14 39 68 / 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(14 39 68 / 0.045) 1px, transparent 1px);
+  background-size: 22px 22px;
+  color: var(--hydro-navy);
+}
+
+.hydro-kicker {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hydro-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background:
+    radial-gradient(circle at 20% 10%, rgb(255 255 255 / 0.8), transparent 42%),
+    linear-gradient(#f7fafc, #eef3f8);
+}
+
+.hydro-svg text {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 15px;
+  fill: #0e2744;
+}
+
+.pipe-case,
+.pipe-base,
+.pipe-flow {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.pipe-case,
+.pipe-base {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: pipe-draw 1.35s ease forwards;
+}
+
+.pipe-case {
+  stroke: #9aabba;
+  stroke-width: 11;
+}
+
+.pipe-base {
+  stroke-width: 6;
+}
+
+.pipe-chaud { stroke: #e25b2a; }
+.pipe-sanitaire { stroke: #c2412d; }
+.pipe-froid { stroke: #1d7ec8; }
+.pipe-relevage { stroke: #5c6b7a; }
+
+.pipe-flow {
+  stroke-width: 2.4;
+  stroke: #fff;
+  opacity: 0;
+  animation:
+    pipe-show 0.35s ease 1.2s forwards,
+    pipe-march var(--flow-duration) linear 1.2s infinite;
+}
+
+.pipe-chaud-flow,
+.pipe-sanitaire-flow { stroke-dasharray: 8 12; }
+.pipe-froid-flow { stroke-dasharray: 3 15; }
+.pipe-relevage-flow { stroke-dasharray: 2 16; }
+.pipe-sanitaire-flow { animation-duration: 0.35s, calc(var(--flow-duration) * 0.72); }
+.pipe-froid-flow { animation-duration: 0.35s, calc(var(--flow-duration) * 1.15); }
+
+.pipe-off { opacity: 0.22; }
+.pipe-on { opacity: 1; }
+.pipe-case,
+.pipe-base,
+.pipe-flow,
+.eq {
+  transition: opacity 0.35s ease, filter 0.35s ease;
+}
+
+.eq { cursor: pointer; }
+.eq:focus-visible { outline: 2px solid #1d7ec8; outline-offset: 3px; }
+.eq-on { filter: drop-shadow(0 0 10px rgb(226 91 42 / 0.35)); }
+.eq-dim { opacity: 0.28; }
+.eq-label { pointer-events: none; }
+.pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: hydro-pulse 2.2s ease-in-out infinite;
+  pointer-events: none;
+}
+.eq-on .pulse { stroke: #e25b2a; }
+.eq-dim .pulse { opacity: 0.15; animation: none; }
+
+.plan-floor { fill: #0e2744; opacity: 0.35; }
+
+.hydro-technical .eq { filter: none; }
+.hydro-technical .eq-on { filter: drop-shadow(0 0 10px rgb(226 91 42 / 0.4)); }
+.hydro-technical .eq :is(path, rect, ellipse, circle):not(.pulse) {
+  fill: #f7fafc;
+  stroke: #24384d;
+  stroke-width: 1.15;
+}
+.hydro-technical .eq .eq-accent-hot:is(path, rect, ellipse, circle) {
+  fill: #fff4ee;
+  stroke: #c2412d;
+}
+.hydro-technical .eq .eq-accent-cold:is(path, rect, ellipse, circle) {
+  fill: #f3f8fc;
+  stroke: #1a6eae;
+}
+.hydro-technical .pipe-case { stroke: #c5d0db; stroke-width: 7; }
+.hydro-technical .pipe-base { stroke-width: 2.6; }
+.hydro-technical .eq-label { font-weight: 600; }
+
+.hydro-chip,
+.hydro-toggle {
+  border: 1px solid #d5dde6;
+  background: #fff;
+  color: #0e2744;
+  border-radius: 999px;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.hydro-chip[aria-pressed="true"],
+.hydro-toggle[aria-pressed="true"] {
+  background: #0e2744;
+  border-color: #0e2744;
+  color: #fff;
+}
+.hydro-panel {
+  animation: panel-in 0.35s ease;
+}
+
+@keyframes pipe-draw { to { stroke-dashoffset: 0; } }
+@keyframes pipe-show { to { opacity: 0.95; } }
+@keyframes pipe-march { to { stroke-dashoffset: -120; } }
+@keyframes hydro-pulse {
+  0%, 100% { opacity: 0.9; }
+  50% { opacity: 0.2; }
+}
+@keyframes panel-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .hydro-chip,
+  .hydro-toggle,
+  .eq {
+    transition: background-color 0.2s ease, color 0.2s ease, opacity 0.35s ease, filter 0.35s ease, transform 0.2s ease;
+  }
+  .hydro-chip:hover,
+  .hydro-toggle:hover { background: #e8eef5; }
+  .hydro-chip[aria-pressed="true"]:hover,
+  .hydro-toggle[aria-pressed="true"]:hover { background: #16385d; }
+  .eq:hover { filter: drop-shadow(0 0 8px rgb(29 126 200 / 0.4)); }
+  .eq-on:hover { filter: drop-shadow(0 0 12px rgb(226 91 42 / 0.5)); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .hydro-reveal {
+      animation: panel-in 0.6s ease both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 22%;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pipe-case,
+  .pipe-base {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  .pipe-flow,
+  .pulse,
+  .hydro-panel,
+  .hydro-reveal {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  .pipe-flow { opacity: 0; }
+  .eq,
+  .hydro-chip,
+  .hydro-toggle,
+  .pipe-case,
+  .pipe-base,
+  .pipe-on,
+  .pipe-off {
+    transition: none;
+  }
+}

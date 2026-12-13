@@ -1,33 +1,31 @@
-# Page d'accueil entreprise — décembre 2026
+# Accueil hydraulique — décembre 2026
 
-La page `/` est une page d'entreprise. Elle ne montre plus d'articles. Le catalogue reste sur `/nos-produits`. Rien n'a été commité ni déployé.
+La page `/` est un schéma illustratif d'installation. Le catalogue reste sur `/nos-produits`. Rien n'a été déployé.
 
-## Accueil
+## Schéma
 
-Huit sections : identité, présentation de NeyaFluid — Industriel & Bâtiment, quatre domaines, approche commerciale, fabricants du catalogue, appel vers le catalogue, contact, pied de page inchangé dans son rôle.
+Sept repères : chaudière électrique, ballon ECS, ballon tampon, vase d'expansion, circulateur, pompe de relevage, réseau PPR. Les meubles de salle de bain restent dans la navigation et le catalogue, hors du dessin.
 
-Le visuel d'ouverture et les panneaux de domaines sont des compositions graphiques. Aucune photographie de produit. Les textes restent sur les faits confirmés : fourniture à Casablanca, clientèle professionnelle au Maroc, devis sur demande. Pas d'historique, d'effectif, de certification ni de position de marché inventés.
+Le tracé relie ces familles. Il ne décrit pas une installation essayée et ne garantit aucune compatibilité. Le panneau n'affiche que le nom de famille du catalogue, le rôle du repère, le nombre d'articles calculé, et les marques réellement présentes. Pas de puissance, de pression, de température, de stock, de prix, de certification ni de document inventé.
 
-Les fabricants affichés sont ceux du catalogue. Logos uniquement pour Ünmak et Ferco. NeyaFluid n'est pas présenté comme un fabricant de cette liste.
+Les boutons de famille, les repères du dessin et le retour « Installation complète » restent synchronisés. « Schéma » et « Technique » changent le rendu. Éco, Nominal et Pointe ne changent que la vitesse du dessin.
 
-## Navigation
+Sur téléphone, le schéma est une colonne. À partir de 768 px, il est en largeur.
 
-Accueil, L'entreprise, Nos activités, Nos produits, Nos marques, Contact. « Nos produits » ouvre `/nos-produits`. « Découvrir le catalogue » aussi. « Découvrir l'entreprise » ouvre `/a-propos`.
+## Sous le schéma
 
-Le catalogue, les fiches, les filtres, les images détourées, les légendes et le formulaire WhatsApp n'ont pas été refaits.
-
-## Mouvement
-
-Entrées de section au défilement et révélation du visuel d'ouverture. Le contenu de l'ouverture est visible tout de suite. Avec `prefers-reduced-motion`, ces animations sont coupées et les sections restent opaques.
+Présentation, quatre domaines (lien vers `/solutions`), fabricants du catalogue sans NeyaFluid, approche, contact. Logos uniquement pour Ünmak et Ferco. Téléphone `tel:+212661641260`, WhatsApp `https://wa.me/212661641260`. Le devis d'une famille ouvre le message WhatsApp existant.
 
 ## Vérification
 
 TypeScript, ESLint et build : réussis, 108 pages.
 
-Chromium à 390, 768, 1024 et 1440 : pas de défilement horizontal. Aucun article, aucune photo produit, aucune carte produit sur `/`.
+Chromium à 390, 768, 1024 et 1440 : pas de défilement horizontal.
 
-- « Découvrir le catalogue » ouvre `/nos-produits` : 76 articles, 19 détourages, 56 sans photo.
+- Sept repères : le panneau, le lien de famille et le devis WhatsApp suivent la sélection. Les autres repères s'estompent.
+- Six familles : les deux ballons s'allument ensemble pour « Ballons et préparateurs ECS ».
+- Éco 9 s, Nominal 4,6 s, Pointe 2,3 s.
+- Mouvement réduit : tuyaux tracés, particules arrêtées, opacité des sections à 1.
+- Menu mobile vers L'entreprise.
+- `/nos-produits` : 76 articles, 19 détourages, 56 sans photo.
 - Fiche Baico CPD 25-60-180 : pas de légende de série, « Source : Baico », image détourée.
-- Menu mobile vers L'entreprise, navigation vers Nos activités.
-- Téléphone `tel:+212661641260`, WhatsApp `https://wa.me/212661641260`.
-- Mouvement réduit : animations à `none`, opacité 1.
