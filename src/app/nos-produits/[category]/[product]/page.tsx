@@ -34,7 +34,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
     .slice(0, 3);
 
   return (
-    <section className="px-4 py-6 sm:px-6">
+    <section className="page-gutter py-6">
       <nav aria-label="Fil d'Ariane" className="text-sm text-muted">
         <Link href="/nos-produits" className="hover:text-blue">
           Catalogue
@@ -44,7 +44,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
           {product.categoryName}
         </Link>
       </nav>
-      <div className="mt-5 grid items-start gap-6 lg:grid-cols-2">
+      <div className="mt-5 grid items-start gap-6 lg:grid-cols-[minmax(0,46rem)_minmax(20rem,1fr)]">
         <figure>
           {product.image ? (
             <div className="plate flex aspect-square items-center justify-center p-8">
@@ -103,7 +103,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
       {related.length > 0 ? (
         <div className="mt-10 border-t border-line pt-6">
           <h2 className="text-base font-semibold">Dans la même famille</h2>
-          <ul className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-3">
+          <ul className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-3 xl:grid-cols-4">
             {related.map((item) => (
               <li key={item.id}>
                 <ProductCard product={item} />

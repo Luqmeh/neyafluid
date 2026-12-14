@@ -32,7 +32,7 @@ export default async function BrandPage({ params }: BrandPageProps) {
   const products = getProductsForBrand(brand.id);
 
   return (
-    <section className="px-4 py-6 sm:px-6">
+    <section className="page-gutter py-6">
       <Link href="/nos-marques" className="text-sm text-muted hover:text-blue">
         Toutes les marques
       </Link>
@@ -44,7 +44,7 @@ export default async function BrandPage({ params }: BrandPageProps) {
         </div>
         <p className="text-sm text-muted">{articleLabel(products.length)}</p>
       </div>
-      <ul className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-3">
+      <ul className="cols-wide mt-6 grid grid-cols-2 gap-3 lg:grid-cols-3 xl:grid-cols-4">
         {products.map((product) => (
           <li key={product.id}>
             <ProductCard product={product} showCategory />

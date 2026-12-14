@@ -17,7 +17,7 @@ html {
 }
 
 body {
-  background: #05080d;
+  background: #0c1420;
   color: var(--color-ink);
   font-family: var(--font-sans);
   overflow-x: clip;
@@ -25,13 +25,38 @@ body {
 
 @layer components {
 .shell {
-  margin: 0.85rem auto 1.35rem;
-  width: min(100% - 1.15rem, 76rem);
-  overflow: clip;
-  border: 1px solid #1b2838;
-  border-radius: 0.35rem;
+  --page-gutter: 1rem;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100dvh;
+  overflow-x: clip;
   background: #0c1420;
-  box-shadow: 0 24px 60px rgb(0 0 0 / 0.38);
+}
+
+.shell > main {
+  flex: 1 0 auto;
+  min-width: 0;
+}
+
+.page-gutter {
+  padding-inline: var(--page-gutter);
+}
+
+@media (min-width: 640px) {
+  .shell { --page-gutter: 1.5rem; }
+}
+
+@media (min-width: 1024px) {
+  .shell { --page-gutter: 2rem; }
+}
+
+@media (min-width: 1280px) {
+  .shell { --page-gutter: 3rem; }
+}
+
+@media (min-width: 1536px) {
+  .shell { --page-gutter: 4rem; }
 }
 
 .btn {
@@ -138,4 +163,14 @@ body {
 :focus-visible {
   outline: 2px solid #8ec8ef;
   outline-offset: 2px;
+}
+
+@media (min-width: 1800px) {
+  .cols-wide {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .cols-brands {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
 }

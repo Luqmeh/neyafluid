@@ -10,7 +10,7 @@
 }
 
 .hydro-stage {
-  padding: 2.75rem 1.25rem 2.25rem;
+  padding: 2.75rem var(--page-gutter) 2.25rem;
   background-color: #0a121c;
   background-image:
     linear-gradient(rgb(180 200 220 / 0.045) 1px, transparent 1px),
@@ -63,7 +63,7 @@ a.hydro-link.hydro-aside {
 }
 
 .hydro-block {
-  padding: 3.5rem 1.25rem;
+  padding: 3.5rem var(--page-gutter);
 }
 
 .hydro-block + .hydro-block { border-top: 1px solid var(--hydro-line); }
@@ -84,7 +84,7 @@ a.hydro-link.hydro-aside {
 
 @media (min-width: 768px) {
   .hydro-index a {
-    grid-template-columns: 3.25rem minmax(11rem, 16rem) minmax(0, 1fr);
+    grid-template-columns: 3.25rem minmax(11rem, 18rem) minmax(0, 46rem);
     align-items: baseline;
   }
 }
@@ -294,17 +294,17 @@ a.hydro-link.hydro-aside {
 }
 
 @media (min-width: 640px) {
-  .hydro-stage { padding: 3.4rem 2rem 2.6rem; }
-  .hydro-block { padding: 4.25rem 2rem; }
+  .hydro-stage { padding-block: 3.4rem 2.6rem; }
+  .hydro-block { padding-block: 4.25rem; }
   .hydro-title { font-size: 2rem; }
 }
 
 @media (min-width: 1280px) {
-  .hydro-bench { grid-template-columns: minmax(0, 1fr) 19.5rem; }
+  .hydro-bench { grid-template-columns: minmax(0, 1fr) clamp(22rem, 28vw, 36rem); }
   .hydro-panel {
     border-top: 0;
     border-left: 1px solid #2a3d52;
-    padding: 1.5rem 1.35rem 1.6rem;
+    padding: 1.75rem clamp(1.35rem, 2vw, 2.25rem) 2rem;
   }
 }
 

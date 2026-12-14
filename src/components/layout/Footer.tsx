@@ -8,7 +8,7 @@ export function Footer() {
 
   return (
     <footer className="border-t border-[#1e3044]">
-      <div className="grid gap-10 px-5 py-10 sm:px-8 md:grid-cols-3">
+      <div className="page-gutter grid gap-10 py-10 md:grid-cols-3">
         <div>
           <Logo alt="" height={28} />
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted">

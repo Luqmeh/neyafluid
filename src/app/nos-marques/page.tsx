@@ -14,12 +14,12 @@ export default function BrandsPage() {
   const brands = getBrands();
 
   return (
-    <section className="px-4 py-6 sm:px-6">
+    <section className="page-gutter py-6">
       <h1 className="text-2xl font-semibold tracking-tight">Marques</h1>
       <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
         Ces noms figurent dans les documents du catalogue. Seuls les logos disponibles sont affichés.
       </p>
-      <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+      <ul className="cols-brands mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
         {brands.map((brand) => (
           <li key={brand.id}>
             <Link href={`/nos-marques/${brand.id}`} className="product-card flex h-full flex-col p-4">

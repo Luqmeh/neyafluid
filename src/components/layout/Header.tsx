@@ -35,7 +35,7 @@ export function Header() {
 
   return (
     <header className="relative border-b border-[#1e3044]">
-      <div className="flex h-14 items-center gap-4 px-4 sm:px-6">
+      <div className="page-gutter flex h-14 items-center gap-4">
         <Link href="/" className="shrink-0" onClick={() => setOpen(false)}>
           <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-8 w-auto" />
         </Link>
@@ -78,7 +78,7 @@ export function Header() {
         <nav
           id="navigation-mobile"
           ref={panelRef}
-          className="absolute inset-x-0 top-full z-30 border-b border-[#1e3044] bg-[#0c1420] px-4 py-4 lg:hidden"
+          className="page-gutter absolute inset-x-0 top-full z-30 border-b border-[#1e3044] bg-[#0c1420] py-4 lg:hidden"
           aria-label="Navigation mobile"
         >
           <form action="/nos-produits" className="mb-3">

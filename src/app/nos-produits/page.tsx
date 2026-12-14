@@ -19,7 +19,7 @@ export default async function CataloguePage({ searchParams }: CataloguePageProps
   const brands = getBrands().map((brand) => ({ id: brand.id, name: brand.name }));
 
   return (
-    <section className="px-4 py-6 sm:px-6">
+    <section className="page-gutter py-6">
       <h1 className="text-2xl font-semibold tracking-tight">Produits</h1>
       <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
         Recherchez un article, une famille ou une marque. Le chiffrage se demande ensuite. Il n&apos;y a pas de commande en ligne.

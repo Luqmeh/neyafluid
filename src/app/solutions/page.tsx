@@ -21,7 +21,7 @@ export default function SolutionsPage() {
   const sectors = getSectors();
 
   return (
-    <section className="px-4 py-6 sm:px-6">
+    <section className="page-gutter py-6">
       <h1 className="text-2xl font-semibold tracking-tight">Solutions</h1>
       <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
         Les familles du catalogue sont rangées en quatre secteurs. Chaque article se consulte, puis se chiffre sur demande.

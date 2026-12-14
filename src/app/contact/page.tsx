@@ -9,13 +9,13 @@ export const metadata = pageMetadata(
 
 export default function ContactPage() {
   return (
-    <section className="px-4 py-6 sm:px-6">
+    <section className="page-gutter py-6">
       <h1 className="text-2xl font-semibold tracking-tight">Contact</h1>
       <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
         Appelez, écrivez sur WhatsApp, ou préparez votre demande. Le formulaire ouvre WhatsApp : le message part seulement
         lorsque vous l&apos;envoyez.
       </p>
-      <div className="mt-6 grid items-start gap-6 lg:grid-cols-[minmax(0,0.7fr)_minmax(0,1.3fr)]">
+      <div className="mt-6 grid items-start gap-6 lg:grid-cols-[minmax(16rem,22rem)_minmax(0,42rem)]">
         <aside className="rounded-lg border border-line p-4 text-sm">
           <h2 className="font-semibold">Coordonnées</h2>
           <p className="mt-3 text-xs text-muted">Téléphone</p>

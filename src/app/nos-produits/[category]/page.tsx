@@ -33,7 +33,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   const sector = sectorForCategory(category.id);
 
   return (
-    <section className="px-4 py-6 sm:px-6">
+    <section className="page-gutter py-6">
       <nav aria-label="Fil d'Ariane" className="text-sm text-muted">
         <Link href="/nos-produits" className="hover:text-blue">
           Catalogue
@@ -66,7 +66,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
           ))}
         </ul>
       ) : null}
-      <ul className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-3">
+      <ul className="cols-wide mt-6 grid grid-cols-2 gap-3 lg:grid-cols-3 xl:grid-cols-4">
         {products.map((product) => (
           <li key={product.id}>
             <ProductCard product={product} />

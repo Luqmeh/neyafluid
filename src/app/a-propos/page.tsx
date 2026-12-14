@@ -25,7 +25,7 @@ const points = [
 
 export default function AboutPage() {
   return (
-    <section className="px-4 py-6 sm:px-6">
+    <section className="page-gutter py-6">
       <h1 className="text-2xl font-semibold tracking-tight">À propos</h1>
       <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">
         NeyaFluid met à disposition des professionnels du matériel de plomberie, de chauffage et d&apos;équipement
@@ -33,7 +33,7 @@ export default function AboutPage() {
       </p>
       <ul className="mt-6 divide-y divide-line border-y border-line">
         {points.map((point) => (
-          <li key={point.title} className="grid gap-1 py-4 sm:grid-cols-[14rem_1fr] sm:gap-6">
+          <li key={point.title} className="grid gap-1 py-4 sm:grid-cols-[14rem_minmax(0,42rem)] sm:gap-6">
             <h2 className="text-sm font-semibold">{point.title}</h2>
             <p className="text-sm leading-relaxed text-muted">{point.text}</p>
           </li>

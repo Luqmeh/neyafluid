@@ -201,7 +201,7 @@ export function CatalogueExplorer({
               Aucun article ne correspond à cette recherche.
             </p>
           ) : (
-            <ul className={view === "grid" ? "mt-4 grid grid-cols-2 gap-3 lg:grid-cols-3" : "mt-4 grid gap-3"}>
+            <ul className={view === "grid" ? "cols-wide mt-4 grid grid-cols-2 gap-3 lg:grid-cols-3 xl:grid-cols-4" : "mt-4 grid gap-3"}>
               {visible.map((product) => (
                 <li key={product.id}>
                   <ProductCard product={product} showCategory layout={view} />
