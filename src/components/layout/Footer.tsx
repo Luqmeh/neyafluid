@@ -7,7 +7,7 @@ export function Footer() {
   const sectors = getSectors();
 
   return (
-    <footer className="border-t border-[#1e3044]">
+    <footer className="border-t border-[#ddd6cb] bg-[#efeae2]">
       <div className="page-gutter grid gap-10 py-10 md:grid-cols-3">
         <div>
           <Logo alt="" height={28} />

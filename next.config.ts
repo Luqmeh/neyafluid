@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 const holdingPage = process.env.NODE_ENV === "production";
 
 const nextConfig: NextConfig = {
+  allowedDevOrigins: ["192.168.100.126", "100.82.196.19"],
   images: {
     formats: ["image/avif", "image/webp"],
   },

@@ -34,7 +34,7 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="relative border-b border-[#1e3044]">
+    <header className="relative border-b border-[#ddd6cb] bg-[#f7f4ee]">
       <div className="page-gutter flex h-14 items-center gap-4">
         <Link href="/" className="shrink-0" onClick={() => setOpen(false)}>
           <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-8 w-auto" />
@@ -47,8 +47,8 @@ export function Header() {
               aria-current={active(item.href, path) ? "page" : undefined}
               className={`nav-link border-b-2 px-2.5 py-1.5 text-[13px] tracking-[0.01em] ${
                 active(item.href, path)
-                  ? "border-[#e8891a] font-semibold text-[#f4f7fb]"
-                  : "border-transparent text-[#9aabbd] hover:text-[#f4f7fb]"
+                  ? "border-[#c56a12] font-semibold text-[#142033]"
+                  : "border-transparent text-[#3e4c5c] hover:text-[#142033]"
               }`}
             >
               {item.label}
@@ -78,7 +78,7 @@ export function Header() {
         <nav
           id="navigation-mobile"
           ref={panelRef}
-          className="page-gutter absolute inset-x-0 top-full z-30 border-b border-[#1e3044] bg-[#0c1420] py-4 lg:hidden"
+          className="page-gutter absolute inset-x-0 top-full z-30 border-b border-[#ddd6cb] bg-[#f7f4ee] py-4 lg:hidden"
           aria-label="Navigation mobile"
         >
           <form action="/nos-produits" className="mb-3">
@@ -91,7 +91,7 @@ export function Header() {
                   href={item.href}
                   aria-current={active(item.href, path) ? "page" : undefined}
                   className={`block border-l-2 px-3 py-2 text-sm ${
-                    active(item.href, path) ? "border-[#e8891a] font-semibold text-[#f4f7fb]" : "border-transparent text-[#9aabbd]"
+                    active(item.href, path) ? "border-[#c56a12] font-semibold text-[#142033]" : "border-transparent text-[#3e4c5c]"
                   }`}
                   onClick={() => setOpen(false)}
                 >

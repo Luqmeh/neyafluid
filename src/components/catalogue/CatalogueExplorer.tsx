@@ -213,8 +213,8 @@ export function CatalogueExplorer({
       </div>
       {drawer ? (
         <div className="fixed inset-0 z-50 lg:hidden">
-          <button type="button" className="absolute inset-0 bg-[#05080d]/70" aria-label="Fermer les filtres" onClick={() => setDrawer(false)} />
-          <div role="dialog" aria-modal="true" aria-label="Filtres" className="absolute inset-y-0 left-0 flex w-[min(100%,20rem)] flex-col bg-[#0c1420] shadow-xl">
+          <button type="button" className="absolute inset-0 bg-[#1a2740]/40" aria-label="Fermer les filtres" onClick={() => setDrawer(false)} />
+          <div role="dialog" aria-modal="true" aria-label="Filtres" className="absolute inset-y-0 left-0 flex w-[min(100%,20rem)] flex-col bg-[#f7f4ee] shadow-xl">
             <div className="flex items-center justify-between border-b border-line px-4 py-3">
               <h2 className="text-sm font-semibold">Filtres</h2>
               <button type="button" ref={closeRef} className="btn btn-line" onClick={() => setDrawer(false)}>

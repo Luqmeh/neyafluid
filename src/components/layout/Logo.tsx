@@ -1,5 +1,5 @@
 import Image from "next/image";
-import logo from "../../../assets/branding/neyafluid-logo-on-dark.png";
+import logo from "../../../assets/branding/neyafluid-logo.png";
 
 type LogoProps = {
   alt: string;

@@ -1,5 +1,5 @@
 import Image, { type StaticImageData } from "next/image";
-import neyaLogoOnDark from "../../../assets/branding/neyafluid-logo-on-dark.png";
+import neyaLogo from "../../../assets/branding/neyafluid-logo.png";
 import fercoLogo from "../../../assets/source/BANK OF PICTURE/LOGOS/LOGO FERCO.webp";
 import unmakLogo from "../../../assets/source/BANK OF PICTURE/LOGOS/UNMAK LOGO.png";
 import type { BrandCard } from "@/lib/catalogue";
@@ -7,7 +7,7 @@ import type { BrandCard } from "@/lib/catalogue";
 const logos: Record<NonNullable<BrandCard["logo"]>, StaticImageData> = {
   unmak: unmakLogo,
   ferco: fercoLogo,
-  neyafluid: neyaLogoOnDark,
+  neyafluid: neyaLogo,
 };
 
 export function BrandMark({

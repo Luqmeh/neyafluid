@@ -1,23 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-canvas: #070c14;
-  --color-well: #152232;
-  --color-ink: #e8eef6;
-  --color-muted: #a8b6c6;
-  --color-line: #2a3b4e;
-  --color-blue: #8ec8ef;
-  --color-orange: #e8891a;
+  --color-canvas: #f4f1ea;
+  --color-well: #e7eef3;
+  --color-ink: #142033;
+  --color-muted: #3e4c5c;
+  --color-line: #d5d0c6;
+  --color-blue: #0b5e8c;
+  --color-orange: #c56a12;
   --font-sans: var(--font-body), "Segoe UI", sans-serif;
 }
 
 html {
   scroll-behavior: smooth;
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 body {
-  background: #0c1420;
+  background: #f4f1ea;
   color: var(--color-ink);
   font-family: var(--font-sans);
   overflow-x: clip;
@@ -31,7 +31,7 @@ body {
   width: 100%;
   min-height: 100dvh;
   overflow-x: clip;
-  background: #0c1420;
+  background: #f4f1ea;
 }
 
 .shell > main {
@@ -75,37 +75,37 @@ body {
 }
 
 .btn-primary {
-  background: #e8891a;
-  color: #1c1408;
+  background: #c56a12;
+  color: #fffaf4;
 }
 
 .btn-primary:hover {
-  background: #f0a04a;
+  background: #a8570c;
 }
 
 .btn-line {
-  border-color: #3a4e64;
+  border-color: #b7c0c8;
   background: transparent;
-  color: #e8eef6;
+  color: #142033;
 }
 
 .btn-line:hover {
-  background: #162433;
+  background: #e7eef3;
 }
 
 .field {
   width: 100%;
   border-radius: 0.2rem;
-  border: 1px solid #314658;
-  background: #101a28;
+  border: 1px solid #c9c2b6;
+  background: #fffdf9;
   padding: 0.5rem 0.75rem;
   font-size: 0.875rem;
-  color: #e8eef6;
+  color: #142033;
   outline: none;
 }
 
 .field::placeholder {
-  color: #7e90a3;
+  color: #5c6b7a;
 }
 
 .field:focus-visible {
@@ -113,17 +113,17 @@ body {
 }
 
 .product-card {
-  border: 1px solid #2a3b4e;
+  border: 1px solid #d5d0c6;
   border-radius: 0.2rem;
-  background: #101a28;
-  color: #e8eef6;
+  background: #fbf9f5;
+  color: #142033;
   box-shadow: none;
 }
 
 .plate {
-  border: 1px solid #2a3b4e;
-  background: #101a28;
-  color: #e8eef6;
+  border: 1px solid #d5d0c6;
+  background: #f7f4ee;
+  color: #142033;
 }
 
 .product-cutout {
@@ -136,7 +136,7 @@ body {
   }
 
   .product-card:hover {
-    box-shadow: 0 10px 24px rgb(0 0 0 / 0.32);
+    box-shadow: 0 10px 24px rgb(20 32 51 / 0.08);
   }
 
   .nav-link {
@@ -161,7 +161,7 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid #8ec8ef;
+  outline: 2px solid #0b5e8c;
   outline-offset: 2px;
 }
 

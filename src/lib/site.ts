@@ -20,7 +20,7 @@ export const site = {
 
 export const navigation = [
   { href: "/", label: "Accueil" },
-  { href: "/a-propos", label: "L'entreprise" },
+  { href: "/a-propos", label: "Notre entreprise" },
   { href: "/solutions", label: "Nos activités" },
   { href: "/nos-produits", label: "Nos produits" },
   { href: "/nos-marques", label: "Nos marques" },

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import { Footer } from "@/components/layout/Footer";
-import { Header } from "@/components/layout/Header";
+import { SiteChrome } from "@/components/layout/SiteChrome";
 import { localBusiness, metadataBaseUrl, site } from "@/lib/site";
 import "./globals.css";
 
@@ -49,11 +48,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         >
           Aller au contenu
         </a>
-        <div className="shell">
-          <Header />
-          <main id="contenu">{children}</main>
-          <Footer />
-        </div>
+        <SiteChrome>{children}</SiteChrome>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
       </body>
     </html>
