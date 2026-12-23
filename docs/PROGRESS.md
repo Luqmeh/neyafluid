@@ -32,7 +32,7 @@ Chromium à 390, 768, 1024 et 1440 : pas de défilement horizontal.
 
 ## Images de l'archive — 13 décembre 2026
 
-Archive `catalogue_images_complet.tar.gz` laissée intacte. Contenu inspecté après extraction temporaire : 65 fichiers image, 7 dossiers, plus `README.md`, `image-mapping.csv` et `catalogue-images-produits-verifie.md`.
+L’archive d’images du catalogue a été inspectée après extraction temporaire : 65 fichiers image, 7 dossiers, plus `README.md`, `image-mapping.csv` et `catalogue-images-produits-verifie.md`.
 
 Dossiers : `ballon` (15), `chaudiere` (4), `chauffage` (10), `climatisation` (4), `logos` (11), `pompe-a-chaleur` (4), `pompes` (17).
 

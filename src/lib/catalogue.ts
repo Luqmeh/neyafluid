@@ -1,6 +1,7 @@
 import brandsJson from "../../data/brands.json";
 import productsJson from "../../data/products.json";
 import { imageForProduct, type CatalogueImage } from "./product-images";
+import { formatHighlights, formatSpecs, formatVariantTable, type SpecSection, type VariantTable } from "./product-specs";
 
 export type CategoryCard = {
   id: string;
@@ -102,6 +103,10 @@ export type ProductDetail = CatalogueProduct & {
   categoryName: string;
   brandDetail: string | null;
   referenceList: string[];
+  series: string | null;
+  highlights: string[];
+  specs: SpecSection | null;
+  variantTable: VariantTable | null;
 };
 
 type RawVariant = Record<string, unknown>;
@@ -113,6 +118,10 @@ type RawProduct = {
   categoryId?: string;
   brandId?: string;
   summary?: string;
+  series?: string;
+  manufacturer?: string;
+  highlights?: unknown;
+  specs?: unknown;
   needsConfirmation?: boolean;
   image?: { status?: string; archivePath?: string | null };
   variants?: RawVariant[];
@@ -238,11 +247,16 @@ export function getProduct(categoryId: string, slug: string): ProductDetail | nu
   const card = toCatalogueProduct(product);
   if (!card || typeof product.brandId !== "string") return null;
   const confirmed = product.needsConfirmation !== true;
+  const manufacturer = typeof product.manufacturer === "string" ? product.manufacturer : null;
   return {
     ...card,
     categoryName: categoryName(categoryId),
-    brandDetail: brandDetail(product.brandId),
+    brandDetail: brandDetail(product.brandId) ?? manufacturer,
     referenceList: confirmed ? referenceLabels(product.variants ?? []) : [],
+    series: confirmed && typeof product.series === "string" ? product.series : null,
+    highlights: confirmed ? formatHighlights(product.highlights) : [],
+    specs: confirmed ? formatSpecs(product.specs) : null,
+    variantTable: confirmed ? formatVariantTable(product.variants ?? []) : null,
   };
 }
 

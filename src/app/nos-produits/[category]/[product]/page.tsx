@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProductCard } from "@/components/catalogue/ProductCard";
+import { ProductSpecs } from "@/components/catalogue/ProductSpecs";
 import { SeriesPhoto, seriesDisclaimer } from "@/components/catalogue/SeriesPhoto";
 import { QuotationForm } from "@/components/quote/QuotationForm";
 import { getProduct, getProductParams, getProductsForCategory } from "@/lib/catalogue";
@@ -66,13 +67,14 @@ export default async function ProductPage({ params }: ProductPageProps) {
           </p>
           {product.brandDetail ? <p className="mt-1 text-sm text-muted">{product.brandDetail}</p> : null}
           <h1 className="mt-2 text-2xl font-semibold tracking-tight">{product.name}</h1>
+          {product.series ? <p className="mt-1 text-sm text-muted">Série {product.series}</p> : null}
           <p className="mt-2 text-sm">
             <Link href={`/nos-produits/${product.categoryId}`} className="text-blue hover:underline">
               {product.categoryName}
             </Link>
           </p>
           {product.detail ? <p className="mt-4 text-sm leading-relaxed text-muted">{product.detail}</p> : null}
-          {product.referenceList.length > 0 ? (
+          {product.referenceList.length > 0 && !product.variantTable ? (
             <div className="mt-4">
               <h2 className="text-xs font-semibold tracking-wide text-muted uppercase">
                 {product.referenceList.length > 1 ? "Références" : "Référence"}
@@ -86,7 +88,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
               </ul>
             </div>
           ) : null}
-          {!product.detail && product.referenceList.length === 0 ? (
+          {!product.detail &&
+          product.referenceList.length === 0 &&
+          product.highlights.length === 0 &&
+          !product.specs &&
+          !product.variantTable ? (
             <p className="mt-4 text-sm leading-relaxed text-muted">
               Les caractéristiques de cet article se demandent avec le devis.
             </p>
@@ -97,6 +103,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
           </a>
         </div>
       </div>
+      <ProductSpecs highlights={product.highlights} specs={product.specs} variantTable={product.variantTable} />
       <div className="mt-8 max-w-3xl">
         <QuotationForm productName={product.name} heading="Demander un devis" />
       </div>
