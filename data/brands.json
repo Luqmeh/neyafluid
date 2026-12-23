@@ -18,7 +18,7 @@
       "id": "kodsan",
       "name": "Kodsan",
       "role": "manufacturer",
-      "archiveLogo": null,
+      "archiveLogo": "assets/source/BANK OF PICTURE/LOGOS/KODSAN LOGO.png",
       "alsoInDocuments": true
     },
     {
@@ -26,7 +26,7 @@
       "name": "Imera",
       "role": "manufacturer",
       "origin": "Italie",
-      "archiveLogo": null,
+      "archiveLogo": "assets/source/BANK OF PICTURE/LOGOS/IMERA LOGO.png",
       "alsoInDocuments": true
     },
     {
@@ -41,7 +41,7 @@
         "DRAFEX",
         "GRINCOR"
       ],
-      "archiveLogo": null,
+      "archiveLogo": "assets/source/BANK OF PICTURE/LOGOS/BAICO LOGO.png",
       "alsoInDocuments": true
     },
     {
@@ -85,7 +85,7 @@
       "name": "Niron",
       "role": "manufacturer",
       "manufacturer": "Nupi Industrie Italiane",
-      "archiveLogo": null,
+      "archiveLogo": "assets/source/BANK OF PICTURE/LOGOS/NIRON LOGO.png",
       "alsoInDocuments": true,
       "note": "La couverture PPR montre aussi le sigle Nupi."
     }

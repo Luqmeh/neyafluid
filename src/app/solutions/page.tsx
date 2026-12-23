@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { SeriesPhoto, seriesDisclaimer } from "@/components/catalogue/SeriesPhoto";
 import { articleLabel, getProduct } from "@/lib/catalogue";
@@ -32,8 +33,16 @@ export default function SolutionsPage() {
           const photo = pair ? getProduct(pair[0], pair[1]) : null;
           return (
             <article key={sector.id} id={sector.id} className="scroll-mt-24 grid gap-4 rounded-lg border border-line p-4 sm:grid-cols-[11rem_1fr]">
-              <div className="plate flex h-36 items-center justify-center p-3">
-                {photo?.image ? (
+              <div className={`plate flex h-36 items-center justify-center ${sector.id === "salle-de-bain" ? "overflow-hidden p-0" : "p-3"}`}>
+                {sector.id === "salle-de-bain" ? (
+                  <Image
+                    src="/landing/salle-de-bain.jpg"
+                    alt=""
+                    width={1472}
+                    height={1104}
+                    className="h-full w-full object-cover"
+                  />
+                ) : photo?.image ? (
                   <SeriesPhoto image={photo.image} width={180} className="max-h-full max-w-full object-contain" />
                 ) : (
                   <p className="text-center text-xs text-muted">Photo non disponible</p>
