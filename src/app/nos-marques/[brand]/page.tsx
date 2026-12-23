@@ -32,14 +32,14 @@ export default async function BrandPage({ params }: BrandPageProps) {
   const products = getProductsForBrand(brand.id);
 
   return (
-    <section className="page-gutter py-6">
+    <section className="page-gutter page-section">
       <Link href="/nos-marques" className="text-sm text-muted hover:text-blue">
         Toutes les marques
       </Link>
       <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
         <div>
           <BrandMark brand={brand} height={32} />
-          <h1 className="mt-2 text-2xl font-semibold tracking-tight">{brand.name}</h1>
+          <h1 className="page-title mt-2">{brand.name}</h1>
           {brand.detail ? <p className="mt-1 text-sm text-muted">{brand.detail}</p> : null}
         </div>
         <p className="text-sm text-muted">{articleLabel(products.length)}</p>

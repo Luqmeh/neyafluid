@@ -1,34 +1,39 @@
-# Accueil hydraulique — décembre 2026
+# Identité visuelle — décembre 2026
 
-La page `/` est un schéma illustratif d'installation. Le catalogue reste sur `/nos-produits`. Rien n'a été déployé.
+La structure du site et l'installation hydraulique interactive sont conservées. Le thème suit le logo officiel : bleu, or, et un petit accent vert.
 
-## Schéma
+## Identité
 
-Sept repères : chaudière électrique, ballon ECS, ballon tampon, vase d'expansion, circulateur, pompe de relevage, réseau PPR. Les meubles de salle de bain restent dans la navigation et le catalogue, hors du dessin.
+Le logo a été relevé sur `assets/branding/neyafluid-logo.png`. Le lettrage est proche de `#080808`. Le bleu dominant est proche de `#0078c8`, l'or proche de `#f0a030`, et le petit accent vert proche de `#28a58b`.
 
-Le tracé relie ces familles. Il ne décrit pas une installation essayée et ne garantit aucune compatibilité. Le panneau n'affiche que le nom de famille du catalogue, le rôle du repère, le nombre d'articles calculé, et les marques réellement présentes. Pas de puissance, de pression, de température, de stock, de prix, de certification ni de document inventé.
+Le fond des pages est un bleu très clair `#e8f3f6`. Les surfaces sont `#f7fbfc`. Le texte est bleu nuit `#102433`. Les boutons principaux et les états actifs utilisent l'or `#f0a030`, avec un texte bleu nuit. Le bleu `#0069b0` sert aux liens. Le vert reste un accent discret, notamment dans le filet sous les titres.
 
-Les boutons de famille, les repères du dessin et le retour « Installation complète » restent synchronisés. « Schéma » et « Technique » changent le rendu. Éco, Nominal et Pointe ne changent que la vitesse du dessin.
+Les titres utilisent Fraunces. Le texte courant utilise Schibsted Grotesk. Le logo au lettrage noir reste celui des surfaces claires.
 
-Sur téléphone, le schéma est une colonne. À partir de 768 px, il est en largeur.
+## Installation
 
-## Sous le schéma
+L'installation de la page d'accueil reste le schéma animé existant. Les familles, les équipements cliquables, l'estompage, le panneau d'information, « Schéma » et « Technique » sont conservés. L'équipement sélectionné reçoit une lueur dorée, sans cadre noir. Les circuits chauds sont or, les circuits froids bleu clair, pour rester lisibles sur le fond bleu nuit du schéma.
 
-Présentation, quatre domaines (lien vers `/solutions`), fabricants du catalogue sans NeyaFluid, approche, contact. Logos uniquement pour Ünmak et Ferco. Téléphone `tel:+212661641260`, WhatsApp `https://wa.me/212661641260`. Le devis d'une famille ouvre le message WhatsApp existant.
+La page actuelle n'affiche pas de réglage de vitesse du dessin. Aucun réglage Éco, Nominal ou Pointe n'a été rétabli.
+
+Le catalogue, les URL, la recherche, les filtres, les photos, les mentions de série et le devis WhatsApp sont inchangés. Aucune caractéristique, aucun prix, aucun stock ni aucune promesse de livraison n'a été ajouté.
+
+## Production
+
+`main` reste la branche de développement. La réécriture de production dans `next.config.ts` reste limitée à `VERCEL_ENV === "production"`. `neyafluid.com` et `www.neyafluid.com` doivent continuer à servir `neyafluid-v2.html`. La branche `production` n'est pas modifiée.
 
 ## Vérification
 
 TypeScript, ESLint et build : réussis, 108 pages.
 
-Chromium à 390, 768, 1024 et 1440 : pas de défilement horizontal.
+Chromium à 390, 768, 1024 et 1440 : pas de défilement horizontal sur l'accueil, le catalogue, l'entreprise, les activités, les marques, le contact et une fiche produit.
 
-- Sept repères : le panneau, le lien de famille et le devis WhatsApp suivent la sélection. Les autres repères s'estompent.
-- Six familles : les deux ballons s'allument ensemble pour « Ballons et préparateurs ECS ».
-- Éco 9 s, Nominal 4,6 s, Pointe 2,3 s.
-- Mouvement réduit : tuyaux tracés, particules arrêtées, opacité des sections à 1.
-- Menu mobile vers L'entreprise.
-- `/nos-produits` : 76 articles, 19 détourages, 56 sans photo.
-- Fiche Baico CPD 25-60-180 : pas de légende de série, « Source : Baico », image détourée.
+- Clic sur la chaudière : le panneau affiche « Chaudières électriques ».
+- Clic sur le circulateur : le panneau affiche « Pompes et circulateurs ». L'équipement sélectionné n'a pas de contour noir.
+- « Technique » passe le dessin en traits.
+- Mouvement réduit : l'animation des tuyaux s'arrête.
+- `/nos-produits` : 76 articles. La recherche « Baico » renvoie 19 articles.
+- À 1024 px, la navigation de l'accueil passe par le menu, et le bouton de devis reste entièrement visible.
 
 ## Images de l'archive — 13 décembre 2026
 

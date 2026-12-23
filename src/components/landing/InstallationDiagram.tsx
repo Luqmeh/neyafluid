@@ -88,8 +88,12 @@ function Part({
       aria-pressed={selected}
       onClick={toggle}
       onKeyDown={onKeyDown}
-      className="cursor-pointer outline-hidden focus-visible:[&_text]:underline"
-      style={{ opacity: on ? 1 : FADED, transition: "opacity 400ms ease" }}
+      className={`part-hit cursor-pointer outline-hidden focus-visible:[&_text]:underline${selected ? " part-selected" : ""}`}
+      style={{
+        opacity: on ? 1 : FADED,
+        filter: selected ? "drop-shadow(0 0 8px rgb(240 160 48 / 0.7))" : undefined,
+        transition: "opacity 400ms ease, filter 280ms ease",
+      }}
     >
       {children}
       <text

@@ -30,7 +30,7 @@ export function LandingHeader() {
         <Link href="/" aria-label="NeyaFluid, accueil" onClick={() => setOpen(false)}>
           <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-9 w-auto" />
         </Link>
-        <nav aria-label="Navigation principale" className="hidden items-center gap-7 lg:flex">
+        <nav aria-label="Navigation principale" className="landing-nav hidden items-center gap-5">
           {NAV.map((item) =>
             item.href.startsWith("/") ? (
               <Link key={item.href} href={item.href} className="text-foreground/80 transition-colors hover:text-primary">
@@ -50,7 +50,7 @@ export function LandingHeader() {
           </a>
           <button
             type="button"
-            className="inline-flex size-10 items-center justify-center rounded-sm border lg:hidden"
+            className="landing-menu-btn inline-flex size-10 items-center justify-center rounded-sm border"
             aria-expanded={open}
             aria-controls="landing-menu"
             aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
@@ -61,7 +61,7 @@ export function LandingHeader() {
         </div>
       </div>
       {open ? (
-        <nav id="landing-menu" aria-label="Navigation mobile" className="border-t px-5 py-3 lg:hidden">
+        <nav id="landing-menu" aria-label="Navigation mobile" className="landing-menu border-t px-5 py-3">
           <ul className="flex flex-col">
             {NAV.map((item) => (
               <li key={item.href}>

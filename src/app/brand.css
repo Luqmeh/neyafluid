@@ -1,0 +1,154 @@
+.nf-landing {
+  --background: #e8f3f6;
+  --foreground: #102433;
+  --card: #f7fbfc;
+  --card-foreground: #102433;
+  --primary: #f0a030;
+  --primary-foreground: #102433;
+  --secondary: #dcecf1;
+  --secondary-foreground: #102433;
+  --muted: #dcecf1;
+  --muted-foreground: #3e5362;
+  --accent: #d5e7ee;
+  --accent-foreground: #102433;
+  --border: #c5d5dc;
+  --input: #c5d5dc;
+  --ring: #f0a030;
+  --ink: #0e2433;
+  --ink-soft: #143044;
+  --ink-line: rgb(232 243 246 / 0.16);
+  --ink-foreground: #f4fafb;
+  --ink-muted: #c5d5de;
+  --sky: #7ec4ea;
+  --grid-line: rgb(126 196 234 / 0.12);
+  --brand-blue: #2b9ad4;
+  --brand-orange: #f0a030;
+  --brand-green: #28a58b;
+  --pipe-hot: #f0a030;
+  --pipe-warm: #e07a28;
+  --pipe-cold: #3aa6e0;
+  --pipe-waste: #8aa3b0;
+  --pipe-flow: rgb(255 248 236 / 0.92);
+  --steel-hi: #8eabba;
+  --steel-lo: #3d5a6c;
+  --steel-dark: #163044;
+  --diagram-line: #d5e6ee;
+  --hero-veil: linear-gradient(180deg, rgb(14 36 51 / 0.42), rgb(14 36 51 / 0.72));
+  --shadow-stage: 0 28px 60px -28px rgb(14 36 51 / 0.45);
+  --font-sans: var(--font-body), "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --default-font-family: var(--font-body), "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  background:
+    radial-gradient(1100px 420px at 0% 0%, rgb(0 120 200 / 0.08), transparent 58%),
+    radial-gradient(800px 360px at 100% 8%, rgb(240 160 48 / 0.08), transparent 52%),
+    #e8f3f6;
+  color: #102433;
+  font-family: var(--font-sans);
+}
+
+.nf-landing .font-display,
+.nf-landing h1,
+.nf-landing h2 {
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 560;
+  letter-spacing: -0.03em;
+  text-transform: none;
+}
+
+.nf-landing h1 {
+  line-height: 1.05;
+}
+
+.nf-landing .bg-primary {
+  box-shadow: inset 0 -1px 0 rgb(16 36 51 / 0.14);
+}
+
+.nf-landing .rounded-full {
+  border-radius: 0.4rem;
+}
+
+.nf-landing .stage-chip {
+  border-radius: 0.35rem;
+  border: 1px solid rgb(232 243 246 / 0.18);
+  background: transparent;
+  color: #d5e4eb;
+  padding: 0.45rem 0.8rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.nf-landing .stage-chip:hover {
+  border-color: rgb(240 160 48 / 0.7);
+  color: #f4fafb;
+}
+
+.nf-landing .stage-chip[aria-pressed="true"] {
+  border-color: #f0a030;
+  background: #f0a030;
+  color: #102433;
+}
+
+.nf-landing .stage-mode {
+  border-radius: 0.35rem;
+}
+
+.nf-landing .stage-mode button {
+  border-radius: 0.25rem;
+}
+
+.nf-landing .part-selected {
+  filter: drop-shadow(0 0 8px rgb(240 160 48 / 0.55));
+}
+
+.nf-landing .part-hit:focus,
+.nf-landing .part-hit:focus-visible {
+  outline: none;
+}
+
+.nf-landing .part-hit:focus-visible {
+  filter: drop-shadow(0 0 6px rgb(58 166 224 / 0.7));
+}
+
+.nf-landing .part-selected:focus-visible {
+  filter: drop-shadow(0 0 8px rgb(240 160 48 / 0.7));
+}
+
+.nf-landing .panel-swap {
+  animation: panel-swap 0.28s ease both;
+}
+
+.nf-landing .trend-well {
+  background: #e7f2f6;
+}
+
+@keyframes panel-swap {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 1280px) {
+  .nf-landing .landing-nav {
+    display: flex;
+  }
+
+  .nf-landing .landing-menu-btn,
+  .nf-landing .landing-menu {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nf-landing .panel-swap,
+  .nf-landing .part-selected,
+  .nf-landing .stage-chip {
+    animation: none;
+    transition: none;
+    transform: none;
+  }
+}

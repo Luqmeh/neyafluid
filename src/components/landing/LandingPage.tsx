@@ -132,7 +132,7 @@ export function LandingPage() {
             <ul className="mt-16 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
               {ADVANTAGES.map((item) => (
                 <li key={item.lines.join(" ")} className="flex flex-col items-center text-center">
-                  <span className="flex size-20 items-center justify-center rounded-full border border-primary/40 text-primary">
+                  <span className="flex size-16 items-center justify-center rounded-sm border border-primary/50 text-primary">
                     <item.icon className="size-8" strokeWidth={1.25} aria-hidden="true" />
                   </span>
                   <p className="mt-5 text-lg leading-snug">
@@ -236,7 +236,7 @@ export function LandingPage() {
               <ol className="mt-8 space-y-6">
                 {STEPS.map((step, index) => (
                   <li key={step.title} className="grid grid-cols-[auto_minmax(0,1fr)] gap-5">
-                    <span className="flex size-11 shrink-0 items-center justify-center rounded-full border border-primary/40 text-lg font-light text-primary">
+                    <span className="flex size-11 shrink-0 items-center justify-center rounded-sm border border-primary/50 text-lg font-medium text-primary">
                       {index + 1}
                     </span>
                     <div className="min-w-0">

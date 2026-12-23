@@ -1,14 +1,8 @@
 import type { Metadata } from "next";
-import { JetBrains_Mono, Nunito_Sans } from "next/font/google";
+import { JetBrains_Mono } from "next/font/google";
 import { LandingPage } from "@/components/landing/LandingPage";
 import "./landing.css";
-
-const sans = Nunito_Sans({
-  subsets: ["latin"],
-  weight: ["300", "400", "600", "700", "800"],
-  variable: "--font-landing",
-  display: "swap",
-});
+import "./brand.css";
 
 const mono = JetBrains_Mono({
   subsets: ["latin"],
@@ -26,7 +20,7 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   return (
-    <div className={`nf-landing ${sans.variable} ${mono.variable}`}>
+    <div className={`nf-landing ${mono.variable}`}>
       <LandingPage />
     </div>
   );

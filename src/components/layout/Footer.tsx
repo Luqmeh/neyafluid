@@ -7,10 +7,10 @@ export function Footer() {
   const sectors = getSectors();
 
   return (
-    <footer className="border-t border-[#ddd6cb] bg-[#efeae2]">
-      <div className="page-gutter grid gap-10 py-10 md:grid-cols-3">
+    <footer className="border-t border-[#c5d5dc] bg-[#dcecf1]">
+      <div className="page-gutter grid gap-10 py-12 md:grid-cols-3">
         <div>
-          <Logo alt="" height={28} />
+          <Logo alt="" height={32} />
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted">
             {site.shortName} — {site.tagline}. Catalogue professionnel, devis sur demande, sans vente en ligne.
           </p>

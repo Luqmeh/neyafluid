@@ -109,7 +109,7 @@ export function QuotationForm({ productName, heading }: { productName?: string; 
   }
 
   return (
-    <form ref={formRef} onSubmit={onSubmit} noValidate className="rounded-lg border border-line p-4 sm:p-5">
+    <form ref={formRef} onSubmit={onSubmit} noValidate className="surface p-5 sm:p-6">
       <h2 className="text-base font-semibold">{heading}</h2>
       <p className="mt-2 text-sm leading-relaxed text-muted">
         Le formulaire n&apos;envoie rien. Il prépare le texte dans WhatsApp, et vous l&apos;envoyez vous-même.

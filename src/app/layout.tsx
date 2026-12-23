@@ -1,12 +1,20 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Fraunces, Schibsted_Grotesk } from "next/font/google";
 import { SiteChrome } from "@/components/layout/SiteChrome";
 import { localBusiness, metadataBaseUrl, site } from "@/lib/site";
 import "./globals.css";
 
-const body = Inter({
+const body = Schibsted_Grotesk({
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
   variable: "--font-body",
+  display: "swap",
+});
+
+const display = Fraunces({
+  subsets: ["latin"],
+  weight: ["500", "600"],
+  variable: "--font-display",
   display: "swap",
 });
 
@@ -40,11 +48,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     metadataBase.hostname === "localhost" ? localBusiness : { ...localBusiness, url: metadataBase.origin };
 
   return (
-    <html lang="fr" className={body.variable}>
+    <html lang="fr" className={`${body.variable} ${display.variable}`}>
       <body className="font-sans text-ink">
         <a
           href="#contenu"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-[#f3f6fa] focus:px-3 focus:py-2 focus:text-sm focus:text-[#15202b]"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-[#f7fbfc] focus:px-3 focus:py-2 focus:text-sm focus:text-[#102433]"
         >
           Aller au contenu
         </a>

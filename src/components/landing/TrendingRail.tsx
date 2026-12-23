@@ -34,12 +34,12 @@ export function TrendingRail({ products }: { products: CatalogueProduct[] }) {
         .nf-trend-tools { display: flex; align-items: center; gap: 0.6rem; }
         .nf-trend-tools a { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--primary); }
         .nf-trend-tools a:hover { text-decoration: underline; }
-        .nf-trend-arrow { display: inline-flex; width: 2.6rem; height: 2.6rem; align-items: center; justify-content: center; border: 1px solid var(--border); border-radius: 999px; background: var(--card); color: var(--foreground); cursor: pointer; }
+        .nf-trend-arrow { display: inline-flex; width: 2.6rem; height: 2.6rem; align-items: center; justify-content: center; border: 1px solid var(--border); border-radius: 0.35rem; background: var(--card); color: var(--foreground); cursor: pointer; }
         .nf-trend-arrow:hover { border-color: var(--primary); color: var(--primary); }
         .nf-trend-track { display: flex; gap: 1rem; margin: 2.4rem 0 0; padding: 0.2rem 0 0.6rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; list-style: none; }
         .nf-trend-track li { flex: 0 0 min(17.5rem, 78vw); scroll-snap-align: start; }
-        .nf-trend-card { display: flex; height: 100%; flex-direction: column; overflow: hidden; border: 1px solid var(--border); border-radius: 0.25rem; background: var(--card); }
-        .nf-trend-photo { position: relative; display: flex; aspect-ratio: 1; align-items: center; justify-content: center; padding: 1.15rem; background: #121a24; }
+        .nf-trend-card { display: flex; height: 100%; flex-direction: column; overflow: hidden; border: 1px solid var(--border); border-radius: 0.45rem; background: var(--card); }
+        .nf-trend-photo { position: relative; display: flex; aspect-ratio: 1; align-items: center; justify-content: center; padding: 1.15rem; background: #e7f2f6; }
         .nf-trend-photo img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; transition: transform 0.45s ease; }
         .nf-trend-card:hover .nf-trend-photo img { transform: scale(1.04); }
         .nf-trend-body { display: flex; flex: 1; flex-direction: column; padding: 1.05rem 1.1rem 1.15rem; }

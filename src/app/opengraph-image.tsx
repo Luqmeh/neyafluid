@@ -19,7 +19,7 @@ export default async function OpenGraphImage() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "#f4f7f8",
+          background: "#e8f3f6",
         }}
       >
         <img src={src} alt={alt} width={720} height={198} />

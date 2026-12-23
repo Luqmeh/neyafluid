@@ -34,10 +34,10 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="relative border-b border-[#ddd6cb] bg-[#f7f4ee]">
-      <div className="page-gutter flex h-14 items-center gap-4">
+    <header className="relative border-b border-[#c5d5dc] bg-[#f4fafb]/95 backdrop-blur-sm">
+      <div className="page-gutter flex h-16 items-center gap-4">
         <Link href="/" className="shrink-0" onClick={() => setOpen(false)}>
-          <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-8 w-auto" />
+          <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-9 w-auto" />
         </Link>
         <nav className="ml-3 hidden items-center gap-0.5 lg:flex" aria-label="Navigation principale">
           {navigation.map((item) => (
@@ -47,8 +47,8 @@ export function Header() {
               aria-current={active(item.href, path) ? "page" : undefined}
               className={`nav-link border-b-2 px-2.5 py-1.5 text-[13px] tracking-[0.01em] ${
                 active(item.href, path)
-                  ? "border-[#c56a12] font-semibold text-[#142033]"
-                  : "border-transparent text-[#3e4c5c] hover:text-[#142033]"
+                  ? "border-[#f0a030] font-semibold text-[#102433]"
+                  : "border-transparent text-[#3e5362] hover:text-[#102433]"
               }`}
             >
               {item.label}
@@ -59,7 +59,7 @@ export function Header() {
           <Search aria-hidden="true" size={14} className="pointer-events-none absolute top-1/2 left-2.5 -translate-y-1/2 text-muted" />
           <input name="q" type="search" placeholder="Rechercher" aria-label="Rechercher dans le catalogue" className="field h-8 pl-8 text-[13px]" />
         </form>
-        <Link href="/contact" className="btn btn-primary ml-auto hidden sm:inline-flex xl:ml-0">
+        <Link href="/contact" className="btn btn-primary ml-auto hidden min-[420px]:inline-flex xl:ml-0">
           Demander un devis
         </Link>
         <button
@@ -78,7 +78,7 @@ export function Header() {
         <nav
           id="navigation-mobile"
           ref={panelRef}
-          className="page-gutter absolute inset-x-0 top-full z-30 border-b border-[#ddd6cb] bg-[#f7f4ee] py-4 lg:hidden"
+          className="page-gutter absolute inset-x-0 top-full z-30 border-b border-[#c5d5dc] bg-[#f4fafb] py-4 lg:hidden"
           aria-label="Navigation mobile"
         >
           <form action="/nos-produits" className="mb-3">
@@ -91,7 +91,7 @@ export function Header() {
                   href={item.href}
                   aria-current={active(item.href, path) ? "page" : undefined}
                   className={`block border-l-2 px-3 py-2 text-sm ${
-                    active(item.href, path) ? "border-[#c56a12] font-semibold text-[#142033]" : "border-transparent text-[#3e4c5c]"
+                    active(item.href, path) ? "border-[#f0a030] font-semibold text-[#102433]" : "border-transparent text-[#3e5362]"
                   }`}
                   onClick={() => setOpen(false)}
                 >

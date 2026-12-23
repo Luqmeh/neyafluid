@@ -1,9 +1,9 @@
 .hydro {
-  --hydro-navy: #142033;
-  --hydro-steel: #3e4c5c;
-  --hydro-hot: #c56a12;
-  --hydro-cold: #0b5e8c;
-  --hydro-line: #d5d0c6;
+  --hydro-navy: #102433;
+  --hydro-steel: #3e5362;
+  --hydro-hot: #f0a030;
+  --hydro-cold: #0078c8;
+  --hydro-line: #c5d5dc;
   --flow-duration: 4.6s;
   background: transparent;
   color: var(--hydro-navy);
@@ -310,9 +310,9 @@ a.hydro-link.hydro-aside {
   stroke-width: 6;
 }
 
-.pipe-chaud { stroke: #e8891a; }
-.pipe-sanitaire { stroke: #e25a48; }
-.pipe-froid { stroke: #3d9adf; }
+.pipe-chaud { stroke: #f0a030; }
+.pipe-sanitaire { stroke: #e07a28; }
+.pipe-froid { stroke: #0078c8; }
 .pipe-relevage { stroke: #5c6d7c; }
 
 .pipe-flow {

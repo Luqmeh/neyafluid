@@ -34,7 +34,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
     .slice(0, 3);
 
   return (
-    <section className="page-gutter py-6">
+    <section className="page-gutter page-section">
       <nav aria-label="Fil d'Ariane" className="text-sm text-muted">
         <Link href="/nos-produits" className="hover:text-blue">
           Catalogue
@@ -65,7 +65,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
             </Link>
           </p>
           {product.brandDetail ? <p className="mt-1 text-sm text-muted">{product.brandDetail}</p> : null}
-          <h1 className="mt-2 text-2xl font-semibold tracking-tight">{product.name}</h1>
+          <h1 className="page-title mt-2">{product.name}</h1>
           <p className="mt-2 text-sm">
             <Link href={`/nos-produits/${product.categoryId}`} className="text-blue hover:underline">
               {product.categoryName}

@@ -25,9 +25,9 @@ const points = [
 
 export default function AboutPage() {
   return (
-    <section className="page-gutter py-6">
-      <h1 className="text-2xl font-semibold tracking-tight">À propos</h1>
-      <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">
+    <section className="page-gutter page-section">
+      <h1 className="page-title">À propos</h1>
+      <p className="page-lead">
         NeyaFluid met à disposition des professionnels du matériel de plomberie, de chauffage et d&apos;équipement
         technique. La sélection se fait à partir du catalogue, et le devis est établi à la demande.
       </p>

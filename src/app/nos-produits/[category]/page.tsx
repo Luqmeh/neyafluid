@@ -33,7 +33,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   const sector = sectorForCategory(category.id);
 
   return (
-    <section className="page-gutter py-6">
+    <section className="page-gutter page-section">
       <nav aria-label="Fil d'Ariane" className="text-sm text-muted">
         <Link href="/nos-produits" className="hover:text-blue">
           Catalogue
@@ -47,7 +47,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
           </>
         ) : null}
       </nav>
-      <h1 className="mt-3 text-2xl font-semibold tracking-tight">{category.name}</h1>
+      <h1 className="page-title mt-3">{category.name}</h1>
       <p className="mt-2 text-sm text-muted">{articleLabel(products.length)}. Le chiffrage se demande pour chaque référence.</p>
       {sector && sector.categories.length > 1 ? (
         <ul className="mt-4 flex flex-wrap gap-2">
@@ -57,7 +57,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                 href={`/nos-produits/${item.id}`}
                 aria-current={item.id === category.id ? "page" : undefined}
                 className={`inline-flex rounded-md border px-2.5 py-1 text-sm ${
-                  item.id === category.id ? "border-blue bg-well font-medium text-blue" : "border-line text-muted hover:bg-well"
+                  item.id === category.id ? "border-[#f0a030] bg-[#f0a030] font-medium text-ink" : "border-line text-muted hover:bg-well"
                 }`}
               >
                 {item.name}

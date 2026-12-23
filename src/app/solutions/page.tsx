@@ -21,9 +21,9 @@ export default function SolutionsPage() {
   const sectors = getSectors();
 
   return (
-    <section className="page-gutter py-6">
-      <h1 className="text-2xl font-semibold tracking-tight">Solutions</h1>
-      <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+    <section className="page-gutter page-section">
+      <h1 className="page-title">Solutions</h1>
+      <p className="page-lead">
         Les familles du catalogue sont rangées en quatre secteurs. Chaque article se consulte, puis se chiffre sur demande.
       </p>
       <div className="mt-6 space-y-4">
@@ -31,7 +31,7 @@ export default function SolutionsPage() {
           const pair = sectorPhotos[sector.id];
           const photo = pair ? getProduct(pair[0], pair[1]) : null;
           return (
-            <article key={sector.id} id={sector.id} className="scroll-mt-24 grid gap-4 rounded-lg border border-line p-4 sm:grid-cols-[11rem_1fr]">
+            <article key={sector.id} id={sector.id} className="surface scroll-mt-24 grid gap-5 p-5 sm:grid-cols-[12rem_1fr]">
               <div className="plate flex h-36 items-center justify-center p-3">
                 {photo?.image ? (
                   <SeriesPhoto image={photo.image} width={180} className="max-h-full max-w-full object-contain" />
