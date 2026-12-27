@@ -119,9 +119,6 @@ export function HomePage() {
           </div>
           <HeroStage />
         </div>
-        <p className="hero-word" aria-hidden="true">
-          NEYAFLUID
-        </p>
       </section>
 
       <CategoryShowcase
