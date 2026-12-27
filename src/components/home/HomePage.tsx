@@ -6,6 +6,7 @@ import { Faq } from "@/components/landing/Faq";
 import { landingWhatsAppUrl } from "@/components/landing/contact";
 import { getAllProducts, getBrands, type CatalogueProduct } from "@/lib/catalogue";
 import { getSectors } from "@/lib/sectors";
+import { SiteAddress } from "@/components/layout/SiteAddress";
 import { site } from "@/lib/site";
 import { CategoryShowcase } from "./CategoryShowcase";
 import { HeroStage } from "./HeroStage";
@@ -283,11 +284,7 @@ export function HomePage() {
           </Reveal>
           <Reveal delay={90}>
             <address className="text-sm not-italic leading-relaxed text-muted">
-              {site.addressLines.map((line) => (
-                <span key={line} className="block">
-                  {line}
-                </span>
-              ))}
+              <SiteAddress className="hover:text-ink hover:underline" />
             </address>
           </Reveal>
         </section>

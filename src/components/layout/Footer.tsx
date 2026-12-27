@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getSectors } from "@/lib/sectors";
 import { navigation, site } from "@/lib/site";
 import { Logo } from "./Logo";
+import { SiteAddress } from "./SiteAddress";
 
 export function Footer() {
   const sectors = getSectors();
@@ -30,11 +31,7 @@ export function Footer() {
         <div className="text-sm">
           <h2 className="text-xs font-medium tracking-[0.12em] text-muted uppercase">Contact</h2>
           <address className="mt-3 space-y-1 not-italic text-muted">
-            {site.addressLines.map((line) => (
-              <span key={line} className="block">
-                {line}
-              </span>
-            ))}
+            <SiteAddress className="block space-y-1 hover:text-ink hover:underline" />
             <a href={`tel:${site.phoneTel}`} className="mt-2 block text-ink hover:underline">
               {site.phoneDisplay}
             </a>

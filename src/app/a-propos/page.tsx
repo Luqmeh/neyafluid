@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SiteAddress } from "@/components/layout/SiteAddress";
 import { pageMetadata, site } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata(
@@ -40,11 +41,7 @@ export default function AboutPage() {
         ))}
       </ul>
       <address className="mt-6 text-sm not-italic leading-relaxed">
-        {site.addressLines.map((line) => (
-          <span key={line} className="block">
-            {line}
-          </span>
-        ))}
+        <SiteAddress className="hover:underline" />
         <a href={`tel:${site.phoneTel}`} className="mt-2 block font-medium text-blue">
           {site.phoneDisplay}
         </a>

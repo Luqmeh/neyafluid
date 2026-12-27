@@ -1,3 +1,4 @@
+import { SiteAddress } from "@/components/layout/SiteAddress";
 import { QuotationForm } from "@/components/quote/QuotationForm";
 import { pageMetadata, site } from "@/lib/site";
 
@@ -29,11 +30,7 @@ export default function ContactPage() {
           </a>
           <p className="mt-4 text-xs text-muted">Adresse</p>
           <address className="mt-1 not-italic leading-relaxed">
-            {site.addressLines.map((line) => (
-              <span key={line} className="block">
-                {line}
-              </span>
-            ))}
+            <SiteAddress className="hover:underline" />
           </address>
         </aside>
         <QuotationForm heading="Votre demande" />

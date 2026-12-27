@@ -275,7 +275,10 @@ export function LandingPage() {
             </p>
             <p className="mt-10 inline-flex items-center gap-2 text-ink-muted">
               <MapPin className="size-5 shrink-0 text-sky" aria-hidden="true" />
-              Magasin n° 02, rue 07, Bd Abou Hounaifa Naamane, Quartier Bernoussi-02, Casablanca 20600
+              <a href={site.mapsUrl} {...external} className="hover:underline">
+                Magasin n° 02, rue 07, Bd Abou Hounaifa Naamane, Quartier Bernoussi-02, Casablanca 20600
+                <span className="sr-only">, ouvre Google Maps dans un nouvel onglet</span>
+              </a>
             </p>
           </div>
         </section>
