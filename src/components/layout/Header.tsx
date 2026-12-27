@@ -1,6 +1,6 @@
 "use client";
 
-import { Menu, Search, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -11,6 +11,10 @@ function active(href: string, path: string) {
   if (href === "/") return path === "/";
   return path === href || path.startsWith(`${href}/`);
 }
+
+const headerNavigation = navigation.filter((item) => item.href !== "/solutions");
+const leftNav = headerNavigation.filter((item) => item.href === "/" || item.href === "/a-propos");
+const rightNav = headerNavigation.filter((item) => item.href !== "/" && item.href !== "/a-propos");
 
 export function Header() {
   const path = usePathname();
@@ -34,38 +38,37 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="relative border-b border-[#c5d5dc] bg-[#f4fafb]/95 backdrop-blur-sm">
-      <div className="page-gutter flex h-16 items-center gap-4">
-        <Link href="/" className="shrink-0" onClick={() => setOpen(false)}>
-          <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-9 w-auto" />
-        </Link>
-        <nav className="ml-3 hidden items-center gap-0.5 lg:flex" aria-label="Navigation principale">
-          {navigation.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              aria-current={active(item.href, path) ? "page" : undefined}
-              className={`nav-link border-b-2 px-2.5 py-1.5 text-[13px] tracking-[0.01em] ${
-                active(item.href, path)
-                  ? "border-[#f0a030] font-semibold text-[#102433]"
-                  : "border-transparent text-[#3e5362] hover:text-[#102433]"
-              }`}
-            >
+    <header className="site-header">
+      <div className="page-gutter site-header-bar">
+        <nav className="site-nav" aria-label="Navigation principale">
+          {leftNav.map((item) => (
+            <Link key={item.href} href={item.href} aria-current={active(item.href, path) ? "page" : undefined}>
               {item.label}
             </Link>
           ))}
         </nav>
-        <form action="/nos-produits" className="relative ml-auto hidden w-40 xl:block">
-          <Search aria-hidden="true" size={14} className="pointer-events-none absolute top-1/2 left-2.5 -translate-y-1/2 text-muted" />
-          <input name="q" type="search" placeholder="Rechercher" aria-label="Rechercher dans le catalogue" className="field h-8 pl-8 text-[13px]" />
-        </form>
-        <Link href="/contact" className="btn btn-primary ml-auto hidden min-[420px]:inline-flex xl:ml-0">
-          Demander un devis
+        <Link href="/" className="site-logo" onClick={() => setOpen(false)}>
+          <Logo alt="NEYAFLUID — Industriel et Bâtiment" priority className="h-8 w-auto" />
         </Link>
+        <div className="site-header-end">
+          <nav className="site-nav" aria-label="Catalogue et contact">
+            {rightNav.map((item) => (
+              <Link key={item.href} href={item.href} aria-current={active(item.href, path) ? "page" : undefined}>
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+          <form action="/nos-produits" className="site-search relative w-36">
+            <input name="q" type="search" placeholder="Rechercher" aria-label="Rechercher dans le catalogue" className="field h-9 text-[13px]" />
+          </form>
+          <Link href="/contact" className="btn btn-primary">
+            Demander un devis
+          </Link>
+        </div>
         <button
           type="button"
           ref={buttonRef}
-          className="btn btn-line ml-auto sm:ml-0 lg:hidden"
+          className="btn btn-line site-menu-btn"
           aria-expanded={open}
           aria-controls="navigation-mobile"
           onClick={() => setOpen((value) => !value)}
@@ -78,21 +81,19 @@ export function Header() {
         <nav
           id="navigation-mobile"
           ref={panelRef}
-          className="page-gutter absolute inset-x-0 top-full z-30 border-b border-[#c5d5dc] bg-[#f4fafb] py-4 lg:hidden"
+          className="page-gutter site-menu"
           aria-label="Navigation mobile"
         >
           <form action="/nos-produits" className="mb-3">
             <input name="q" type="search" placeholder="Rechercher un article" aria-label="Rechercher dans le catalogue" className="field" />
           </form>
           <ul className="space-y-1">
-            {navigation.map((item) => (
+            {headerNavigation.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
                   aria-current={active(item.href, path) ? "page" : undefined}
-                  className={`block border-l-2 px-3 py-2 text-sm ${
-                    active(item.href, path) ? "border-[#f0a030] font-semibold text-[#102433]" : "border-transparent text-[#3e5362]"
-                  }`}
+                  className={`block px-1 py-2 text-sm ${active(item.href, path) ? "font-medium text-ink" : "text-muted"}`}
                   onClick={() => setOpen(false)}
                 >
                   {item.label}

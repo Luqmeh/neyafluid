@@ -57,7 +57,7 @@ export const FAMILIES: Family[] = [
     label: "Tubes et raccords PPR",
     summary: "Les réseaux de distribution d'eau chaude et d'eau froide.",
     markers: ["Réseau PPR"],
-    href: "/nos-produits/tubes-raccords-ppr",
+    href: "/nos-produits/tubes-cuivre",
   },
 ];
 

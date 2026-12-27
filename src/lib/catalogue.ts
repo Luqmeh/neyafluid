@@ -12,7 +12,19 @@ export type BrandCard = {
   id: string;
   name: string;
   detail: string | null;
-  logo: "unmak" | "ferco" | "neyafluid" | null;
+  logo:
+    | "unmak"
+    | "ferco"
+    | "neyafluid"
+    | "kodsan"
+    | "imera"
+    | "baico"
+    | "drenex"
+    | "stcmost"
+    | "reco"
+    | "astral-chemical"
+    | "niron"
+    | null;
   count: number;
 };
 
@@ -40,6 +52,14 @@ const logoByBrandId = {
   unmak: "unmak",
   ferco: "ferco",
   neyafluid: "neyafluid",
+  kodsan: "kodsan",
+  imera: "imera",
+  baico: "baico",
+  drenex: "drenex",
+  stcmost: "stcmost",
+  reco: "reco",
+  "astral-chemical": "astral-chemical",
+  niron: "niron",
 } as const;
 
 function categoriesFrom(value: unknown): CategoryRecord[] {

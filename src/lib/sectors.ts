@@ -5,7 +5,15 @@ const sectorDefinitions = [
     id: "chauffage-eau-chaude",
     name: "Chauffage et eau chaude",
     text: "Chaudières électriques, ballons, vases d'expansion et matériel de chauffage.",
-    categoryIds: ["chaudieres-electriques", "ballons-preparateurs-ecs", "vases-expansion-pressomats", "chauffage"],
+    categoryIds: [
+      "chaudieres-electriques",
+      "chaudieres",
+      "ballons-preparateurs-ecs",
+      "vases-expansion-pressomats",
+      "chauffage",
+      "climatisation",
+      "pompes-a-chaleur",
+    ],
   },
   {
     id: "pompage",
@@ -16,8 +24,8 @@ const sectorDefinitions = [
   {
     id: "reseaux",
     name: "Réseaux",
-    text: "Tubes et raccords PPR.",
-    categoryIds: ["tubes-raccords-ppr"],
+    text: "Tubes pour les réseaux d'eau.",
+    categoryIds: ["tubes-cuivre"],
   },
   {
     id: "salle-de-bain",
@@ -42,7 +50,17 @@ export function getSectors(): Sector[] {
       const category = categories.find((item) => item.id === id);
       return category ? [category] : [];
     });
-    if (items.length === 0) return [];
+    if (items.length === 0 && sector.categoryIds.every((id) => !categories.some((category) => category.id === id))) {
+      return [
+        {
+          id: sector.id,
+          name: sector.name,
+          text: sector.text,
+          categories: [],
+          count: 0,
+        },
+      ];
+    }
     return [
       {
         id: sector.id,

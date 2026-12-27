@@ -3,15 +3,15 @@ import { TrendingRail } from "./TrendingRail";
 
 /** Preview-only selection. Remove this file, TrendingRail.tsx, and the LandingPage insertion to revert. */
 const FEATURED_IDS = [
-  "unmak-uek",
-  "kodsan-stockage",
-  "imera-vase-chauffage",
-  "imera-pressomat",
-  "baico-cpd-25-60-180",
-  "baico-bt-50-17-7",
-  "ferco-spider",
-  "niron-tube-pn20",
-  "niron-vanne",
+  "unmak-chaudiere-electrique",
+  "cordivari-ballon",
+  "reflex-vase",
+  "reflex-pressomat",
+  "wilo-tops",
+  "dab-circulateur",
+  "harvia-generateur-vapeur",
+  "tube-cuivre",
+  "midea-pac",
 ] as const;
 
 export function TrendingProducts() {

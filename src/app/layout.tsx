@@ -1,20 +1,13 @@
 import type { Metadata } from "next";
-import { Fraunces, Schibsted_Grotesk } from "next/font/google";
+import { Manrope } from "next/font/google";
 import { SiteChrome } from "@/components/layout/SiteChrome";
 import { localBusiness, metadataBaseUrl, site } from "@/lib/site";
 import "./globals.css";
 
-const body = Schibsted_Grotesk({
+const sans = Manrope({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["300", "400", "500", "600", "700"],
   variable: "--font-body",
-  display: "swap",
-});
-
-const display = Fraunces({
-  subsets: ["latin"],
-  weight: ["500", "600"],
-  variable: "--font-display",
   display: "swap",
 });
 
@@ -48,11 +41,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     metadataBase.hostname === "localhost" ? localBusiness : { ...localBusiness, url: metadataBase.origin };
 
   return (
-    <html lang="fr" className={`${body.variable} ${display.variable}`}>
+    <html lang="fr" className={sans.variable}>
       <body className="font-sans text-ink">
         <a
           href="#contenu"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-[#f7fbfc] focus:px-3 focus:py-2 focus:text-sm focus:text-[#102433]"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-3 focus:py-2 focus:text-sm focus:text-ink"
         >
           Aller au contenu
         </a>

@@ -31,9 +31,9 @@ export default function AboutPage() {
         NeyaFluid met à disposition des professionnels du matériel de plomberie, de chauffage et d&apos;équipement
         technique. La sélection se fait à partir du catalogue, et le devis est établi à la demande.
       </p>
-      <ul className="mt-6 divide-y divide-line border-y border-line">
+      <ul className="mt-10 divide-y divide-line border-y border-line">
         {points.map((point) => (
-          <li key={point.title} className="grid gap-1 py-4 sm:grid-cols-[14rem_minmax(0,42rem)] sm:gap-6">
+          <li key={point.title} className="grid gap-1 py-6 sm:grid-cols-[14rem_minmax(0,42rem)] sm:gap-6">
             <h2 className="text-sm font-semibold">{point.title}</h2>
             <p className="text-sm leading-relaxed text-muted">{point.text}</p>
           </li>

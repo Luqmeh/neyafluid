@@ -11,83 +11,129 @@
       "id": "unmak",
       "name": "Ünmak",
       "role": "manufacturer",
-      "archiveLogo": "assets/source/BANK OF PICTURE/LOGOS/UNMAK LOGO.png",
-      "alsoInDocuments": true
-    },
-    {
-      "id": "kodsan",
-      "name": "Kodsan",
-      "role": "manufacturer",
-      "archiveLogo": null,
-      "alsoInDocuments": true
-    },
-    {
-      "id": "imera",
-      "name": "Imera",
-      "role": "manufacturer",
-      "origin": "Italie",
-      "archiveLogo": null,
       "alsoInDocuments": true
     },
     {
       "id": "baico",
       "name": "Baico",
       "role": "manufacturer",
-      "series": [
-        "CPD",
-        "BBG",
-        "SCPS",
-        "BT",
-        "DRAFEX",
-        "GRINCOR"
-      ],
-      "archiveLogo": null,
       "alsoInDocuments": true
     },
     {
-      "id": "drenex",
-      "name": "Drenex",
+      "id": "ariston",
+      "name": "Ariston",
       "role": "manufacturer",
-      "archiveLogo": null,
       "alsoInDocuments": true
     },
     {
-      "id": "stcmost",
-      "name": "STCMOST",
+      "id": "bosch",
+      "name": "Bosch",
       "role": "manufacturer",
-      "archiveLogo": null,
       "alsoInDocuments": true
     },
     {
-      "id": "reco",
-      "name": "Reco",
+      "id": "steible",
+      "name": "Steible",
       "role": "manufacturer",
-      "archiveLogo": null,
-      "alsoInDocuments": true
-    },
-    {
-      "id": "ferco",
-      "name": "Ferco",
-      "role": "manufacturer",
-      "archiveLogo": "assets/source/BANK OF PICTURE/LOGOS/LOGO FERCO.webp",
-      "alsoInDocuments": true
-    },
-    {
-      "id": "astral-chemical",
-      "name": "Astral Chemical",
-      "role": "manufacturer",
-      "archiveLogo": null,
       "alsoInDocuments": true,
-      "note": "La page produit écrit Astral Chemical. La couverture du tarif chauffage montre un sigle Astral."
+      "note": "Marque indiquée par le nom de fichier. Aucun logo lisible sur la photo."
     },
     {
-      "id": "niron",
-      "name": "Niron",
+      "id": "sonne",
+      "name": "Sonne",
       "role": "manufacturer",
-      "manufacturer": "Nupi Industrie Italiane",
-      "archiveLogo": null,
+      "alsoInDocuments": true
+    },
+    {
+      "id": "cordivari",
+      "name": "Cordivari",
+      "role": "manufacturer",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "elbi",
+      "name": "Elbi",
+      "role": "manufacturer",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "reflex",
+      "name": "Reflex",
+      "role": "manufacturer",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "sime",
+      "name": "Sime",
+      "role": "manufacturer",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "harvia",
+      "name": "Harvia",
+      "role": "manufacturer",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "midea",
+      "name": "Midea",
+      "role": "manufacturer",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "carrier",
+      "name": "Carrier",
+      "role": "manufacturer",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "systemair",
+      "name": "Systemair",
+      "role": "manufacturer",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "polytropic",
+      "name": "Polytropic",
+      "role": "manufacturer",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "domusa",
+      "name": "Domusa",
+      "role": "manufacturer",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "hitachi",
+      "name": "Hitachi",
+      "role": "manufacturer",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "aquastrong",
+      "name": "Aquastrong",
+      "role": "manufacturer",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "dab",
+      "name": "DAB",
+      "role": "manufacturer",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "wilo",
+      "name": "Wilo",
+      "role": "manufacturer",
+      "alsoInDocuments": true
+    },
+    {
+      "id": "a-confirmer",
+      "name": "Marque à confirmer",
+      "role": "manufacturer",
       "alsoInDocuments": true,
-      "note": "La couverture PPR montre aussi le sigle Nupi."
+      "note": "La marque n'est pas établie par la photo ni par le nom de fichier."
     }
   ]
 }

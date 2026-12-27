@@ -100,7 +100,7 @@ function Part({
         x={x}
         y={y}
         textAnchor="middle"
-        fontFamily="var(--font-mono)"
+        fontFamily="var(--font-body), sans-serif"
         fontSize="13"
         fill={selected ? "var(--pipe-warm)" : "var(--ink-foreground)"}
       >

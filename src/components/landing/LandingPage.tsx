@@ -52,7 +52,7 @@ const PRODUCTS = [
   {
     label: "Meubles de salle de bain",
     text: "Une famille à part, distincte du chauffage et de la plomberie.",
-    href: "/nos-produits/meubles-salle-de-bain",
+    href: "/nos-produits",
   },
 ];
 

@@ -7,14 +7,14 @@ import { pageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata(
   "Solutions",
-  "Quatre secteurs NeyaFluid : chauffage et eau chaude, pompage, réseaux PPR et salle de bain. Devis sur demande.",
+  "Quatre secteurs NeyaFluid : chauffage et eau chaude, pompage, réseaux et salle de bain. Devis sur demande.",
   "/solutions",
 );
 
 const sectorPhotos: Record<string, readonly [string, string]> = {
-  "chauffage-eau-chaude": ["chaudieres-electriques", "chaudiere-electrique-unmak-uek"],
-  pompage: ["pompes-circulateurs", "circulateur-baico-cpd-25-60-180"],
-  reseaux: ["tubes-raccords-ppr", "tube-ppr-niron-pn20"],
+  "chauffage-eau-chaude": ["chaudieres-electriques", "chaudiere-electrique-unmak"],
+  pompage: ["pompes-circulateurs", "circulateur-wilo-tops"],
+  reseaux: ["tubes-cuivre", "tube-cuivre"],
 };
 
 export default function SolutionsPage() {
@@ -31,8 +31,8 @@ export default function SolutionsPage() {
           const pair = sectorPhotos[sector.id];
           const photo = pair ? getProduct(pair[0], pair[1]) : null;
           return (
-            <article key={sector.id} id={sector.id} className="surface scroll-mt-24 grid gap-5 p-5 sm:grid-cols-[12rem_1fr]">
-              <div className="plate flex h-36 items-center justify-center p-3">
+            <article key={sector.id} id={sector.id} className="scroll-mt-28 grid gap-6 border-t border-line py-8 sm:grid-cols-[16rem_1fr]">
+              <div className="plate flex h-48 items-center justify-center p-4">
                 {photo?.image ? (
                   <SeriesPhoto image={photo.image} width={180} className="max-h-full max-w-full object-contain" />
                 ) : (
