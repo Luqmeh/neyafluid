@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageIntro } from "@/components/layout/PageIntro";
 
 export const metadata: Metadata = {
   title: "Page introuvable",
@@ -9,19 +10,26 @@ export const metadata: Metadata = {
 
 export default function NotFound() {
   return (
-    <section className="page-gutter py-10">
-      <h1 className="page-title">Page introuvable</h1>
-      <p className="mt-2 max-w-xl text-sm text-muted">
-        Cette adresse ne correspond à aucune page. Revenez à l&apos;accueil ou ouvrez le catalogue.
-      </p>
-      <div className="mt-5 flex flex-wrap gap-2">
-        <Link href="/" className="btn btn-primary">
-          Retour à l&apos;accueil
-        </Link>
-        <Link href="/nos-produits" className="btn btn-line">
-          Voir les produits
-        </Link>
-      </div>
-    </section>
+    <>
+      <PageIntro
+        kicker="Erreur"
+        title="Page introuvable"
+        lead="Cette adresse ne correspond à aucune page. Revenez à l'accueil ou ouvrez le catalogue."
+        crumbs={[
+          { href: "/", label: "Accueil" },
+          { label: "Page introuvable" },
+        ]}
+      />
+      <section className="page-gutter page-section">
+        <div className="flex flex-wrap gap-2">
+          <Link href="/" className="btn btn-primary">
+            Retour à l&apos;accueil
+          </Link>
+          <Link href="/nos-produits" className="btn btn-line">
+            Voir les produits
+          </Link>
+        </div>
+      </section>
+    </>
   );
 }

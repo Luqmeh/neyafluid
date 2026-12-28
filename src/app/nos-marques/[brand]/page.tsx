@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BrandMark } from "@/components/brands/BrandMark";
 import { ProductCard } from "@/components/catalogue/ProductCard";
+import { PageIntro } from "@/components/layout/PageIntro";
 import { articleLabel, getBrand, getBrands, getProductsForBrand } from "@/lib/catalogue";
 import { pageMetadata } from "@/lib/site";
 
@@ -32,25 +33,35 @@ export default async function BrandPage({ params }: BrandPageProps) {
   const products = getProductsForBrand(brand.id);
 
   return (
-    <section className="page-gutter page-section">
-      <Link href="/nos-marques" className="text-sm text-muted hover:text-blue">
-        Toutes les marques
-      </Link>
-      <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <BrandMark brand={brand} height={32} />
-          <h1 className="page-title mt-2">{brand.name}</h1>
-          {brand.detail ? <p className="mt-1 text-sm text-muted">{brand.detail}</p> : null}
+    <>
+      <PageIntro
+        kicker="Marque"
+        title={brand.name}
+        lead={`${articleLabel(products.length)} au catalogue. Le chiffrage se demande pour chaque référence.`}
+        crumbs={[
+          { href: "/", label: "Accueil" },
+          { href: "/nos-marques", label: "Nos marques" },
+          { label: brand.name },
+        ]}
+      />
+      <section className="page-gutter page-section">
+        <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <BrandMark brand={brand} height={32} />
+            {brand.detail ? <p className="mt-2 text-sm text-muted">{brand.detail}</p> : null}
+          </div>
+          <Link href="/nos-marques" className="text-sm text-blue hover:underline">
+            Toutes les marques
+          </Link>
         </div>
-        <p className="text-sm text-muted">{articleLabel(products.length)}</p>
-      </div>
-      <ul className="cols-wide mt-6 grid grid-cols-2 gap-3 lg:grid-cols-3 xl:grid-cols-4">
-        {products.map((product) => (
-          <li key={product.id}>
-            <ProductCard product={product} showCategory />
-          </li>
-        ))}
-      </ul>
-    </section>
+        <ul className="cols-wide grid grid-cols-2 gap-3 lg:grid-cols-3 xl:grid-cols-4">
+          {products.map((product) => (
+            <li key={product.id}>
+              <ProductCard product={product} showCategory />
+            </li>
+          ))}
+        </ul>
+      </section>
+    </>
   );
 }

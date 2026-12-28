@@ -47,7 +47,7 @@ function FilterGroup({
                 type="button"
                 aria-pressed={selected}
                 className={`w-full rounded-md px-2 py-1.5 text-left text-sm ${
-                  selected ? "bg-[#f0a030] font-medium text-ink" : "text-ink hover:bg-well"
+                  selected ? "bg-[#1570c5] font-medium text-white" : "text-ink hover:bg-well"
                 }`}
                 onClick={() => onChange(option.id)}
               >
@@ -143,7 +143,7 @@ export function CatalogueExplorer({
   return (
     <div>
       <div className="flex flex-col gap-6 lg:flex-row">
-        <aside className="hidden w-56 shrink-0 lg:block" aria-label="Filtres du catalogue">
+        <aside className="surface hidden w-64 shrink-0 p-4 lg:block" aria-label="Filtres du catalogue">
           {filters}
           {filtered ? (
             <button type="button" className="mt-4 text-sm font-medium text-blue hover:underline" onClick={clear}>
@@ -176,11 +176,11 @@ export function CatalogueExplorer({
               <option value="marque">Marque</option>
             </select>
             <div className="flex rounded-md border border-line p-0.5">
-              <button type="button" className={`rounded px-2 py-1 ${view === "grid" ? "bg-[#f0a030] text-ink" : ""}`} aria-pressed={view === "grid"} onClick={() => setView("grid")}>
+              <button type="button" className={`rounded px-2 py-1 ${view === "grid" ? "bg-[#1570c5] text-white" : ""}`} aria-pressed={view === "grid"} onClick={() => setView("grid")}>
                 <LayoutGrid aria-hidden="true" size={15} />
                 <span className="sr-only">Grille</span>
               </button>
-              <button type="button" className={`rounded px-2 py-1 ${view === "list" ? "bg-[#f0a030] text-ink" : ""}`} aria-pressed={view === "list"} onClick={() => setView("list")}>
+              <button type="button" className={`rounded px-2 py-1 ${view === "list" ? "bg-[#1570c5] text-white" : ""}`} aria-pressed={view === "list"} onClick={() => setView("list")}>
                 <List aria-hidden="true" size={15} />
                 <span className="sr-only">Liste</span>
               </button>
@@ -214,7 +214,7 @@ export function CatalogueExplorer({
       {drawer ? (
         <div className="fixed inset-0 z-50 lg:hidden">
           <button type="button" className="absolute inset-0 bg-[#1a2740]/40" aria-label="Fermer les filtres" onClick={() => setDrawer(false)} />
-          <div role="dialog" aria-modal="true" aria-label="Filtres" className="absolute inset-y-0 left-0 flex w-[min(100%,20rem)] flex-col bg-[#f4fafb] shadow-xl">
+          <div role="dialog" aria-modal="true" aria-label="Filtres" className="absolute inset-y-0 left-0 flex w-[min(100%,20rem)] flex-col bg-white shadow-xl">
             <div className="flex items-center justify-between border-b border-line px-4 py-3">
               <h2 className="text-sm font-semibold">Filtres</h2>
               <button type="button" ref={closeRef} className="btn btn-line" onClick={() => setDrawer(false)}>

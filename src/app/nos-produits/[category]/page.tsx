@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProductCard } from "@/components/catalogue/ProductCard";
+import { PageIntro } from "@/components/layout/PageIntro";
 import { articleLabel, getCategories, getCategory, getProductsForCategory } from "@/lib/catalogue";
 import { sectorForCategory } from "@/lib/sectors";
 import { pageMetadata } from "@/lib/site";
@@ -33,46 +34,44 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   const sector = sectorForCategory(category.id);
 
   return (
-    <section className="page-gutter page-section">
-      <nav aria-label="Fil d'Ariane" className="text-sm text-muted">
-        <Link href="/nos-produits" className="hover:text-blue">
-          Catalogue
-        </Link>
-        {sector ? (
-          <>
-            <span aria-hidden="true"> / </span>
-            <Link href={`/solutions#${sector.id}`} className="hover:text-blue">
-              {sector.name}
-            </Link>
-          </>
+    <>
+      <PageIntro
+        kicker="Catalogue"
+        title={category.name}
+        lead={`${articleLabel(products.length)}. Le chiffrage se demande pour chaque référence.`}
+        crumbs={[
+          { href: "/", label: "Accueil" },
+          { href: "/nos-produits", label: "Catalogue" },
+          ...(sector ? [{ href: `/solutions#${sector.id}`, label: sector.name }] : []),
+          { label: category.name },
+        ]}
+      />
+      <section className="page-gutter page-section">
+        {sector && sector.categories.length > 1 ? (
+          <ul className="mb-6 flex flex-wrap gap-2">
+            {sector.categories.map((item) => (
+              <li key={item.id}>
+                <Link
+                  href={`/nos-produits/${item.id}`}
+                  aria-current={item.id === category.id ? "page" : undefined}
+                  className={`inline-flex rounded-md border px-2.5 py-1 text-sm ${
+                    item.id === category.id ? "border-[#1570c5] bg-[#1570c5] font-medium text-white" : "border-line text-muted hover:bg-well"
+                  }`}
+                >
+                  {item.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
         ) : null}
-      </nav>
-      <h1 className="page-title mt-3">{category.name}</h1>
-      <p className="mt-2 text-sm text-muted">{articleLabel(products.length)}. Le chiffrage se demande pour chaque référence.</p>
-      {sector && sector.categories.length > 1 ? (
-        <ul className="mt-4 flex flex-wrap gap-2">
-          {sector.categories.map((item) => (
-            <li key={item.id}>
-              <Link
-                href={`/nos-produits/${item.id}`}
-                aria-current={item.id === category.id ? "page" : undefined}
-                className={`inline-flex rounded-md border px-2.5 py-1 text-sm ${
-                  item.id === category.id ? "border-[#f0a030] bg-[#f0a030] font-medium text-ink" : "border-line text-muted hover:bg-well"
-                }`}
-              >
-                {item.name}
-              </Link>
+        <ul className="cols-wide grid grid-cols-2 gap-3 lg:grid-cols-3 xl:grid-cols-4">
+          {products.map((product) => (
+            <li key={product.id}>
+              <ProductCard product={product} />
             </li>
           ))}
         </ul>
-      ) : null}
-      <ul className="cols-wide mt-6 grid grid-cols-2 gap-3 lg:grid-cols-3 xl:grid-cols-4">
-        {products.map((product) => (
-          <li key={product.id}>
-            <ProductCard product={product} />
-          </li>
-        ))}
-      </ul>
-    </section>
+      </section>
+    </>
   );
 }

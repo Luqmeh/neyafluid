@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
+import { PageIntro } from "@/components/layout/PageIntro";
 import { pageMetadata, site } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata(
@@ -11,7 +13,7 @@ export const metadata: Metadata = pageMetadata(
 const points = [
   {
     title: "Équipements techniques",
-    text: "Plomberie, chauffage, pompes, réseaux PPR et meubles de salle de bain pour les chantiers et les installations.",
+    text: "Plomberie, chauffage, pompes et réseaux pour les chantiers et les installations.",
   },
   {
     title: "Professionnels au Maroc",
@@ -25,33 +27,53 @@ const points = [
 
 export default function AboutPage() {
   return (
-    <section className="page-gutter page-section">
-      <h1 className="page-title">À propos</h1>
-      <p className="page-lead">
-        NeyaFluid met à disposition des professionnels du matériel de plomberie, de chauffage et d&apos;équipement
-        technique. La sélection se fait à partir du catalogue, et le devis est établi à la demande.
-      </p>
-      <ul className="mt-6 divide-y divide-line border-y border-line">
-        {points.map((point) => (
-          <li key={point.title} className="grid gap-1 py-4 sm:grid-cols-[14rem_minmax(0,42rem)] sm:gap-6">
-            <h2 className="text-sm font-semibold">{point.title}</h2>
-            <p className="text-sm leading-relaxed text-muted">{point.text}</p>
-          </li>
-        ))}
-      </ul>
-      <address className="mt-6 text-sm not-italic leading-relaxed">
-        {site.addressLines.map((line) => (
-          <span key={line} className="block">
-            {line}
-          </span>
-        ))}
-        <a href={`tel:${site.phoneTel}`} className="mt-2 block font-medium text-blue">
-          {site.phoneDisplay}
-        </a>
-      </address>
-      <Link href="/contact" className="btn btn-primary mt-5">
-        Demander un devis
-      </Link>
-    </section>
+    <>
+      <PageIntro
+        kicker="Notre entreprise"
+        title="NeyaFluid à Casablanca"
+        lead="NeyaFluid fournit aux professionnels au Maroc des équipements de plomberie, de chauffage, de pompage et de bâtiment. Le catalogue se consulte, et le devis est établi sur demande."
+        crumbs={[
+          { href: "/", label: "Accueil" },
+          { label: "À propos" },
+        ]}
+      />
+      <section className="page-gutter page-section">
+        <div className="grid items-center gap-10 lg:grid-cols-2">
+          <div className="overflow-hidden rounded-2xl">
+            <Image src="/landing/magasin.jpg" alt="" width={1472} height={1104} className="h-full w-full object-cover" />
+            <p className="bg-white px-3 py-2 text-xs text-muted">Visuel illustratif, pas une photo du magasin.</p>
+          </div>
+          <div>
+            <p className="section-kicker">Le magasin</p>
+            <h2 className="section-title">Un point de contact à Bernoussi</h2>
+            <p className="page-lead">
+              NeyaFluid met à disposition des professionnels du matériel de plomberie, de chauffage et d&apos;équipement
+              technique. La sélection se fait à partir du catalogue, et le devis est établi à la demande.
+            </p>
+            <address className="mt-6 text-sm not-italic leading-relaxed">
+              {site.addressLines.map((line) => (
+                <span key={line} className="block">
+                  {line}
+                </span>
+              ))}
+              <a href={`tel:${site.phoneTel}`} className="mt-2 block font-semibold text-blue">
+                {site.phoneDisplay}
+              </a>
+            </address>
+          </div>
+        </div>
+        <ul className="mt-12 grid gap-4 md:grid-cols-3">
+          {points.map((point) => (
+            <li key={point.title} className="fact-card">
+              <h2 className="text-base font-extrabold">{point.title}</h2>
+              <p className="mt-2 text-sm leading-relaxed text-muted">{point.text}</p>
+            </li>
+          ))}
+        </ul>
+        <Link href="/contact" className="btn btn-primary mt-8">
+          Demander un devis
+        </Link>
+      </section>
+    </>
   );
 }

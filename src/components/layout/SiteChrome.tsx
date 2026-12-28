@@ -1,18 +1,17 @@
-"use client";
-
-import { usePathname } from "next/navigation";
+import { getCategories } from "@/lib/catalogue";
 import { Footer } from "./Footer";
 import { Header } from "./Header";
+import { WhatsAppFab } from "./WhatsAppFab";
 
 export function SiteChrome({ children }: { children: React.ReactNode }) {
-  const path = usePathname();
-  if (path === "/") return children;
+  const categories = getCategories();
 
   return (
     <div className="shell">
-      <Header />
+      <Header categories={categories} />
       <main id="contenu">{children}</main>
       <Footer />
+      <WhatsAppFab />
     </div>
   );
 }

@@ -29,11 +29,11 @@ export function ProductCard({
         )}
       </Link>
       <div className={`flex min-w-0 flex-1 flex-col ${list ? "p-3" : "p-3.5"}`}>
-        <p className="text-[11px] font-semibold tracking-[0.12em] text-blue uppercase">
-          <Link href={`/nos-marques/${product.brandId}`} className="hover:text-blue">
+        <p className="inline-flex w-fit rounded-full bg-[#1570c5] px-2 py-0.5 text-[11px] font-semibold tracking-[0.08em] text-white uppercase">
+          <Link href={`/nos-marques/${product.brandId}`} className="hover:underline">
             {product.brand}
           </Link>
-          {showCategory ? <span className="font-normal normal-case tracking-normal"> · {product.categoryName}</span> : null}
+          {showCategory ? <span className="font-normal normal-case tracking-normal text-white/80"> · {product.categoryName}</span> : null}
         </p>
         <h2 className="mt-1.5 line-clamp-2 text-[0.95rem] font-semibold leading-snug text-ink">
           <Link href={href} className="hover:text-blue">
