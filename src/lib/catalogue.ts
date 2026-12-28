@@ -12,36 +12,7 @@ export type BrandCard = {
   id: string;
   name: string;
   detail: string | null;
-  logo:
-    | "unmak"
-    | "ferco"
-    | "neyafluid"
-    | "kodsan"
-    | "imera"
-    | "baico"
-    | "drenex"
-    | "stcmost"
-    | "reco"
-    | "astral-chemical"
-    | "niron"
-    | "ariston"
-    | "bosch"
-    | "sonne"
-    | "cordivari"
-    | "elbi"
-    | "reflex"
-    | "sime"
-    | "harvia"
-    | "midea"
-    | "carrier"
-    | "systemair"
-    | "polytropic"
-    | "domusa"
-    | "hitachi"
-    | "aquastrong"
-    | "dab"
-    | "wilo"
-    | null;
+  logo: "unmak" | "ferco" | "neyafluid" | null;
   count: number;
 };
 
@@ -69,31 +40,6 @@ const logoByBrandId = {
   unmak: "unmak",
   ferco: "ferco",
   neyafluid: "neyafluid",
-  kodsan: "kodsan",
-  imera: "imera",
-  baico: "baico",
-  drenex: "drenex",
-  stcmost: "stcmost",
-  reco: "reco",
-  "astral-chemical": "astral-chemical",
-  niron: "niron",
-  ariston: "ariston",
-  bosch: "bosch",
-  sonne: "sonne",
-  cordivari: "cordivari",
-  elbi: "elbi",
-  reflex: "reflex",
-  sime: "sime",
-  harvia: "harvia",
-  midea: "midea",
-  carrier: "carrier",
-  systemair: "systemair",
-  polytropic: "polytropic",
-  domusa: "domusa",
-  hitachi: "hitachi",
-  aquastrong: "aquastrong",
-  dab: "dab",
-  wilo: "wilo",
 } as const;
 
 function categoriesFrom(value: unknown): CategoryRecord[] {

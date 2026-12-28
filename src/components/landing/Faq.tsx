@@ -30,25 +30,25 @@ export function Faq() {
   const [open, setOpen] = useState<string | null>(null);
 
   return (
-    <div className="mt-8">
+    <div className="mt-10">
       {FAQ.map((item) => {
         const expanded = open === item.q;
         return (
-          <div key={item.q} className="border-b border-line">
+          <div key={item.q} className="border-b">
             <h3>
               <button
                 type="button"
                 aria-expanded={expanded}
-                className="flex w-full cursor-pointer items-center justify-between py-5 text-left text-lg font-normal"
+                className="flex w-full flex-1 cursor-pointer items-center justify-between py-5 text-left text-lg font-semibold transition-all hover:underline"
                 onClick={() => setOpen(expanded ? null : item.q)}
               >
                 {item.q}
                 <ChevronDown
-                  className={`h-4 w-4 shrink-0 text-muted transition-transform duration-200 ${expanded ? "rotate-180" : ""}`}
+                  className={`h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200 ${expanded ? "rotate-180" : ""}`}
                 />
               </button>
             </h3>
-            {expanded ? <p className="pb-4 text-base leading-relaxed text-muted">{item.a}</p> : null}
+            {expanded ? <p className="pb-4 text-base leading-relaxed text-muted-foreground">{item.a}</p> : null}
           </div>
         );
       })}

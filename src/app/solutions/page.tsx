@@ -31,8 +31,8 @@ export default function SolutionsPage() {
           const pair = sectorPhotos[sector.id];
           const photo = pair ? getProduct(pair[0], pair[1]) : null;
           return (
-            <article key={sector.id} id={sector.id} className="scroll-mt-28 grid gap-6 border-t border-line py-8 sm:grid-cols-[16rem_1fr]">
-              <div className="plate flex h-48 items-center justify-center p-4">
+            <article key={sector.id} id={sector.id} className="surface scroll-mt-24 grid gap-5 p-5 sm:grid-cols-[12rem_1fr]">
+              <div className="plate flex h-36 items-center justify-center p-3">
                 {photo?.image ? (
                   <SeriesPhoto image={photo.image} width={180} className="max-h-full max-w-full object-contain" />
                 ) : (

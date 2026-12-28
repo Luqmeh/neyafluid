@@ -1,5 +1,5 @@
-const LOGO_SRC = "/images/branding/neyafluid-logo.svg";
-const LOGO_RATIO = 494 / 136;
+import Image from "next/image";
+import logo from "../../../assets/branding/neyafluid-logo.png";
 
 type LogoProps = {
   alt: string;
@@ -9,19 +9,16 @@ type LogoProps = {
 };
 
 export function Logo({ alt, height = 48, priority = false, className }: LogoProps) {
-  const width = Math.round(LOGO_RATIO * height);
+  const width = Math.round((logo.width / logo.height) * height);
 
   return (
-    // SVG stays sharp at every display size; the image optimizer would rasterize it.
-    // eslint-disable-next-line @next/next/no-img-element
-    <img
-      src={LOGO_SRC}
+    <Image
+      src={logo}
       alt={alt}
       width={width}
       height={height}
+      priority={priority}
       className={className}
-      decoding={priority ? "sync" : "async"}
-      fetchPriority={priority ? "high" : "auto"}
     />
   );
 }

@@ -2,26 +2,25 @@ import Link from "next/link";
 import { getSectors } from "@/lib/sectors";
 import { navigation, site } from "@/lib/site";
 import { Logo } from "./Logo";
-import { SiteAddress } from "./SiteAddress";
 
 export function Footer() {
   const sectors = getSectors();
 
   return (
-    <footer className="border-t border-line bg-white">
-      <div className="page-gutter grid gap-10 py-14 md:grid-cols-[1.2fr_0.8fr_1fr]">
+    <footer className="border-t border-[#c5d5dc] bg-[#dcecf1]">
+      <div className="page-gutter grid gap-10 py-12 md:grid-cols-3">
         <div>
-          <Logo alt="" height={30} />
-          <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted">
-            Catalogue professionnel, devis sur demande, sans vente en ligne.
+          <Logo alt="" height={32} />
+          <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted">
+            {site.shortName} — {site.tagline}. Catalogue professionnel, devis sur demande, sans vente en ligne.
           </p>
         </div>
         <div className="text-sm">
-          <h2 className="text-xs font-medium tracking-[0.12em] text-muted uppercase">Navigation</h2>
-          <ul className="mt-3 space-y-2">
+          <h2 className="text-xs font-semibold tracking-[0.14em] text-ink uppercase">Navigation</h2>
+          <ul className="mt-2 space-y-1.5">
             {navigation.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="text-ink hover:text-blue">
+                <Link href={item.href} className="text-muted hover:text-ink">
                   {item.label}
                 </Link>
               </li>
@@ -29,9 +28,13 @@ export function Footer() {
           </ul>
         </div>
         <div className="text-sm">
-          <h2 className="text-xs font-medium tracking-[0.12em] text-muted uppercase">Contact</h2>
-          <address className="mt-3 space-y-1 not-italic text-muted">
-            <SiteAddress className="block space-y-1 hover:text-ink hover:underline" />
+          <h2 className="text-xs font-semibold tracking-[0.14em] text-ink uppercase">Contact</h2>
+          <address className="mt-2 space-y-1 not-italic text-muted">
+            {site.addressLines.map((line) => (
+              <span key={line} className="block">
+                {line}
+              </span>
+            ))}
             <a href={`tel:${site.phoneTel}`} className="mt-2 block text-ink hover:underline">
               {site.phoneDisplay}
             </a>
@@ -40,8 +43,8 @@ export function Footer() {
               <span className="sr-only">, nouvel onglet</span>
             </a>
           </address>
-          <h2 className="mt-6 text-xs font-medium tracking-[0.12em] text-muted uppercase">Activités</h2>
-          <ul className="mt-3 space-y-2">
+          <h2 className="mt-6 text-xs font-semibold tracking-[0.14em] text-ink uppercase">Secteurs</h2>
+          <ul className="mt-2 space-y-1.5">
             {sectors.map((sector) => (
               <li key={sector.id}>
                 <Link href={`/solutions#${sector.id}`} className="text-muted hover:text-ink">

@@ -1,5 +1,15 @@
 import type { Metadata } from "next";
-import { HomePage } from "@/components/home/HomePage";
+import { JetBrains_Mono } from "next/font/google";
+import { LandingPage } from "@/components/landing/LandingPage";
+import "./landing.css";
+import "./brand.css";
+
+const mono = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-landing-mono",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: { absolute: "NeyaFluid — Équipements pour l'industrie et le bâtiment" },
@@ -8,6 +18,10 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-export default function Page() {
-  return <HomePage />;
+export default function HomePage() {
+  return (
+    <div className={`nf-landing ${mono.variable}`}>
+      <LandingPage />
+    </div>
+  );
 }

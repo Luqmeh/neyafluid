@@ -16,8 +16,6 @@ export const site = {
     "Quartier Bernoussi-02",
     "Casablanca 20600",
   ],
-  mapsUrl:
-    "https://www.google.com/maps/place/NEYAFLUID/@33.6081924,-7.4965864,17z/data=!3m1!4b1!4m6!3m5!1s0xda7d39447d200cf:0x8b58292e7e7bf1c0!8m2!3d33.6081924!4d-7.4965864!16s%2Fg%2F11z_4kfmh4",
 } as const;
 
 export const navigation = [
