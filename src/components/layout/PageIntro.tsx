@@ -27,7 +27,7 @@ export function PageIntro({
             </span>
           ))}
         </nav>
-        <p className="section-kicker mt-5 text-[#8ec4f0]">{kicker}</p>
+        <p className="section-kicker mt-5 text-[#f0a830]">{kicker}</p>
         <h1>{title}</h1>
         <p>{lead}</p>
         {actions ? <div className="mt-6 flex flex-wrap gap-3">{actions}</div> : null}

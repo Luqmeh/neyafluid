@@ -10,7 +10,7 @@ export function Footer() {
 
   return (
     <footer className="site-footer">
-      <div className="page-gutter grid gap-10 py-12 md:grid-cols-2 xl:grid-cols-4">
+      <div className="footer-main page-gutter grid gap-10 py-12 md:grid-cols-2 xl:grid-cols-4">
         <div>
           <Logo alt="NEYAFLUID — Industriel et Bâtiment" height={34} tone="dark" />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#b7c6d6]">
@@ -32,7 +32,7 @@ export function Footer() {
         </div>
         <div className="text-sm">
           <h2 className="text-xs font-semibold tracking-[0.14em] text-white uppercase">Produits</h2>
-          <ul className="mt-3 space-y-2">
+          <ul className="footer-products mt-3 space-y-2">
             <li>
               <Link href="/nos-produits" className="text-[#b7c6d6] hover:text-white">
                 Tout le catalogue

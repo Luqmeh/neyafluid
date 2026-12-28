@@ -47,7 +47,7 @@ function FilterGroup({
                 type="button"
                 aria-pressed={selected}
                 className={`w-full rounded-md px-2 py-1.5 text-left text-sm ${
-                  selected ? "bg-[#1570c5] font-medium text-white" : "text-ink hover:bg-well"
+                  selected ? "bg-[#006a9a] font-medium text-white" : "text-ink hover:bg-well"
                 }`}
                 onClick={() => onChange(option.id)}
               >
@@ -176,11 +176,11 @@ export function CatalogueExplorer({
               <option value="marque">Marque</option>
             </select>
             <div className="flex rounded-md border border-line p-0.5">
-              <button type="button" className={`rounded px-2 py-1 ${view === "grid" ? "bg-[#1570c5] text-white" : ""}`} aria-pressed={view === "grid"} onClick={() => setView("grid")}>
+              <button type="button" className={`rounded px-2 py-1 ${view === "grid" ? "bg-[#006a9a] text-white" : ""}`} aria-pressed={view === "grid"} onClick={() => setView("grid")}>
                 <LayoutGrid aria-hidden="true" size={15} />
                 <span className="sr-only">Grille</span>
               </button>
-              <button type="button" className={`rounded px-2 py-1 ${view === "list" ? "bg-[#1570c5] text-white" : ""}`} aria-pressed={view === "list"} onClick={() => setView("list")}>
+              <button type="button" className={`rounded px-2 py-1 ${view === "list" ? "bg-[#006a9a] text-white" : ""}`} aria-pressed={view === "list"} onClick={() => setView("list")}>
                 <List aria-hidden="true" size={15} />
                 <span className="sr-only">Liste</span>
               </button>

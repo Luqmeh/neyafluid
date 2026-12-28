@@ -1,15 +1,16 @@
 import Image, { type StaticImageData } from "next/image";
-import neyaLogo from "../../../assets/branding/neyafluid-logo.png";
 import fercoLogo from "../../../assets/source/BANK OF PICTURE/LOGOS/LOGO FERCO.webp";
 import unmakLogo from "../../../assets/source/BANK OF PICTURE/LOGOS/UNMAK LOGO.png";
 import type { BrandCard } from "@/lib/catalogue";
 
 type LogoId = NonNullable<BrandCard["logo"]>;
 
+const NEYA_LOGO_SRC = "/images/branding/neyafluid-logo-4k.png";
+const NEYA_LOGO_RATIO = 3840 / 1057;
+
 const archiveLogos: Partial<Record<LogoId, StaticImageData>> = {
   unmak: unmakLogo,
   ferco: fercoLogo,
-  neyafluid: neyaLogo,
 };
 
 const publicLogos: Partial<Record<LogoId, { src: string; width: number; height: number }>> = {
@@ -41,6 +42,21 @@ export function BrandMark({
   height?: number;
 }) {
   if (!brand.logo) return null;
+
+  if (brand.logo === "neyafluid") {
+    const width = Math.round(NEYA_LOGO_RATIO * height);
+    return (
+      <Image
+        src={NEYA_LOGO_SRC}
+        alt=""
+        width={width}
+        height={height}
+        unoptimized
+        className="h-auto max-w-[8.5rem] object-contain"
+        style={{ height }}
+      />
+    );
+  }
 
   const archive = archiveLogos[brand.logo];
   if (archive) {

@@ -72,13 +72,13 @@ export function Header({ categories }: { categories: CategoryCard[] }) {
             </button>
             {menu === "accueil" ? (
               <div className="nav-panel">
-                <Link href="/" className="block rounded-md px-3 py-2 text-sm hover:bg-[#eef3f8]" onClick={() => setMenu(null)}>
+                <Link href="/" className="block rounded-md px-3 py-2 text-sm hover:bg-[#e4f1f7]" onClick={() => setMenu(null)}>
                   Accueil
                 </Link>
-                <Link href="/nos-produits" className="block rounded-md px-3 py-2 text-sm hover:bg-[#eef3f8]" onClick={() => setMenu(null)}>
+                <Link href="/nos-produits" className="block rounded-md px-3 py-2 text-sm hover:bg-[#e4f1f7]" onClick={() => setMenu(null)}>
                   Catalogue
                 </Link>
-                <Link href="/contact" className="block rounded-md px-3 py-2 text-sm hover:bg-[#eef3f8]" onClick={() => setMenu(null)}>
+                <Link href="/contact" className="block rounded-md px-3 py-2 text-sm hover:bg-[#e4f1f7]" onClick={() => setMenu(null)}>
                   Contact
                 </Link>
               </div>
@@ -92,13 +92,13 @@ export function Header({ categories }: { categories: CategoryCard[] }) {
             </button>
             {menu === "apropos" ? (
               <div className="nav-panel">
-                <Link href="/a-propos" className="block rounded-md px-3 py-2 text-sm hover:bg-[#eef3f8]" onClick={() => setMenu(null)}>
+                <Link href="/a-propos" className="block rounded-md px-3 py-2 text-sm hover:bg-[#e4f1f7]" onClick={() => setMenu(null)}>
                   Notre entreprise
                 </Link>
-                <Link href="/solutions" className="block rounded-md px-3 py-2 text-sm hover:bg-[#eef3f8]" onClick={() => setMenu(null)}>
+                <Link href="/solutions" className="block rounded-md px-3 py-2 text-sm hover:bg-[#e4f1f7]" onClick={() => setMenu(null)}>
                   Nos activités
                 </Link>
-                <Link href="/nos-marques" className="block rounded-md px-3 py-2 text-sm hover:bg-[#eef3f8]" onClick={() => setMenu(null)}>
+                <Link href="/nos-marques" className="block rounded-md px-3 py-2 text-sm hover:bg-[#e4f1f7]" onClick={() => setMenu(null)}>
                   Nos marques
                 </Link>
               </div>
@@ -112,14 +112,14 @@ export function Header({ categories }: { categories: CategoryCard[] }) {
             </button>
             {menu === "produits" ? (
               <div className="nav-panel nav-mega">
-                <Link href="/nos-produits" className="rounded-md px-3 py-2 text-sm font-semibold hover:bg-[#eef3f8]" onClick={() => setMenu(null)}>
+                <Link href="/nos-produits" className="rounded-md px-3 py-2 text-sm font-semibold hover:bg-[#e4f1f7]" onClick={() => setMenu(null)}>
                   Tout le catalogue
                 </Link>
                 {categories.map((category) => (
                   <Link
                     key={category.id}
                     href={`/nos-produits/${category.id}`}
-                    className="rounded-md px-3 py-2 text-sm hover:bg-[#eef3f8]"
+                    className="rounded-md px-3 py-2 text-sm hover:bg-[#e4f1f7]"
                     onClick={() => setMenu(null)}
                   >
                     {category.name}

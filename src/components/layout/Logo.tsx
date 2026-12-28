@@ -1,6 +1,8 @@
 import Image from "next/image";
-import logo from "../../../assets/branding/neyafluid-logo.png";
-import logoOnDark from "../../../assets/branding/neyafluid-logo-on-dark.png";
+
+const LOGO_RATIO = 3840 / 1057;
+const LOGO_SRC = "/images/branding/neyafluid-logo-4k.png";
+const LOGO_ON_DARK_SRC = "/images/branding/neyafluid-logo-4k-on-dark.png";
 
 type LogoProps = {
   alt: string;
@@ -11,16 +13,16 @@ type LogoProps = {
 };
 
 export function Logo({ alt, height = 48, priority = false, className, tone = "light" }: LogoProps) {
-  const src = tone === "dark" ? logoOnDark : logo;
-  const width = Math.round((src.width / src.height) * height);
+  const width = Math.round(LOGO_RATIO * height);
 
   return (
     <Image
-      src={src}
+      src={tone === "dark" ? LOGO_ON_DARK_SRC : LOGO_SRC}
       alt={alt}
       width={width}
       height={height}
       priority={priority}
+      unoptimized
       className={className}
     />
   );

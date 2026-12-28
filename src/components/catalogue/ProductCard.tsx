@@ -29,7 +29,7 @@ export function ProductCard({
         )}
       </Link>
       <div className={`flex min-w-0 flex-1 flex-col ${list ? "p-3" : "p-3.5"}`}>
-        <p className="inline-flex w-fit rounded-full bg-[#1570c5] px-2 py-0.5 text-[11px] font-semibold tracking-[0.08em] text-white uppercase">
+        <p className="inline-flex w-fit rounded-full bg-[#006a9a] px-2 py-0.5 text-[11px] font-semibold tracking-[0.08em] text-white uppercase">
           <Link href={`/nos-marques/${product.brandId}`} className="hover:underline">
             {product.brand}
           </Link>

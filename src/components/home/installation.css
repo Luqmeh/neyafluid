@@ -1,0 +1,496 @@
+.install-stage {
+  min-width: 0;
+  --ink-foreground: #f4f8fb;
+  --diagram-line: #e7f1f8;
+  --steel-hi: #e4eef5;
+  --steel-lo: #8aa3b4;
+  --steel-dark: #1c3344;
+  --pipe-hot: #f0a830;
+  --pipe-warm: #e09820;
+  --pipe-cold: #d7f1fb;
+  --pipe-waste: #d5e2ea;
+  --pipe-flow: #f7fbfe;
+  border: 1px solid #d5dee8;
+  background: #fff;
+}
+
+.install-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  border-bottom: 1px solid #e4ebf2;
+  padding: 1rem 1.1rem;
+}
+
+.stage-chip {
+  border: 1px solid #d5dee8;
+  border-radius: 0.35rem;
+  background: #fff;
+  color: #24364c;
+  padding: 0.45rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 650;
+}
+
+.stage-chip:hover {
+  border-color: #064e72;
+  color: #064e72;
+}
+
+.stage-chip[aria-pressed="true"] {
+  border-color: #006a9a;
+  background: #006a9a;
+  color: #fff;
+}
+
+.install-body {
+  display: grid;
+  min-height: 0;
+}
+
+.install-diagram {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+
+.home-install .install-stage {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+}
+
+.home-install .install-toolbar {
+  flex: 0 0 auto;
+  padding: clamp(0.45rem, 1.1vh, 1rem) clamp(0.55rem, 1.2vw, 1.1rem);
+}
+
+.home-install .stage-chip {
+  padding: clamp(0.28rem, 0.7vh, 0.45rem) clamp(0.45rem, 0.8vw, 0.75rem);
+  font-size: clamp(0.68rem, 1.3vh, 0.8rem);
+}
+
+.home-install .install-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+
+.home-install .install-canvas {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  padding: clamp(0.45rem, 1.2vh, 1.2rem) clamp(0.4rem, 1vw, 1rem) clamp(0.4rem, 1vh, 1.4rem);
+}
+
+.home-install .install-diagram {
+  flex: 1 1 auto;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  max-height: 100%;
+}
+
+.home-install .install-panel {
+  min-height: min-content;
+  padding: clamp(0.65rem, 1.4vh, 1.4rem) clamp(0.7rem, 1.2vw, 1.3rem);
+}
+
+.home-install .install-panel h3 {
+  margin-top: 0.35rem;
+  font-size: clamp(1.05rem, 2.1vh, 1.5rem);
+}
+
+.home-install .install-panel .mt-3,
+.home-install .install-panel .mt-5,
+.home-install .install-panel .mt-8 {
+  margin-top: clamp(0.35rem, 1vh, 0.85rem);
+}
+
+.home-install .install-panel p,
+.home-install .install-panel li {
+  line-height: 1.35;
+}
+
+@media (min-width: 1024px) {
+  .home-install .install-body {
+    grid-template-columns: minmax(0, 1fr) minmax(15rem, 20rem);
+    grid-template-rows: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 699px) {
+  .home-install .install-toolbar {
+    gap: 0.28rem;
+    padding: 0.4rem 0.45rem;
+  }
+
+  .home-install .stage-chip {
+    padding: 0.16rem 0.28rem;
+    font-size: 0.6rem;
+  }
+
+  .home-install .install-body {
+    grid-template-rows: minmax(6.2rem, 1fr) auto;
+  }
+
+  .home-install .install-panel .section-kicker,
+  .home-install .install-panel .mt-8.text-xs {
+    display: none;
+  }
+
+  .home-install .install-toolbar {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .home-install .stage-chip {
+    width: 100%;
+    text-align: center;
+    line-height: 1.15;
+    white-space: normal;
+  }
+
+  .home-install .install-panel {
+    padding: 0.45rem 0.6rem 0.5rem;
+  }
+
+  .home-install .install-panel h3 {
+    font-size: 0.98rem;
+  }
+
+  .home-install .install-panel p,
+  .home-install .install-panel li {
+    font-size: 0.74rem;
+  }
+
+  .home-install .install-panel .btn {
+    min-height: 2.15rem;
+    margin-top: 0.4rem;
+    padding-inline: 0.7rem;
+    font-size: 0.78rem;
+  }
+
+  .home-install .install-panel > p.text-sm {
+    display: none;
+  }
+}
+
+@media (max-width: 359px) {
+  .home-install {
+    gap: 0.25rem;
+    padding-block: 0.3rem;
+  }
+
+  .home-install .install-toolbar {
+    gap: 0.18rem;
+    padding: 0.28rem 0.32rem;
+  }
+
+  .home-install .stage-chip {
+    padding: 0.12rem 0.2rem;
+    font-size: 0.56rem;
+  }
+
+  .home-install .install-panel {
+    padding-block: 0.3rem;
+  }
+
+  .home-install .install-panel .btn {
+    min-height: 1.8rem;
+  }
+
+  .home-install .page-lead {
+    font-size: 0.68rem;
+    line-height: 1.22;
+  }
+
+  .home-install .install-panel li {
+    font-size: 0.64rem;
+    padding: 0.05rem 0.28rem;
+  }
+}
+
+@media (max-height: 430px) {
+  .home-install .install-panel h3 {
+    margin-top: 0.1rem;
+  }
+
+  .home-install .install-panel .mt-3 {
+    margin-top: 0.15rem;
+  }
+}
+
+@media (max-height: 700px) {
+  .home-install .page-lead {
+    font-size: 0.78rem;
+    line-height: 1.3;
+  }
+
+  .home-install .install-toolbar {
+    padding-block: 0.35rem;
+  }
+
+  .home-install .install-panel .section-kicker,
+  .home-install .install-panel .mt-8.text-xs,
+  .home-install .install-panel > p.text-sm {
+    display: none;
+  }
+
+  .home-install .install-panel h3 {
+    font-size: 1rem;
+  }
+
+  .home-install .install-panel p,
+  .home-install .install-panel li {
+    font-size: 0.72rem;
+  }
+
+  .home-install .install-panel li {
+    padding: 0.1rem 0.35rem;
+  }
+
+  .home-install .install-panel .btn {
+    min-height: 1.9rem;
+    margin-top: 0.3rem;
+  }
+
+  .home-install .install-panel .btn {
+    min-height: 2.2rem;
+    font-size: 0.78rem;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 1023px) {
+  .home-install .install-body {
+    grid-template-columns: minmax(0, 1.35fr) minmax(13.5rem, 0.85fr);
+    grid-template-rows: minmax(0, 1fr);
+  }
+
+  .home-install .install-panel {
+    border-top: 0;
+    border-left: 1px solid #e4ebf2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .install-body {
+    grid-template-columns: minmax(0, 1fr) 20rem;
+  }
+}
+
+.install-canvas {
+  position: relative;
+  background-color: #0074a8;
+  background-image:
+    linear-gradient(rgb(232 243 250 / 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(232 243 250 / 0.16) 1px, transparent 1px);
+  background-size: 48px 48px;
+  padding: 1.2rem 1rem 1.4rem;
+}
+
+.stage-mode {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 2;
+  display: inline-flex;
+  border: 1px solid #d5dee8;
+  background: #fff;
+  padding: 0.2rem;
+}
+
+.stage-mode button {
+  padding: 0.4rem 0.7rem;
+  font-size: 0.75rem;
+  font-weight: 650;
+  color: #5b6b7c;
+}
+
+.stage-mode button[aria-pressed="true"] {
+  background: #006a9a;
+  color: #fff;
+}
+
+.install-panel {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #e4ebf2;
+  padding: 1.4rem 1.3rem 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .install-panel {
+    border-top: 0;
+    border-left: 1px solid #e4ebf2;
+  }
+}
+
+.panel-swap {
+  animation: panel-swap 0.28s ease both;
+}
+
+.part-hit:focus,
+.part-hit:focus-visible {
+  outline: none;
+}
+
+.part-hit:focus-visible {
+  filter: drop-shadow(0 0 6px rgb(21 112 197 / 0.55));
+}
+
+.part-selected:focus-visible {
+  filter: drop-shadow(0 0 8px rgb(240 160 48 / 0.7));
+}
+
+@keyframes panel-swap {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pipe-flow {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+@keyframes water-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}
+
+@keyframes led-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.install-stage .pipe-flow {
+  animation: pipe-flow 1.4s linear infinite;
+}
+
+.install-stage .pipe-off .pipe-flow {
+  animation-play-state: paused;
+}
+
+.install-stage .water-bob {
+  animation: water-bob 3s ease-in-out infinite;
+}
+
+.install-stage .led-pulse {
+  animation: led-pulse 1.6s ease-in-out infinite;
+}
+
+@media (max-width: 639px) {
+  .install-toolbar {
+    gap: 0.35rem;
+    padding: 0.75rem;
+  }
+
+  .stage-chip {
+    padding: 0.38rem 0.58rem;
+    font-size: 0.74rem;
+  }
+
+  .install-canvas {
+    padding: 3.15rem 0.55rem 0.9rem;
+  }
+
+  .stage-mode {
+    top: 0.55rem;
+    right: 0.55rem;
+  }
+
+  .install-panel {
+    padding: 1.15rem 1rem 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel-swap,
+  .install-stage .pipe-flow,
+  .install-stage .water-bob,
+  .install-stage .led-pulse {
+    animation: none;
+  }
+}
+
+@media (max-width: 699px) {
+  .home-install .stage-mode {
+    top: 0.28rem;
+    right: 0.28rem;
+  }
+
+  .home-install .stage-mode button {
+    padding: 0.2rem 0.38rem;
+    font-size: 0.64rem;
+  }
+
+  .home-install .install-canvas {
+    padding-top: 1.7rem;
+  }
+}
+
+@media (max-width: 359px) {
+  .home-install .page-lead {
+    margin-top: 0.15rem;
+    font-size: 0.64rem;
+    line-height: 1.18;
+  }
+
+  .home-install .section-title {
+    margin-top: 0.1rem;
+    font-size: 0.92rem;
+  }
+
+  .home-install .install-panel p {
+    font-size: 0.68rem;
+  }
+
+  .home-install .install-body {
+    grid-template-rows: minmax(5.6rem, 1fr) auto;
+  }
+}
+
+@media (max-height: 430px) {
+  .home-install {
+    gap: 0.2rem;
+    padding-block: 0.25rem;
+  }
+
+  .home-install .install-panel {
+    padding-block: 0.28rem;
+  }
+
+  .home-install .install-panel p,
+  .home-install .install-panel li {
+    font-size: 0.66rem;
+  }
+
+  .home-install .install-panel .btn {
+    min-height: 1.7rem;
+    margin-top: 0.2rem;
+  }
+}

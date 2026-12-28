@@ -100,7 +100,7 @@ function Part({
         x={x}
         y={y}
         textAnchor="middle"
-        fontFamily="var(--font-mono)"
+        fontFamily="var(--font-body), sans-serif"
         fontSize="13"
         fill={selected ? "var(--pipe-warm)" : "var(--ink-foreground)"}
       >
@@ -157,7 +157,8 @@ export function InstallationDiagram({ active, technical, onSelect }: Props) {
   return (
     <svg
       viewBox="0 0 900 600"
-      className="h-auto w-full"
+      preserveAspectRatio="xMidYMid meet"
+      className="install-diagram"
       role="group"
       aria-label="Schéma animé d'une installation hydraulique illustrative"
     >
